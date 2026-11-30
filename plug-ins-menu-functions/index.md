@@ -59,7 +59,7 @@ This command changes the coordinate attributes of the selected elements, such as
 - **Scale** is measured from the document's origin (0, 0), so scaled elements also move. The x factor is applied to `stroke-width`, to a text element's `font-size`, and to a circle's radius.
 - **Rotate** proposes the center of the selected elements. It converts \<rect\> and \<ellipse\> elements to \<path\> elements, and does not rotate text or images.
 
-**Known problem with Translate:** paths that contain elliptical arcs (`A` or `a`) or relative (lower case) commands can be distorted. Converting to absolute coordinates avoids the problem for relative lines and curves, but not for arcs. Choose Undo if a shape changes unexpectedly. You can also move such paths by dragging them with the arrow tool, or with a `transform` attribute.
+**In macSVG 1.2:** Translate can distort paths that contain elliptical arcs or relative (lower case) commands. This is fixed in the macSVG source code for later versions. In 1.2, choose Undo if a shape changes unexpectedly, and move such paths with the arrow tool or a `transform` attribute instead.
 
 ## Bezier Circle Path Generator
 
