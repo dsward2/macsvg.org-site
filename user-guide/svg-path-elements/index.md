@@ -14,7 +14,7 @@ The path Element Editor contains controls to edit each segment of the path, so i
 
 This video demonstrates drawing a \<path\> element based on cubic curve segments into the web view:
 
-<video width="662" height="420" loop autoplay preload="metadata" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2017/01/path_element_drawing.mp4">[https://macsvg.org/wordpress/wp-content/uploads/2017/01/path_element_drawing.mp4](/wordpress/wp-content/uploads/2017/01/path_element_drawing.mp4)</video>
+<video width="662" height="420" loop autoplay preload="metadata" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2017/01/path_element_drawing.mp4"></video>
 
  
 

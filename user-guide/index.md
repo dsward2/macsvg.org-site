@@ -4,10 +4,6 @@ title: "macSVG User Guide"
 permalink: /user-guide/
 ---
 
-<li>
-
-User Guide
-
 - [Overview of macSVG](/user-guide/overview/)
 - [Drawing SVG Elements in the Web View](/user-guide/drawing-svg-elements-in-the-web-view/)
 - [SVG \<path\> Elements](/user-guide/svg-path-elements/)
@@ -43,5 +39,3 @@ User Guide
 - [Animation and Special Effects](/user-guide/animation-and-special-effects/)
 - [Rapid Testing With Built-in HTTP Server](/user-guide/rapid-testing-with-built-in-http-server/)
 - [Using macSVG with other software](/user-guide/using-macsvg-with-wordpress/)
-
-</li>

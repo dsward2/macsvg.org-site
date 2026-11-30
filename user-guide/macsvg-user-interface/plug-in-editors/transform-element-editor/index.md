@@ -20,7 +20,7 @@ This video demonstrates adding three transform operations to an ellipse elemen
 
  
 
-<video width="638" height="292" loop autoplay preload="metadata" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2017/01/transform_attribute_editor.mp4">[https://macsvg.org/wordpress/wp-content/uploads/2017/01/transform_attribute_editor.mp4](/wordpress/wp-content/uploads/2017/01/transform_attribute_editor.mp4)</video>
+<video width="638" height="292" loop autoplay preload="metadata" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2017/01/transform_attribute_editor.mp4"></video>
 
  
 

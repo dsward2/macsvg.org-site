@@ -8,7 +8,7 @@ macSVG can be used to create several kinds of simple graphics elements simply by
 
 This video demonstrates how to draw those basic elements in the web view:
 
-<video width="736" height="484" loop autoplay preload="metadata" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2017/01/drawing_basic_svg_shapes.mp4">[https://macsvg.org/wordpress/wp-content/uploads/2017/01/drawing_basic_svg_shapes.mp4](/wordpress/wp-content/uploads/2017/01/drawing_basic_svg_shapes.mp4)</video>
+<video width="736" height="484" loop autoplay preload="metadata" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2017/01/drawing_basic_svg_shapes.mp4"></video>
 
  
 

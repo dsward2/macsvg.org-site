@@ -76,7 +76,7 @@ An additional way to insert an element from this list is by clicking the “+�
 
 This video demonstrates both methods for inserting an element from the Elements list into a SVG document:
 
-<video width="286" height="580" loop autoplay preload="auto" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2016/12/element-drag-and-drop.mp4">[https://macsvg.org/wordpress/wp-content/uploads/2016/12/element-drag-and-drop.mp4](/wordpress/wp-content/uploads/2016/12/element-drag-and-drop.mp4)</video>
+<video width="286" height="580" loop autoplay preload="auto" controls="controls"><source type="video/mp4" src="/wordpress/wp-content/uploads/2016/12/element-drag-and-drop.mp4"></video>
 
  
 

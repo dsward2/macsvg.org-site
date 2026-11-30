@@ -10,8 +10,6 @@ This one-minute video shows how to create a simple animation in macSVG with the 
 
 <source type="video/mp4" src="/wordpress/wp-content/uploads/2017/02/path_shape_animation2.mp4">
 
-[https://macsvg.org/wordpress/wp-content/uploads/2017/02/path_shape_animation2.mp4](/wordpress/wp-content/uploads/2017/02/path_shape_animation2.mp4)
-
 </video>
 
  
