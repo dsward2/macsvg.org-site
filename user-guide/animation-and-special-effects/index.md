@@ -124,19 +124,25 @@ Animating the `viewBox` attribute of the \<svg\> element pans and zooms the whol
 
 [Open the pan and zoom example](/wp-content/uploads/2016/12/viewbox_pan_and_zoom_animation.svg)
 
-### Chaining animations
+### Chaining and repeating
 
-A `begin` value can refer to another animation by its `id`, so one starts when another begins or ends. In this repeating sequence, a \<set\> element provides a one second pause, the shape and a label then animate, and the end of the shape animation starts the pause again:
+A `begin` value can refer to another animation by its `id`, so one starts when another begins or ends:
 
 ```xml
-<set id="set1" begin="0s; animate1.end" dur="1s" ... />
-<animate id="animate1" begin="set1.end" dur="5s" attributeName="d" ... />
-<animate id="animate2" begin="set1.end" dur="5s" attributeName="y" ... />
+<animate id="first" begin="0s" dur="2s" ... />
+<animate id="second" begin="first.end" dur="2s" ... />
 ```
 
-<iframe class="svg" style="aspect-ratio:480/360" src="/wp-content/uploads/2016/12/path_segments.svg" title="chained animation"></iframe>
+To repeat an animation, use `repeatCount="indefinite"`. A chain which leads back to its own start may play only once in some browsers. For a pause within each repetition, repeat a value and set its share of the time with `keyTimes`. In this example, a shape and a label stay still for one second, then move for five seconds:
 
-[Open the chained animation example](/wp-content/uploads/2016/12/path_segments.svg)
+```xml
+<animate attributeName="d" values="shape1; shape1; shape2; shape1"
+    keyTimes="0; 0.166667; 0.583333; 1" dur="6s" repeatCount="indefinite"/>
+```
+
+<iframe class="svg" style="aspect-ratio:480/360" src="/wp-content/uploads/2016/12/path_segments.svg" title="repeating animation"></iframe>
+
+[Open the repeating animation example](/wp-content/uploads/2016/12/path_segments.svg)
 
 ## Special effects
 
