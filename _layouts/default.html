@@ -36,6 +36,7 @@ subfolder (site.baseurl in _config.yml), that folder is added to them here.
 </details>
 </aside>
 <main>
+{% unless content contains '<h1' %}<h1>{{ page.title | escape }}</h1>{% endunless %}
 {{ content }}
 </main>
 </div>
