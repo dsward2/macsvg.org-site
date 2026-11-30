@@ -4,4 +4,87 @@ title: "Plug-Ins Menu Functions"
 permalink: /plug-ins-menu-functions/
 ---
 
-More…
+The Plug-Ins menu contains tools that create new elements or change the coordinates of existing ones. Choose a command, set its options in the dialog, then click the button that applies it, or click Cancel.
+
+| Command | What it does |
+|---|---|
+| [Pie Chart Generator](#pie-chart-generator) | Draws a pie chart from a list of numbers |
+| [Convert Selected Paths](#convert-selected-paths) | Rewrites path data in absolute coordinates |
+| [Transform Elements Base Coordinates](#transform-elements-base-coordinates) | Moves, scales or rotates elements by changing their coordinates |
+| [Bezier Circle Path Generator](#bezier-circle-path-generator) | Draws a circle as a path made of Bezier curves |
+| [Path Text Generator](#path-text-generator) | Converts text to path outlines |
+
+## Pie Chart Generator
+
+<img src="/assets/images/plugins/pie-chart-generator.jpg" width="452" height="256" alt="Pie Chart Generator dialog">
+
+1. Enter the values, separated by commas, spaces, semicolons or line breaks.
+2. Set the center (X and Y) and the radius.
+3. Click “Generate Pie Chart”.
+
+The chart is a group (`<g id="pieChart">`) containing one \<path\> element for each value. Each slice is sized in proportion to its share of the total. The slices start at the three o’clock position and run clockwise.
+
+- Values that are zero, negative or not numbers are ignored.
+- Slices are colored red, green and blue in turn, so with four values the first and last slices are both red. Each has a thin black outline. Change the `fill` and `stroke` attributes to restyle them.
+- Each slice's angle is rounded up to a whole degree, so with some values the last slice slightly overlaps the first.
+
+## Convert Selected Paths
+
+<img src="/assets/images/plugins/convert-selected-paths.jpg" width="327" height="167" alt="Convert Selected Paths dialog">
+
+1. Select one or more \<path\> elements.
+2. Choose “Convert to Absolute Coordinates”, currently the only conversion offered.
+3. Click “Apply”.
+
+Path commands written in lower case give positions relative to the previous point. This command rewrites them as upper case commands with absolute positions. The shape is unchanged, and the numbers become easier to read and edit. Other selected elements are left alone.
+
+For further path conversions, see the [\<path\> Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/path-element-editor/).
+
+## Transform Elements Base Coordinates
+
+<img src="/assets/images/plugins/transform-elements.jpg" width="327" height="315" alt="Transform Elements Base Coordinates dialog">
+
+This command changes the coordinate attributes of the selected elements, such as `x`, `cx`, `points` or `d`. It does not add a `transform` attribute. To add or edit transforms instead, use the [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-element-editor/).
+
+1. Select the elements. To include the contents of a group, expand the group in the document outline before selecting it.
+2. Choose the operation: Translate, Scale or Rotate.
+3. Enter the values and click “Apply”.
+
+| Operation | Values | Elements changed |
+|---|---|---|
+| Translate | Distances in x and y | path, rect, circle, ellipse, line, polyline, polygon, text, image, foreignObject |
+| Scale | Factors for x and y (1.0 means no change) | path, rect, circle, ellipse, line, polyline, polygon, text, image, foreignObject |
+| Rotate | Center of rotation and angle in degrees | path, rect, circle, ellipse, line, polyline, polygon |
+
+- **Scale** is measured from the document's origin (0, 0), so scaled elements also move. The x factor is applied to `stroke-width`, to a text element's `font-size`, and to a circle's radius.
+- **Rotate** proposes the center of the selected elements. It converts \<rect\> and \<ellipse\> elements to \<path\> elements, and does not rotate text or images.
+
+**Known problem with Translate:** paths that contain elliptical arcs (`A` or `a`) or relative (lower case) commands can be distorted. Converting to absolute coordinates avoids the problem for relative lines and curves, but not for arcs. Choose Undo if a shape changes unexpectedly. You can also move such paths by dragging them with the arrow tool, or with a `transform` attribute.
+
+## Bezier Circle Path Generator
+
+<img src="/assets/images/plugins/bezier-circle-path-generator.jpg" width="391" height="223" alt="Bezier Circle Path Generator dialog">
+
+1. Set the center (X and Y) and the radius.
+2. Set the number of segments. The default is 4.
+3. Click “Generate Bezier Circle Path”.
+
+The result is a \<path\> element made of cubic Bezier curves, with a black outline and no fill. Unlike a \<circle\> element, its points and curves can be edited individually, which makes it a useful starting shape for [path shape animation](/user-guide/macsvg-user-interface/plug-in-editors/path-element-shape-animation-editor/). Four segments give an accurate circle; use four or more.
+
+## Path Text Generator
+
+<img src="/assets/images/plugins/path-text-generator.jpg" width="572" height="513" alt="Path Text Generator dialog">
+
+1. Enter the text.
+2. Choose a font. The tabs offer fonts from the “Browser” list, from “Google” web fonts, and fonts added with “Import”. The preview shows the result.
+3. Set the font size and the origin, which is the position of the start of the text's baseline.
+4. Choose “Single Path” or “One Path Per Character”.
+5. Click “Generate path”.
+
+The text becomes path outlines inside a group (`<g id="textToPathGroup">`): either one \<path\> element for the whole text, or one for each character, which lets you style or animate the characters separately. The paths are filled black with no stroke.
+
+The outlines look the same on every computer, without needing the font. They can no longer be edited as text, so use a [\<text\> element](/user-guide/svg-text-and-font-elements/) when the words may change or should be searchable.
+
+## Where new elements are placed
+
+The generators add new elements in or near the group that holds the selected element. With nothing selected, new elements are added at the end of the document.
