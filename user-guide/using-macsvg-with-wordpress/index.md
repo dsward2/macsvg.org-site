@@ -17,17 +17,3 @@ The Google Chrome web browser may have problems displaying SVG documents in som
 Inkscape is a high-quality open-source application for SVG design, and it is useful with macSVG.  Inkscape provides many import and drawing capabilities that macSVG currently lacks, and macSVG can be used to add animation to SVG documents created with SVG.
 
 Inkscape has some notes on SVG at <https://inkscape.org/en/learn/animation/>.
-
-### Using macSVG with Google Chrome Browser
-
-In April 2015, Google has announced its [intention to deprecate SMIL animation in the Chrome browser](https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/5o0yiO440LM%5B1-25%5D), in favor of JavaScript
-
-But on August 17, 2016, the Chromium development team announced that [SVG SMIL animation will remain as a supported feature in Chrome](https://groups.google.com/a/chromium.org/d/msg/blink-dev/5o0yiO440LM/YGEJBsjUAwAJ) until viable CSS standards are available for the current SMIL functions:
-
-> “However, your feedback has made it clear that removing SMIL today would be taking away a feature that our community relies on. For example, the most common use case of SMIL is to animate SVG content inside image tags. While in theory CSS animations can animate this content, there are still missing features and bugs on all platforms that make SMIL a better option for now. For example, motion-path, path morphing, and the subset of SVG properties for which animation is supported all vary between platforms and browsers.”
-
-So SVG SMIL will remain available in Chrome for the foreseeable time. The open-source macSVG application currently has basic support for inline CSS editing, which could evolve to support SVG CSS animation someday.
-
-### Using macSVG as a development tool for iOS and macOS apps
-
- 
