@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-base="{{ site.baseurl }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} – macSVG</title>
+{% if site.baseurl != "" %}<meta name="robots" content="noindex">{% endif %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
+</head>
+<body>
+{% comment %}
+Links in the pages start at the site root. While the site is served from a
+subfolder (site.baseurl in _config.yml), that folder is added to them here.
+{% endcomment %}
+{% capture src %}src="{{ site.baseurl }}/{% endcapture %}
+{% capture href %}href="{{ site.baseurl }}/{% endcapture %}
+{% capture data %}data="{{ site.baseurl }}/{% endcapture %}
+{% capture action %}action="{{ site.baseurl }}/{% endcapture %}
+{% capture body %}
+<header>
+<a class="brand" href="/">macSVG</a>
+<nav class="top">
+<a href="/user-guide/">User Guide</a>
+<a href="/examples/">Examples</a>
+<a href="/download/">Download</a>
+<a href="/developer/">Developer</a>
+<a href="https://github.com/dsward2/macSVG">GitHub</a>
+</nav>
+<form action="/helpbook/" role="search"><input type="search" name="s" placeholder="Search" aria-label="Search"></form>
+</header>
+<div class="columns">
+<aside>
+<details class="menu"><summary>All pages</summary>
+{% include nav.html %}
+</details>
+</aside>
+<main>
+{{ content }}
+</main>
+</div>
+<footer><a href="/macsvg-org-terms-of-service-and-privacy-policy/">Terms of service and privacy policy</a></footer>
+<script src="/assets/menu.js"></script>
+<script src="/assets/svg.js"></script>
+{% endcapture %}
+{{ body | replace: 'src="/', src | replace: 'href="/', href | replace: 'data="/', data | replace: 'action="/', action }}
+</body>
+</html>

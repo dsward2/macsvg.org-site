@@ -1,0 +1,9 @@
+title: macSVG
+# Trial run at https://dsward2.github.io/macsvg.org-site/
+# When macsvg.org points here, set url to https://macsvg.org and baseurl to ""
+url: https://dsward2.github.io
+baseurl: /macsvg.org-site
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude: [README.md]
