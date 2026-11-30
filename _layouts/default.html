@@ -16,6 +16,7 @@ subfolder (site.baseurl in _config.yml), that folder is added to them here.
 {% capture href %}href="{{ site.baseurl }}/{% endcapture %}
 {% capture data %}data="{{ site.baseurl }}/{% endcapture %}
 {% capture action %}action="{{ site.baseurl }}/{% endcapture %}
+{% capture poster %}poster="{{ site.baseurl }}/{% endcapture %}
 {% capture body %}
 <header>
 <a class="brand" href="/">macSVG</a>
@@ -42,6 +43,6 @@ subfolder (site.baseurl in _config.yml), that folder is added to them here.
 <script src="/assets/menu.js"></script>
 <script src="/assets/svg.js"></script>
 {% endcapture %}
-{{ body | replace: 'src="/', src | replace: 'href="/', href | replace: 'data="/', data | replace: 'action="/', action }}
+{{ body | replace: 'src="/', src | replace: 'href="/', href | replace: 'data="/', data | replace: 'action="/', action | replace: 'poster="/', poster }}
 </body>
 </html>
