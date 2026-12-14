@@ -16,7 +16,7 @@ The “from”/”to” attributes editor in the animateTransform element edit
 
 In this example, the from and to attributes are used to rotate an element from zero degrees to 360 degrees, and the centerpoint of rotation is at x=240, y=180.
 
-<img src="/wordpress/wp-content/uploads/2016/12/animateTransform_element_editor_from_to.png" width="307" height="569" alt="animatetransform_element_editor_from_to" />
+<img src="/wordpress/wp-content/uploads/2016/12/animateTransform_element_editor_from_to.png" width="342" height="560" alt="animatetransform_element_editor_from_to" />
 
 ### values
 
@@ -24,4 +24,4 @@ The “values” attribute controls in the animateTransform element editor is 
 
 This example of using the values table accomplishes the same rotation as the from/to example above, but sets the “values” attribute instead of the “from” and “to” attributes –
 
-<img src="/wordpress/wp-content/uploads/2017/02/animateTransform_element_editor_values.png" width="310" height="566" alt="animatetransform_element_editor_values" />
+<img src="/wordpress/wp-content/uploads/2017/02/animateTransform_element_editor_values.png" width="342" height="560" alt="animatetransform_element_editor_values" />

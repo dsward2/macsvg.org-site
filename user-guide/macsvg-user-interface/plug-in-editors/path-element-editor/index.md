@@ -25,7 +25,7 @@ When the path tool is selected in the SVG tools palette, the path Element Editor
 
 When a \<path\> element is created and a new path segment is ready to be drawn in the web view, the path segment type will be determined by the current setting of the “Segment:” menu.  In this example, the next drawn path segment will be a cubic curve segment:
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_drawing.png" width="339" height="399" alt="path_element_editor_drawing" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_drawing.png" width="342" height="585" alt="path_element_editor_drawing" />
 
 The current path segment can be changed by clicking on the “Segment:” menu in the “Drawing” panel.
 
@@ -41,23 +41,23 @@ The “Curve Segment Continuity” checkbox is used when drawing and editing cub
 
 The Segments tab of the path Element Editor shows a table of the path segments contained in the “d” attribute in the path element.
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments.png" width="361" height="404" alt="path_element_editor_segments" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments.png" width="342" height="585" alt="path_element_editor_segments" />
 
 Click the “Edit” or “Add” button to edit an existing path segment or insert a new segment.  This popover window will appear to edit the values for the segment.  Click the “Apply” button to modify the values in the segment.
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_edit.png" width="265" height="448" alt="path_element_editor_segments_edit" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_edit.png" width="460" height="262" alt="path_element_editor_segments_edit" />
 
 The “Subdivide” button will divide a selected path segment into two separate segments of equal length (in most cases).
 
 The Segments tab includes an option to highlight the segment currently highlighted in the table.  Set the “Highlight selected segment” checkbox to enable this option (after version 1.2, it starts checked and remembers your choice).  The highlighted segment will be displayed with the specified color and stroke-width.  In this example, the third path segment – a cubic curve – is highlighted with a bold red line, and an arrow marker indicating the direction of the path:
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_highlight.png" width="473" height="354" alt="path_element_editor_segments_highlight" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_highlight.png" width="300" height="216" alt="path_element_editor_segments_highlight" />
 
 ### Path Functions
 
 The Path Element Functions menu contains several useful commands for managing path data for the selected \<path\> element.  The available commands are listed below.
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_functions.png" width="337" height="313" alt="path_element_editor_functions" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_functions.png" width="342" height="345" alt="path_element_editor_functions" />
 
 Choose a function, set any options shown below the menu, then perform it.
 

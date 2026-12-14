@@ -12,11 +12,11 @@ The Color Attribute Editor contains a table of valid web colors.  Select a col
 
 To set the color value to “none”, click the “Set None” button.  That setting will effectively make the stroke or fill property invisible in the web view.
 
-<img src="/wordpress/wp-content/uploads/2016/12/color_attribute_editor.png" width="311" height="620" alt="color_attribute_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/color_attribute_editor.png" width="342" height="585" alt="color_attribute_editor" />
 
 The Color Attribute Editor also contains controls to create and set color gradients.  Linear and radial gradients can be defined, with a variable number of color stops and positions.
 
-<img src="/wordpress/wp-content/uploads/2016/12/color_attribute_editor_gradient.png" width="558" height="356" alt="color_attribute_editor_gradient" />
+<img src="/wordpress/wp-content/uploads/2016/12/color_attribute_editor_gradient.png" width="585" height="502" alt="color_attribute_editor_gradient" />
 
 The “Gradients” section of the popover window contains a table of \<linearGradient\> and \<radialGradient\> elements that are currently in the contained in the SVG document’s \<defs\> element, and controls to create new gradient elements.
 

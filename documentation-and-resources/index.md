@@ -34,7 +34,7 @@ The **macSVG Website** command will open [https://macsvg.org](/) in the Mac’s 
 
 The **Browse SVG Examples** command provides convenient access to a set of SVG example files created with macSVG, and to the full set of the SVG 1.1 Test Suite.
 
-<img src="/wordpress/wp-content/uploads/2016/11/macsvg-examples.png" width="798" height="559" alt="macsvg-examples" />
+<img src="/wordpress/wp-content/uploads/2016/11/macsvg-examples.png" width="798" height="569" alt="macsvg-examples" />
 
 The native representation of that SVG example file in your web browser is shown here –
 

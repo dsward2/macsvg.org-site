@@ -4,7 +4,7 @@ title: "macSVG WebView"
 permalink: /user-guide/macsvg-user-interface/macsvg-webview/
 ---
 
-<img src="/wordpress/wp-content/uploads/2016/12/macsvg-webview.png" width="749" height="558" alt="macsvg-webview" />
+<img src="/wordpress/wp-content/uploads/2016/12/macsvg-webview.png" width="575" height="430" alt="macsvg-webview" />
 
 The macSVG document window features a WebKit web view for drawing, selecting and interactive editing.
 
@@ -16,9 +16,9 @@ After clicking the arrow cursor button in the SVG tool palette, you can directly
 
 Use the mouse or trackpad to select visible elements in the web view with point-and-click operations.  When an element is selected, some additional controls will be drawn in the web view for editing the selected element.
 
-In this screenshot, the arrow cursor tool is selected in the tool palette, and a circle element with the id attribute of “circle2” was selected by clicking on the middle circle in the web view.  A blue selection rectangle was drawn around to circle to indicate that it is selected, and eight red square “handles” were drawn to allow the circle to be resized with click-and-drag operations.
+In this screenshot, the arrow cursor tool is selected in the tool palette, and a circle element with the id attribute of “circle1” was selected by clicking on the circle in the web view.  A blue selection rectangle was drawn around to circle to indicate that it is selected, and eight red square “handles” were drawn to allow the circle to be resized with click-and-drag operations.
 
-<img src="/wordpress/wp-content/uploads/2016/12/circle2_is_selected.png" width="828" height="562" alt="circle2_is_selected" />
+<img src="/wordpress/wp-content/uploads/2016/12/circle2_is_selected.png" width="800" height="503" alt="circle1 is selected" />
 
 Multiple elements can be selected by pressing the Shift key or the Command on the keyboard while clicking.  However, only the last selected element will be drawn with controls for resizing.
 

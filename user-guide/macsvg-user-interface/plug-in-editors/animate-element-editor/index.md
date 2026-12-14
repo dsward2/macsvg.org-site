@@ -8,7 +8,7 @@ The \<animate\> Element Editor can be used to change an attribute value over tim
 
 The animate element editor provides a user interface for several attributes, including from, to, values, calcMode, begin, dur, and repeatCount.
 
-<img src="/wordpress/wp-content/uploads/2017/02/animate_element_editor_attributes.png" width="293" height="599" alt="animate_element_editor_attributes" />
+<img src="/wordpress/wp-content/uploads/2017/02/animate_element_editor_attributes.png" width="342" height="560" alt="animate_element_editor_attributes" />
 
 See the official W3C SVG specifications for details about using SVG SMIL animation at <https://www.w3.org/TR/SVG/animate.html>.
 
@@ -18,13 +18,13 @@ After changing the values in the editor, click the “Apply Changes” button to
 
 The “from” and “to” attributes for the animate element can be set under the “from/to” tab.  Click the Apply Changes button to save the values.  If a “values” attribute exists in this mode, it will be removed when the Apply Changes button is clicked.
 
-<img src="/wordpress/wp-content/uploads/2016/12/animate_element_editor_from_to.png" width="309" height="327" alt="animate_element_editor_from_to" />
+<img src="/wordpress/wp-content/uploads/2016/12/animate_element_editor_from_to.png" width="342" height="560" alt="animate_element_editor_from_to" />
 
 ####  values
 
 The “values” attribute for the animate element can be set under the “values” tab.  The values table allows a series of values to be used in the animation.  Click the plus (+) and minus (-) buttons to add or delete rows in the table.  Press the Return key on the keyboard to edit the selected row Attribute Value.  Click the Apply Changes button to save the values.  The values in the rows will be saved as a list of semicolon-delimited values.  If the “from” or “to” attributes exist in this mode, they will be removed when the Apply Changes button is clicked.
 
-<img src="/wordpress/wp-content/uploads/2016/12/animate_element_editor_values.png" width="308" height="330" alt="animate_element_editor_values" />
+<img src="/wordpress/wp-content/uploads/2016/12/animate_element_editor_values.png" width="342" height="560" alt="animate_element_editor_values" />
 
 To edit an item in the values table, double-click on a cell, or press the Return key while a row is selected.  Use the tab key to advance to the text column.
 
@@ -50,7 +50,7 @@ The “repeatCount” attribute determines if the animation will automatically r
 
 ### keyTimes, keySplines, keyPoints
 
-<img src="/wordpress/wp-content/uploads/2016/12/animate_keyTimes_keySplines_keyPoints.png" width="604" height="229" alt="animate_keytimes_keysplines_keypoints" />
+<img src="/wordpress/wp-content/uploads/2016/12/animate_keyTimes_keySplines_keyPoints.png" width="493" height="337" alt="animate_keytimes_keysplines_keypoints" />
 
 These controls need further development, but they allow some degree of control when using calcMode=”spline”.  Several common animation timings are available from the pop-up menu, including linear, ease-out, ease-in, ease-out/ease-in, etc.  Some examples of different timings are demonstrated in this five-second SVG animation:
 

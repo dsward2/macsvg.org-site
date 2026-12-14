@@ -8,6 +8,6 @@ The Text Content Editor is used to edit a text node attached to an element.  Th
 
 In this example, the text content of a \<text\> element is displayed in the Text Content Editor.
 
-<img src="/wordpress/wp-content/uploads/2016/12/text_content_editor.png" width="343" height="423" alt="text_content_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/text_content_editor.png" width="342" height="585" alt="text_content_editor" />
 
 After editing the text, click the “Save Changes” button to update the text data attached to the element.

@@ -8,7 +8,7 @@ macSVG uses a plug-in architecture to add new features in a modular system. Ther
 
 The plug-in editor panel is located in the upper-right part of the document window. Each plug-in editor can have a custom user interface, and multiple plug-in editors can be available for a selected element or attribute. In this instance, the Transform Attribute Editorplug-in is currently displayed –
 
-<img src="/wordpress/wp-content/uploads/2016/12/plugin_editor_1.png" width="292" height="355" alt="plugin_editor_1" />
+<img src="/wordpress/wp-content/uploads/2016/12/plugin_editor_1.png" width="342" height="585" alt="plugin_editor_1" />
 
 The availability of plugin editors is context-sensitive, depending on the current selection of an element and attribute. The Transform Attribute Editor is automatically displayed whenever a “transform” attribute is selected in the SVG Attributes Editor.
 

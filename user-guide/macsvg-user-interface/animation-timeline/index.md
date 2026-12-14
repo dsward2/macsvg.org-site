@@ -10,7 +10,7 @@ The Animation Timeline view is located in the lower area of the macSVG document 
 
 Controls are provided to enable and disable animation, pause and resume play of animation, and to rewind the animation to the beginning.  The current value of “currentTime()” is displayed next to the controls.
 
-<img src="/wordpress/wp-content/uploads/2017/01/animation_timeline_controls.png" width="189" height="32" alt="animation_timeline_controls" />
+<img src="/wordpress/wp-content/uploads/2017/01/animation_timeline_controls.png" width="190" height="33" alt="animation_timeline_controls" />
 
 When the checkmark is removed from the “Animate” checkbox, all animation elements (\<animate\>, \<animateMotion\>, \<animateTransform\>, etc.) are temporarily removed from the web view, effectively disabling live SMIL animation.
 

@@ -6,7 +6,7 @@ permalink: /user-guide/macsvg-user-interface/svg-attributes-and-editors/
 
 The main SVG attributes editor is a table on the right section of the screen, below the plug-in editors panel, and above the animation timeline.  The table displays two columns labeled “Attribute” and “Value”.
 
-<img src="/wordpress/wp-content/uploads/2017/01/svg_attributes_table.png" width="331" height="589" alt="svg_attributes_table" />
+<img src="/wordpress/wp-content/uploads/2017/01/svg_attributes_table.png" width="338" height="258" alt="svg_attributes_table" />
 
 An attribute name or value can be edited by double-clicking on the appropriate column in the row for the attribute item.  In the example above, the value of the “style” attribute is selected for editing in the table view.
 

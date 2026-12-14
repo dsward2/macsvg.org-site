@@ -35,17 +35,17 @@ After your SVG document has two or more paths that are compatible for animation,
 
 The first step is select the \<path\> element that will be the initial path for the animation.  Then select the Path Element Shape Animation Editor.  Click the “Add Animate” button to attach a new \<animate\> element to the \<path\> element.
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_shape_animation_editor.png" width="340" height="340" alt="path_element_shape_animation_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_shape_animation_editor.png" width="342" height="585" alt="path_element_shape_animation_editor" />
 
 The attribute for the \<animate\> element can be set in the popover window.
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_shape_animation_editor_edit.png" width="367" height="538" alt="path_element_shape_animation_editor_edit" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_shape_animation_editor_edit.png" width="382" height="341" alt="path_element_shape_animation_editor_edit" />
 
 Click the “Done” button after the \<animate\> attributes are set to your specifications.
 
 After the \<animate\> element is created, the animations can be defined by clicking the “Manage Paths for Animate” button.  This popup window will open for editing the animation data:
 
-<img src="/wordpress/wp-content/uploads/2016/12/path_element_shape_animation_editor_manage.png" width="948" height="450" alt="path_element_shape_animation_editor_manage" />
+<img src="/wordpress/wp-content/uploads/2016/12/path_element_shape_animation_editor_manage.png" width="645" height="453" alt="path_element_shape_animation_editor_manage" />
 
 This view allows you to add, remove, and rearrange compatible path elements to the animation list.
 

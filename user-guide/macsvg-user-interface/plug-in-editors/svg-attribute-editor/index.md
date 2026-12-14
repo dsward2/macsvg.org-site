@@ -10,17 +10,17 @@ The attribute value can be edited in the combo box which combines a text field
 
 After selecting or entering a value in the combo box, click the “Set Attribute Value” to update the attribute value in the selected element.
 
-<img src="/wordpress/wp-content/uploads/2016/12/svg_attribute_editor.png" width="294" height="532" alt="svg_attribute_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/svg_attribute_editor.png" width="342" height="585" alt="svg_attribute_editor" />
 
 A pop-up menu button to the right contains valid suffix items for some attributes, like “px” for pixel units, “mm” for millimeter units, “%” for a percentage width or height, “s” for seconds of time, etc.
 
-<img src="/wordpress/wp-content/uploads/2017/01/svg_attribute_editor_units.png" width="296" height="531" alt="svg_attribute_editor_units" />
+<img src="/wordpress/wp-content/uploads/2017/01/svg_attribute_editor_units.png" width="342" height="585" alt="svg_attribute_editor_units" />
 
 The stepper control allows numerical attribute values to be incremented or decremented with mouse clicks.
 
-The combo box may also contain [IRI References](https://www.w3.org/TR/SVG/linking.html#xlinkRefAttrs) (Internationalized Resource Identifier) to other elements in document.  The IRI Reference items are a convenient way to set an attribute value to refer to another element contained in the same SVG document.  For example, the “fill” attribute for a \<rect\> or \<circle\> element could have a value that refers to a \<linearGradient\> element defined elsewhere in the document.  The “url(#linearGradient1)” and “url(#radialGradient1)” are examples of IRI References in this image, where the elements have ‘id’ attributes of “linearGradient1” and “radialGradient1”.
+The combo box may also contain [IRI References](https://www.w3.org/TR/SVG/linking.html#xlinkRefAttrs) (Internationalized Resource Identifier) to other elements in document.  The IRI Reference items are a convenient way to set an attribute value to refer to another element contained in the same SVG document.  For example, the “fill” attribute for a \<rect\> or \<circle\> element could have a value that refers to a \<linearGradient\> element defined elsewhere in the document.  In this image, the “href” attribute of a \<textPath\> element is being edited, and “url(#path1)” and “url(#path2)” are examples of IRI References to the two \<path\> elements in the document, which have ‘id’ attributes of “path1” and “path2”.
 
-<img src="/wordpress/wp-content/uploads/2017/01/svg_attribute_editor_iri.png" width="294" height="531" alt="svg_attribute_editor_iri" />
+<img src="/wordpress/wp-content/uploads/2017/01/svg_attribute_editor_iri.png" width="342" height="585" alt="svg_attribute_editor_iri" />
 
 Some of the elements and attributes that can use an IRI Reference values include:
 

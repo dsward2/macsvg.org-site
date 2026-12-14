@@ -8,7 +8,7 @@ The Tools and Elements panel in macSVG provide several modes for adding elements
 
 The panel contains two tabs, labeled “Tools” and “Elements”.  Click on the tabs to select one of these views – the SVG tool palette, or the SVG elements list.
 
-<img src="/wordpress/wp-content/uploads/2016/12/macsvg-tools-and-elements.png" width="550" height="336" alt="macsvg-tools-and-elements" />
+<img src="/wordpress/wp-content/uploads/2016/12/macsvg-tools-and-elements.png" width="614" height="228" alt="macsvg-tools-and-elements" />
 
 The tools palette contains buttons for drawing new SVG elements into the web view, and buttons for selecting an editing mode for existing elements.
 

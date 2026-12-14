@@ -6,7 +6,7 @@ permalink: /user-guide/macsvg-user-interface/plug-in-editors/image-element-edito
 
 The image Element Editor contains controls for managing \<image\> elements.  It allows image data to be imported in various ways, and it supports using the “xlink:href” attribute to either contain a URL to an image file, or to embed the image data directly into the SVG document.  Two encoding options are available for embedding images: PNG and JPEG formats.  The image URL is also stored in the “xlink:role” attribute, which allows the editor to easily switch the image element to use either the URL, or embedded image data.
 
-<img src="/wordpress/wp-content/uploads/2016/12/image_element_editor.png" width="300" height="424" alt="image_element_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/image_element_editor.png" width="342" height="585" alt="image_element_editor" />
 
 ### Importing images
 

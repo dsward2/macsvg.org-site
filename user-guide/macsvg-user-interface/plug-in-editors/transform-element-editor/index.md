@@ -10,7 +10,7 @@ Five icons are displayed in the transform Attribute Editor are used to create ne
 
 Click one of transform icons to add a new transform operation to the the table.  The highlighted row in the table indicates the current selection.
 
-<img src="/wordpress/wp-content/uploads/2016/12/transform_attribute_editor.png" width="343" height="626" alt="transform_attribute_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/transform_attribute_editor.png" width="342" height="585" alt="transform_attribute_editor" />
 
 When a transform operation is selected in the table, the mouse can be used to interactively edit the transform values in the web view.  In order to transfer control of the mouse to the transform Attribute Editor, select the Plug-in Tool in the SVG tools palette:
 

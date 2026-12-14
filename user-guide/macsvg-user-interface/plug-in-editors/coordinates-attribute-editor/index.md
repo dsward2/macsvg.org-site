@@ -6,7 +6,7 @@ permalink: /user-guide/macsvg-user-interface/plug-in-editors/coordinates-attribu
 
 The Coordinates Attribute Editor is available for setting attributes like “x”, “y”, “width” and “height”.
 
-<img src="/wordpress/wp-content/uploads/2016/12/coordinate_attributes_editor.png" width="309" height="341" alt="coordinate_attributes_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/coordinate_attributes_editor.png" width="342" height="585" alt="coordinate_attributes_editor" />
 
 The attributes shown in the Coordinates Attribute Editor are context-sensitive.  The panel shown above is for editing a \<rect\> element.  For a \<circle\> element, a different set of attributes will be displayed for editing: “cx”, “cy”, and “r”.
 

@@ -8,12 +8,12 @@ The style Attribute Editor is a feature for editing the in-line ‘style’ attr
 
 The style Attribute Editor is not relevant to the \<style\> element.  Instead, this editor operates on the ‘style’ attribute of a  SVG XML element.
 
-<img src="/wordpress/wp-content/uploads/2017/01/style_attribute_editor.png" width="340" height="616" alt="style_attribute_editor" />
+<img src="/wordpress/wp-content/uploads/2017/01/style_attribute_editor.png" width="342" height="585" alt="style_attribute_editor" />
 
  
 
-<img src="/wordpress/wp-content/uploads/2017/01/style_attribute_editor_properties.png" width="337" height="339" alt="style_attribute_editor_properties" />
+<img src="/wordpress/wp-content/uploads/2017/01/style_attribute_editor_properties.png" width="342" height="585" alt="style_attribute_editor_properties" />
 
  
 
-<img src="/wordpress/wp-content/uploads/2017/01/style_attribute_editor_values.png" width="338" height="335" alt="style_attribute_editor_values" />
+<img src="/wordpress/wp-content/uploads/2017/01/style_attribute_editor_values.png" width="342" height="585" alt="style_attribute_editor_values" />

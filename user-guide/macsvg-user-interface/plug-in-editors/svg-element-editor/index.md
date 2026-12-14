@@ -6,7 +6,7 @@ permalink: /user-guide/macsvg-user-interface/plug-in-editors/svg-element-editor/
 
 The \<svg\> Element Editor is used for editing the \<svg\> element.  The root element of an SVG document should always be an \<svg\> element, but additional \<svg\> elements may be contained in the SVG document too.
 
-<img src="/wordpress/wp-content/uploads/2016/12/svg_element_editor.png" width="349" height="389" alt="svg_element_editor" />
+<img src="/wordpress/wp-content/uploads/2016/12/svg_element_editor.png" width="342" height="585" alt="svg_element_editor" />
 
 This editor contains controls for setting the “viewBox” attribute, and the “width” and “height” attributes.
 

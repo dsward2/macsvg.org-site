@@ -8,7 +8,7 @@ macSVG includes a built-in HTTP server, which allows a document to be quickly p
 
 By default, the HTTP server is not enabled.  To enable or disable the HTTP server, choose the Preferences… command under macSVG menu, and set the checkbox labeled “Enable HTTP Server” accordingly.  The port number for the HTTP server can also be set in macSVG Preferences.  The default port number is 8080.
 
-<img src="/wordpress/wp-content/uploads/2016/12/macsvg_preferences_window.png" width="350" height="124" alt="macsvg_preferences_window" />
+<img src="/wordpress/wp-content/uploads/2016/12/macsvg_preferences_window.png" width="440" height="716" alt="macsvg_preferences_window" />
 
 *New after macSVG 1.2:* the server accepts connections only from your own Mac unless you also turn on “Allow access from other devices”, which is off by default. While it is off, the preview address uses `localhost` and the share button is disabled. Turn it on before connecting from phones, tablets or other computers as described below.
 
@@ -20,7 +20,7 @@ Click “Allow” to enable macSVG’s built-in HTTP server to receive connectio
 
 The easiest way to test the HTTP server is to click on the button in the SVG tools palette labeled with the URL of the server –
 
-<img src="/wordpress/wp-content/uploads/2016/12/tool_palette_and_controls.png" width="259" height="248" alt="tool_palette_and_controls" />
+<img src="/wordpress/wp-content/uploads/2016/12/tool_palette_and_controls.png" width="300" height="248" alt="tool_palette_and_controls" />
 
 In this case, the button is labeled “https://192.168.10.8:8080”.  In most cases, a different URL will be displayed on your Mac.
 

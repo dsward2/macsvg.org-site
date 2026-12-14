@@ -12,6 +12,6 @@ This editor makes a best-effort attempt to be context-sensitive, and show only 
 
 In this illustration, a \<rect\> element is selected, and the “stroke” attribute is selected in the Valid Attributes table.  The style attribute can be added to the element by clicking on the plus (+) button, or by using a drag-and-drop mouse operation to drop a new style attribute into the table of element attributes..
 
-<img src="/wordpress/wp-content/uploads/2016/12/valid_attributes_list.png" width="499" height="625" alt="valid_attributes_list" />
+<img src="/wordpress/wp-content/uploads/2016/12/valid_attributes_list.png" width="342" height="585" alt="valid_attributes_list" />
 
 *New after macSVG 1.2:* the SVG 2 attributes `href` (wherever `xlink:href` is allowed) and `paint-order` are included in the lists.

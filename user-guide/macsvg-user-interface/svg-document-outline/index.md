@@ -20,7 +20,7 @@ A SVG element is visually represented as a row with a folder icon, the SVG tag
 
 When one or more elements are selected in the outline view, a bullseye target will indicate the active target element for editing operations.  Multiple elements can be selected, but only one element can be the active target for some purposes, such as editing attributes.
 
-<img src="/wordpress/wp-content/uploads/2016/12/svg-document-outline.png" width="299" height="366" alt="svg-document-outline" />
+<img src="/wordpress/wp-content/uploads/2016/12/svg-document-outline.png" width="300" height="332" alt="svg-document-outline" />
 
 Elements can be expanded or collapsed by clicking on the disclosure triangles to reveal or hide the child elements and nodes.  In most cases, clicking on an element row to select it will automatically select all of the child element rows as well.
 
@@ -47,11 +47,11 @@ An important feature of the outline view is the ability to move elements to dif
 
 In this example, note that the elements at the end of the document are drawn in front of the previous elements.  The “green_polygon” is the last element in the outline, so it is the frontmost element in the web view –
 
-<img src="/wordpress/wp-content/uploads/2016/12/element-order-1.png" width="777" height="360" alt="element-order-1" />
+<img src="/wordpress/wp-content/uploads/2016/12/element-order-1.png" width="800" height="302" alt="element-order-1" />
 
 After switching the positions of the “orange_circle” and “green_polygon” elements, the orange circle is now the last element in the outline structure, and the frontmost element in the web view –
 
-<img src="/wordpress/wp-content/uploads/2016/12/element-order-2.png" width="777" height="360" alt="element-order-2" />
+<img src="/wordpress/wp-content/uploads/2016/12/element-order-2.png" width="800" height="302" alt="element-order-2" />
 
 Long story short – the items at the end of a SVG document will be superimposed over the previous items.
 
