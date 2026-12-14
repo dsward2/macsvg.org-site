@@ -13,6 +13,7 @@ The Plug-Ins menu contains tools that create new elements or change the coordina
 | [Transform Elements Base Coordinates](#transform-elements-base-coordinates) | Moves, scales or rotates elements by changing their coordinates |
 | [Bezier Circle Path Generator](#bezier-circle-path-generator) | Draws a circle as a path made of Bezier curves |
 | [Path Text Generator](#path-text-generator) | Converts text to path outlines |
+| [Polygon Generator](#polygon-generator) | Creates polygons, stars, gears and other shapes (after version 1.2) |
 
 ## Pie Chart Generator
 
@@ -84,6 +85,25 @@ The result is a \<path\> element made of cubic Bezier curves, with a black outli
 The text becomes path outlines inside a group (`<g id="textToPathGroup">`): either one \<path\> element for the whole text, or one for each character, which lets you style or animate the characters separately. The paths are filled black with no stroke.
 
 The outlines look the same on every computer, without needing the font. They can no longer be edited as text, so use a [\<text\> element](/user-guide/svg-text-and-font-elements/) when the words may change or should be searchable.
+
+## Polygon Generator
+
+*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+
+1. Choose a shape.
+2. Set its size fields, which change with the shape, then the center, rotation, fill, stroke and stroke width.
+3. Click “Generate”. The center starts in the middle of the canvas, and Undo removes the new shape.
+
+| Shape | Settings | Creates |
+|---|---|---|
+| Polygon | Sides (3 to 360), radius | `<polygon>` |
+| Star | Points (3 to 360), radius, inner radius | `<polygon>` |
+| Gear | Teeth, outer, root and hole radius | `<path>` |
+| Spiral | Turns, outer and start radius | Open `<path>` with no fill |
+| Hexagon Grid | Columns, rows, cell radius, gap (up to 2500 hexagons) | Group of polygons |
+| Arrow, Double Arrow | Length, head length, shaft width, head width | `<polygon>` |
+| Cross | Radius, arm width | `<polygon>` |
+| Heart | Width, height | `<path>` |
 
 ## Where new elements are placed
 

@@ -28,6 +28,10 @@ To deselect an element when multiple elements are selected, use the SVG document
 
 The Edit menu contains the useful Select All (⌘-A) and Select None (⌘-D) commands.
 
+### Right-click menu
+
+*New after macSVG 1.2.* Right-click an element in the drawing for Cut, Copy, Paste and “Reveal in Outline”, which shows the selected items in the [document outline](/user-guide/macsvg-user-interface/svg-document-outline/).
+
 ### Drawing new elements
 
 These SVG elements can be created by “drawing” directly in the web view:
@@ -43,6 +47,8 @@ These SVG elements can be created by “drawing” directly in the web view:
 - \<image\>
 
 The SVG tool palette contains a button for creating each of those elements.  The details for creating each of those elements is described in the documentation for the SVG tool palette.
+
+Versions after 1.2 also have a [freehand tool](/user-guide/macsvg-user-interface/tools-and-elements/), and magnifier and hand tools for moving around the drawing.
 
 ### Editing existing elements
 

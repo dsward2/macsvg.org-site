@@ -10,6 +10,8 @@ By default, the HTTP server is not enabled.  To enable or disable the HTTP ser
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg_preferences_window.png" width="350" height="124" alt="macsvg_preferences_window" />
 
+*New after macSVG 1.2:* the server accepts connections only from your own Mac unless you also turn on “Allow access from other devices”, which is off by default. While it is off, the preview address uses `localhost` and the share button is disabled. Turn it on before connecting from phones, tablets or other computers as described below.
+
 When the HTTP server is activated for the first time, macOS will request permission for the application to accept incoming network connections –
 
 <img src="/wordpress/wp-content/uploads/2016/12/accept-connections.png" width="420" height="178" alt="accept-connections" />

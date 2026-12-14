@@ -10,6 +10,8 @@ permalink: /
 
 **July 16, 2022 – [macSVG v1.2 is released](https://github.com/dsward2/macSVG/releases/), adding native support for Macs with Apple Silicon M1/M2 processors.** See the [Release Notes](https://github.com/dsward2/macSVG/blob/master/RELEASE-NOTES.md) for details.
 
+**In development, after 1.2:** [AI apps can view and edit your drawings](/user-guide/using-ai-apps-with-macsvg/), new drawing tools, more path functions, a Polygon Generator and animated GIF export. See the [Release Notes](/macsvg-release-notes/).
+
 ------------------------------------------------------------------------
 
 macSVG is a [MIT-licensed](https://en.wikipedia.org/wiki/MIT_License) open-source macOS application for designing and editing Scalable Vector Graphics (SVG) content for [HTML5](https://en.wikipedia.org/wiki/HTML5) web pages, mobile apps, animation design, and general graphics usage.

@@ -4,6 +4,35 @@ title: "macSVG Release Notes"
 permalink: /macsvg-release-notes/
 ---
 
+### macSVG 1.3 – in development
+
+These changes are in the [source code](https://github.com/dsward2/macSVG), not yet in a released download.
+
+**New**
+
+- [AI apps can view and edit documents](/user-guide/using-ai-apps-with-macsvg/) through a built-in MCP server.
+- [Magnifier, hand, freehand and transform tools](/user-guide/macsvg-user-interface/tools-and-elements/) in the tool palette.
+- [More path functions](/user-guide/macsvg-user-interface/plug-in-editors/path-element-editor/): split, join, close, duplicate, transform points, and use a path as a clip path or motion path.
+- [Polygon Generator](/plug-ins-menu-functions/#polygon-generator) plug-in.
+- Animated GIF export.
+- Right-click menu on the drawing, Reveal Selected Items in Outline, and Reveal in Finder.
+- The SVG 2 `href` and `paint-order` attributes are recognized.
+- The HTTP server accepts other devices only when you allow it.
+
+**Fixed**
+
+- Selection handles for `<use>` elements, animated text and lines, and `animateMotion` with `mpath`.
+- Closed paths losing their closing segment.
+- Pasting elements that use `xlink:href`.
+- Scaling in exported HTML5 video.
+- Crashes opening some animation durations, selecting some animated elements and editing text paths.
+- A save failure caused by a repeated namespace declaration.
+- Placement of new pie charts, and the layout of the web color table.
+
+For earlier versions, see the [full release notes on GitHub](https://github.com/dsward2/macSVG/blob/master/RELEASE-NOTES.md).
+
+------------------------------------------------------------------------
+
 ### macSVG 1.0.1 – Released April 3, 2017
 
 A path editing bug was fixed for cubic curve segments. The bug caused some incorrect path editing handles to be drawn in the web view.

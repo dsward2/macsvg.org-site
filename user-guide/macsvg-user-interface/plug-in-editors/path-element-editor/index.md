@@ -49,7 +49,7 @@ Click the “Edit” or “Add” button to edit an existing path segment or ins
 
 The “Subdivide” button will divide a selected path segment into two separate segments of equal length (in most cases).
 
-The Segments tab includes an option to highlight the segment currently highlighted in the table.  Set the “Highlight selected segment” checkbox to enable this option.  The highlighted segment will be displayed with the specified color and stroke-width.  In this example, the third path segment – a cubic curve – is highlighted with a bold red line, and an arrow marker indicating the direction of the path:
+The Segments tab includes an option to highlight the segment currently highlighted in the table.  Set the “Highlight selected segment” checkbox to enable this option (after version 1.2, it starts checked and remembers your choice).  The highlighted segment will be displayed with the specified color and stroke-width.  In this example, the third path segment – a cubic curve – is highlighted with a bold red line, and an arrow marker indicating the direction of the path:
 
 <img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_highlight.png" width="473" height="354" alt="path_element_editor_segments_highlight" />
 
@@ -59,19 +59,45 @@ The Path Element Functions menu contains several useful commands for managing pa
 
 <img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_functions.png" width="337" height="313" alt="path_element_editor_functions" />
 
+Choose a function, set any options shown below the menu, then perform it.
+
+**Converting and rearranging**
+
 - Convert to Absolute Coordinates
-- Convert to Relative Coordinates (not implemented yet)
+- Convert to Relative Coordinates (new after 1.2): every command after the opening move becomes relative
 - Convert Curves to Absolute Cubic Bezier
 - Convert Path to Absolute Cubic Bezier (except elliptical arcs)
 - Scale Path Coordinates
 - Rotate Path Coordinates
 - Reverse Path
-- Flip Path Horizontally
+- Flip Path Horizontally
 - Flip Path Vertically
 - Mirror Path Horizontally
 - Mirror Path Vertically
+- Rotate Path Segments Left and Right: move the segments one place earlier or later in the path
 
-These functions operate on the base coordinate data in the path element’s “d” attribute.  No transform attributes are added to the path element.
+These functions operate on the base coordinate data in the path element’s “d” attribute.  No transform attributes are added to the path element.
+
+### Functions added after macSVG 1.2
+
+*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+
+| Function | What it does |
+|---|---|
+| Join Paths | Adds the path chosen in “Join with” to this one. Where one starts where the other ends, they usually become one continuous line. Refused if the two have different transforms, or if removing the other path would lose child elements or break a reference. |
+| Split Path | Starts a second path at the segment selected in the Segments table. |
+| Close Path | Closes the last subpath without moving any point. |
+| Radial Duplicate Path | Places copies around a center, over a sweep angle. |
+| Linear Duplicate Path | Places copies in a line, with a direction and spacing. You can pick where the next copy goes on the canvas. |
+| Transform Path Points | Translates, scales, rotates or skews the path data, or applies the path's `transform` attribute to its points (stroke width is not rescaled). |
+| Multi-Vertex Select | Click points or drag a box on the canvas. Perform it again to finish. |
+| Transform Selected Path Points | Translates, scales, rotates or skews the points selected with Multi-Vertex Select. |
+| Use Path in Clip-Path | Clips the chosen element to the shape of this path. |
+| Use Path in AnimateMotion | Moves the chosen element along this path, for a set number of seconds. |
+
+The duplicate functions can make separate paths, `<use>` references to the original, or one combined path.
+
+For Rotate, Scale and Skew of path points, you can enter a center, or leave it empty to use the center of the affected points. “Set center on canvas” picks it with a click, snapping to nearby points, and a crosshair shows the center that will be used.
 
 For more information about using the path Element editor, see these pages:
 

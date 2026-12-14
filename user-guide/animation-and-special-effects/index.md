@@ -258,3 +258,9 @@ Test HTML content in each browser you need to support. In particular, Safari may
 - [All macSVG examples](/examples/)
 - [SVG animation specification](https://www.w3.org/TR/SVG11/animate.html)
 - [SVG filter effects specification](https://www.w3.org/TR/SVG11/filters.html)
+
+## Exporting an animation
+
+The SVG menu's “Generate HTML5 Video…” records an animation as a video.
+
+*New after macSVG 1.2:* “Export Animated GIF…” records it as a GIF that loops forever. Choose the start and end times and the frame rate; the frame at the end time is left out, so that a loop does not show the same picture twice.

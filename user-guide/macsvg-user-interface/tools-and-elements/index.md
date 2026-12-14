@@ -14,7 +14,7 @@ The tools palette contains buttons for drawing new SVG elements into the web vi
 
 ### The SVG Tools Palette
 
-The SVG tool palette contains 12 buttons – three for cursor selection, and nine for drawing SVG shapes in the web view.
+The SVG tool palette contains three buttons for cursor selection and nine for drawing SVG shapes in the web view. Versions after 1.2 add a fourth row with four more: magnifier, hand, freehand and transform.
 
 The palette also contains controls for setting the stroke width, and the stroke and fill colors, for drawing new elements in the web view.
 
@@ -65,6 +65,15 @@ The image tool is used to place images in the web view.  See the [SVG Image Ele
 <img src="/wordpress/wp-content/uploads/2016/12/path_tool.png" width="138" height="115" alt="path_tool" />
 
 The path tool is used to draw path segments in the web view.  See the [SVG Path Elements](/user-guide/svg-path-elements/) section for more information about using this tool
+
+#### The magnifier, hand, freehand and transform tools
+
+*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+
+- **Magnifier:** click the drawing to zoom in 2x at the pointer. Option-click to zoom out.
+- **Hand:** drag to move the view around a drawing that is larger than the window. The magnifier and hand tools change the view only; they never select or edit elements.
+- **Freehand:** drag to draw, and release to create a smooth \<path\> element made of cubic Bezier curves. It uses the current stroke color and width, with no fill. A click without dragging draws nothing.
+- **Transform:** select an element, then click this tool to edit its `transform` attribute with the mouse in the [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-element-editor/). Click the active tool again to cycle through translate, scale, rotate, skewX and skewY; the icon shows the current one.
 
 ### The SVG Elements List
 

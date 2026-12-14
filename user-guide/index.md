@@ -38,4 +38,5 @@ permalink: /user-guide/
 - [Importing Resources into the SVG Document](/user-guide/importing-graphics-elements/)
 - [Animation and Special Effects](/user-guide/animation-and-special-effects/)
 - [Rapid Testing With Built-in HTTP Server](/user-guide/rapid-testing-with-built-in-http-server/)
+- [Using AI Apps With macSVG (MCP)](/user-guide/using-ai-apps-with-macsvg/)
 - [Using macSVG with other software](/user-guide/using-macsvg-with-wordpress/)

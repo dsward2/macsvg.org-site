@@ -1,0 +1,55 @@
+---
+layout: default
+title: "Using AI Apps With macSVG (MCP)"
+permalink: /user-guide/using-ai-apps-with-macsvg/
+---
+
+*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+
+macSVG includes a [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server. An AI app that supports MCP can look at your open documents and, if you allow it, draw and change them while you watch. macSVG does not include an AI service of its own: you use your AI app and its account.
+
+The server is off until you turn it on.
+
+## Setting it up
+
+1. Choose “Preferences…” in the macSVG menu.
+2. Turn on “Allow AI apps to view documents (MCP)”.
+3. If the AI app may edit your drawings, also turn on “Allow AI apps to change documents”.
+4. Click the button for your AI app and follow the steps. macSVG adds itself to that app's settings, keeping a backup of the old settings file. macOS asks you to choose the file or folder once.
+5. Click “OK”, and keep macSVG open while the AI app works.
+
+There are buttons for Claude Code, the Claude desktop app, Visual Studio Code, Codex (also used by the ChatGPT desktop app), Grok Build and Google Antigravity. macSVG has been used with Claude Code and Claude Desktop; setup for the other apps has not been confirmed with those apps. Quit Claude Desktop before setting it up. If macSVG cannot safely change a settings file, “Copy Instead” gives you the text to paste yourself.
+
+While AI access is on, each document window's title bar shows “AI access: can edit”, “view only” or “not running”. Click it to open the settings.
+
+## What the AI app can do
+
+| Tool | What it does | Needs “change documents” |
+|---|---|---|
+| `list_documents` | Lists the open documents and their canvas sizes | No |
+| `get_outline`, `get_elements`, `get_selection` | Reads the element tree, the SVG source and your selection | No |
+| `render_preview` | Makes a picture of the document or one element, also at chosen times in an animation | No |
+| `set_animation_state` | Plays, pauses or turns off animation in the document window | No |
+| `add_elements`, `set_attributes`, `replace_element`, `delete_elements` | Changes the drawing | Yes |
+| `new_document` | Opens a new, untitled SVG document | Yes |
+| `save_document` | Asks you to save; macSVG shows a confirmation or the Save panel | Yes |
+
+Each change is one step of Undo. To watch a drawing take shape, ask the AI app to work in small steps, the background first.
+
+For example:
+
+- “Draw a lighthouse on a cliff in the open macSVG document, one part at a time.”
+- “Look at my selection and make its colors warmer.”
+- “Animate the sun rising, then play it.”
+
+## Prompts, resources and instructions
+
+AI apps that show MCP prompts offer three from macSVG: “Animate a scene”, “Draw step by step” and “Explain this drawing”. Open documents are also offered as MCP resources, for AI apps that let you attach them.
+
+The “Instructions for AI apps” box in the settings holds the guidance macSVG gives the AI app. You can edit it, and “Restore Default” puts the original text back.
+
+## Privacy and safety
+
+- The server accepts connections only from your Mac, and only with a private token that the setup buttons copy for you. “Reset Token…” disconnects every app until you set it up again.
+- **Whatever the AI app reads from a document, including hidden text, is sent to its AI service.** Turn the settings off when working on documents that must stay private.
+- SVG sent by the AI app is checked: scripts, event handlers and links to anything outside the document are refused. Content already in a file you open is not filtered.

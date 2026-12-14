@@ -10,7 +10,7 @@ permalink: /user-guide/macsvg-user-interface/menu-commands/
 
 The macSVG menu contains the usual application menu items.
 
-The Preferences menu command is not implemented yet, so it is currently disabled.   A Preferences panel will be added in a future release.
+“Preferences…” has the settings for the [built-in HTTP server](/user-guide/rapid-testing-with-built-in-http-server/) and, after version 1.2, for [AI apps](/user-guide/using-ai-apps-with-macsvg/).
 
 ------------------------------------------------------------------------
 
@@ -18,7 +18,9 @@ The Preferences menu command is not implemented yet, so it is currently disabled
 
 <img src="/wordpress/wp-content/uploads/2016/11/file_menu.png" width="321" height="275" alt="file_menu" />
 
-The File menu contains the standard macOS commands to create a new SVG document, open an existing document, and save documents.
+The File menu contains the standard macOS commands to create a new SVG document, open an existing document, and save documents.  Documents can also be opened and saved over a network connection.
+
+*New after macSVG 1.2:* “Reveal in Finder” selects the document's file in a Finder window.
 
 ------------------------------------------------------------------------
 
@@ -28,6 +30,8 @@ The File menu contains the standard macOS commands to create a new SVG document,
 
 The Edit menu contains the usual commands for Undo/Redo, Cut/Copy/Paste, Select All/Select None, etc.
 
+*New after macSVG 1.2:* “Reveal Selected Items in Outline” shows the current selection in the document outline.
+
 ------------------------------------------------------------------------
 
 ### **SVG menu**
@@ -35,6 +39,10 @@ The Edit menu contains the usual commands for Undo/Redo, Cut/Copy/Paste, Select 
 <img src="/wordpress/wp-content/uploads/2016/11/svg_menu.png" width="269" height="335" alt="svg_menu" />
 
 The Zoom In/Zoom Out commands apply a CSS style attribute to the \<svg\> element, setting the “zoom” value to double or half of the current zoom value.
+
+The SVG menu also exports images and HTML5 video, and generates Core Graphics code.
+
+*New after macSVG 1.2:* “Export Animated GIF…” records an animation as a looping GIF. It uses the same settings sheet as video export, with 25 frames per second by default (1 to 50), on a white background. Long or large animations can need a lot of memory; Cancel stops the export.
 
 ------------------------------------------------------------------------
 
