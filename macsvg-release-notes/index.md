@@ -14,6 +14,8 @@ These changes are in the [source code](https://github.com/dsward2/macSVG), not y
 - [Magnifier, hand, freehand and transform tools](/user-guide/macsvg-user-interface/tools-and-elements/) in the tool palette.
 - [More path functions](/user-guide/macsvg-user-interface/plug-in-editors/path-element-editor/): split, join, close, duplicate, transform points, and use a path as a clip path or motion path.
 - [Polygon Generator](/plug-ins-menu-functions/#polygon-generator) plug-in.
+- [Settings for new image elements](/user-guide/svg-image-elements/#settings-for-new-image-elements): link or embed the picture, and keep it in `defs` with `use` elements.
+- The Settings window is laid out in two columns.
 - Animated GIF export.
 - Right-click menu on the drawing, Reveal Selected Items in Outline, and Reveal in Finder.
 - The SVG 2 `href` and `paint-order` attributes are recognized.
@@ -27,6 +29,7 @@ These changes are in the [source code](https://github.com/dsward2/macSVG), not y
 - Scaling in exported HTML5 video.
 - Crashes opening some animation durations, selecting some animated elements and editing text paths.
 - A save failure caused by a repeated namespace declaration.
+- The Image Element Editor showing “Link to Image” for embedded pictures.
 - Placement of new pie charts, and the layout of the web color table.
 
 For earlier versions, see the [full release notes on GitHub](https://github.com/dsward2/macSVG/blob/master/RELEASE-NOTES.md).

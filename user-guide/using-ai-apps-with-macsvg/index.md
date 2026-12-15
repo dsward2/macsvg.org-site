@@ -12,7 +12,7 @@ The server is off until you turn it on.
 
 ## Setting it up
 
-1. Choose “Preferences…” in the macSVG menu.
+1. Choose “Settings…” in the macSVG menu (“Preferences…” on older versions of macOS).
 2. Turn on “Allow AI apps to view documents (MCP)”.
 3. If the AI app may edit your drawings, also turn on “Allow AI apps to change documents”.
 4. Click the button for your AI app and follow the steps. macSVG adds itself to that app's settings, keeping a backup of the old settings file. macOS asks you to choose the file or folder once.
@@ -47,6 +47,12 @@ For example:
 AI apps that show MCP prompts offer three from macSVG: “Animate a scene”, “Draw step by step” and “Explain this drawing”. Open documents are also offered as MCP resources, for AI apps that let you attach them.
 
 The “Instructions for AI apps” box in the settings holds the guidance macSVG gives the AI app. You can edit it, and “Restore Default” puts the original text back.
+
+## Pictures
+
+An AI app cannot add links to the web, and it cannot practically type out a picture's data. To add a sample picture it sets `xlink:href="macsvg:sample-image"` on an \<image\> or \<feImage\> element, and macSVG replaces that with embedded Mona Lisa data (JPEG, or PNG if you chose it).
+
+Your [settings for new image elements](/user-guide/svg-image-elements/#settings-for-new-image-elements) are added to the instructions macSVG gives the AI app: an embed choice asks for embedded pictures, and “Image in defs, shown by use” asks for \<image\> in \<defs\> with \<use\> elements. These are requests that the AI app may or may not follow. Reconnect the AI app after changing them.
 
 ## Privacy and safety
 

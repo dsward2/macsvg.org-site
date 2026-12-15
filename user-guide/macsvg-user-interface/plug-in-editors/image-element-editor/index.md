@@ -8,6 +8,16 @@ The image Element Editor contains controls for managing \<image\> elements.  I
 
 <img src="/wordpress/wp-content/uploads/2016/12/image_element_editor.png" width="342" height="585" alt="image_element_editor" />
 
+### New image settings and \<use\> elements
+
+*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+
+The [settings for new image elements](/user-guide/svg-image-elements/#settings-for-new-image-elements) choose whether new pictures are linked or embedded, and whether they are placed on the canvas or kept in \<defs\>. With an embed choice, the editor preselects “Embed JPEG” or “Embed PNG” when you load a picture.
+
+The editor also opens when you select a \<use\> element that shows an image. It then edits that shared \<image\>, so every \<use\> of it changes.
+
+<img src="/wordpress/wp-content/uploads/2016/12/image_defs_use.png" width="1234" height="776" alt="Two use elements showing one image kept in defs, with the Image Element Editor open" />
+
 ### Importing images
 
 The main feature of the image Element Editor is an image well where image files and SVG files can be used with drag-and-drop operations to import images.  Several dragging sources are supported, such as dragging an image from the Safari web browser, or a file icon from the Finder desktop.  The image well (which is actually a small WebKit web view) will also show the current image after it is selected by one of these alternate methods:
