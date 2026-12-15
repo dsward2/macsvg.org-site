@@ -44,6 +44,16 @@ The SVG menu also exports images and HTML5 video, and generates Core Graphics co
 
 *New after macSVG 1.2:* “Export Animated GIF…” records an animation as a looping GIF. It uses the same settings sheet as video export, with 25 frames per second by default (1 to 50), on a white background. Long or large animations can need a lot of memory; Cancel stops the export.
 
+*New after macSVG 1.2:* “Set Export Length…”, “Set Export Length to Estimated Loop” and “Clear Export Length” choose how many seconds of an animation the video, GIF and image exports include. See [Export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) in the timeline page. “Estimated Loop” is dimmed when nothing in the document animates, and “Clear” when no length is stored.
+
+*New after macSVG 1.2:* “Element ID Tools…” opens a sheet for the \<id\> attributes of elements. Choose what to change: the selected elements, the selected elements and everything inside them, or all elements in the document. Then choose an action:
+
+- **Assign ids to elements that have none.**
+- **Rename duplicate ids.** The first element in the document keeps its id.
+- **Replace every id with a new one.** References in `url(#…)`, `href="#…"` and animation `begin` and `end` timing are updated to the new ids.
+
+The new ids are made from the element name and a number, such as `rect1`, or from a name prefix that you type. A line in the sheet counts the elements in scope and how many ids will change, and each action is one step of Undo.
+
 ------------------------------------------------------------------------
 
 ### **Plug-ins menu**

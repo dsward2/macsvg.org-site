@@ -16,7 +16,10 @@ These changes are in the [source code](https://github.com/dsward2/macSVG), not y
 - [Polygon Generator](/plug-ins-menu-functions/#polygon-generator) plug-in.
 - [Settings for new image elements](/user-guide/svg-image-elements/#settings-for-new-image-elements): link or embed the picture, and keep it in `defs` with `use` elements.
 - The Settings window is laid out in two columns.
-- Animated GIF export.
+- Animated GIF export, and an [export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) for video and GIF: stored in the document, estimated from the animations as a seamless loop, set in the timeline or the SVG menu, and shown beside the current time.
+- [Timeline mouse controls](/user-guide/macsvg-user-interface/animation-timeline/#using-the-mouse): drag to scroll, click to select, and a right-click menu on the timeline and the list of animation elements.
+- [Element ID Tools](/user-guide/macsvg-user-interface/menu-commands/#svg-menu) in the SVG menu: assign missing ids, rename duplicate ids, or replace every id.
+- AI apps: a new `set_export_duration` tool, animations that start playing by themselves, a new document that takes the size of the open one, and an optional “Claude's view” window that shows the pictures an AI app previews.
 - Right-click menu on the drawing, Reveal Selected Items in Outline, and Reveal in Finder.
 - The SVG 2 `href` and `paint-order` attributes are recognized.
 - The HTTP server accepts other devices only when you allow it.

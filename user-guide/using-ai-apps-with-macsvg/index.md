@@ -30,23 +30,28 @@ While AI access is on, each document window's title bar shows “AI access: can 
 | `get_outline`, `get_elements`, `get_selection` | Reads the element tree, the SVG source and your selection | No |
 | `render_preview` | Makes a picture of the document or one element, also at chosen times in an animation | No |
 | `set_animation_state` | Plays, pauses or turns off animation in the document window | No |
+| `set_export_duration` | Sets the [export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) for video and GIF export, or removes it. `list_documents` shows the stored length and macSVG's estimate | Yes |
 | `add_elements`, `set_attributes`, `replace_element`, `delete_elements` | Changes the drawing | Yes |
 | `new_document` | Opens a new, untitled SVG document | Yes |
 | `save_document` | Asks you to save; macSVG shows a confirmation or the Save panel | Yes |
 
-Each change is one step of Undo. To watch a drawing take shape, ask the AI app to work in small steps, the background first.
+Each change is one step of Undo. To watch a drawing take shape, ask the AI app to work in small steps, the background first. A new document is opened at the size of the document that is already open, unless you ask for another size.
 
 For example:
 
 - “Draw a lighthouse on a cliff in the open macSVG document, one part at a time.”
 - “Look at my selection and make its colors warmer.”
-- “Animate the sun rising, then play it.”
+- “Animate the sun rising.” The AI app starts the animation playing as soon as it has checked it.
 
 ## Prompts, resources and instructions
 
 AI apps that show MCP prompts offer three from macSVG: “Animate a scene”, “Draw step by step” and “Explain this drawing”. Open documents are also offered as MCP resources, for AI apps that let you attach them.
 
 The “Instructions for AI apps” box in the settings holds the guidance macSVG gives the AI app. You can edit it, and “Restore Default” puts the original text back.
+
+## Claude's view
+
+Turn on “Show what AI apps preview in a floating window” in the settings (it is available while AI access is on) to watch what the AI app sees. Each preview it makes appears in a small window titled “Claude's view”, with a caption (document, time in the animation, size) and a strip of the last 18 pictures to click through. The window never takes the keyboard focus or changes your documents. Turning the setting off closes it.
 
 ## Pictures
 

@@ -264,3 +264,5 @@ Test HTML content in each browser you need to support. In particular, Safari may
 The SVG menu's “Generate HTML5 Video…” records an animation as a video.
 
 *New after macSVG 1.2:* “Export Animated GIF…” records it as a GIF that loops forever. Choose the start and end times and the frame rate; the frame at the end time is left out, so that a loop does not show the same picture twice.
+
+*New after macSVG 1.2:* the End Time starts as the document's [export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length): the length you stored, or an estimate of one seamless loop, or 5 seconds when nothing animates.
