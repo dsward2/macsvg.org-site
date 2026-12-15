@@ -32,7 +32,11 @@ The “begin” attribute value can also based on another animation’s “begin
 - **Click** a row to select its animation element in the elements outline.
 - **Right-click** a row for a menu: select the animation element, select the element it animates, assign a unique id to either one (dimmed when it already has an id), scroll to the start, and the export length commands.
 
+<img src="/wordpress/wp-content/uploads/2016/12/timeline_context_menu.png" width="313" height="294" alt="The menu shown by right-clicking in the timeline" />
+
 Right-clicking a row in the list of animation elements, on the left, shows the same menu for that row.
+
+<img src="/wordpress/wp-content/uploads/2016/12/elements_list_context_menu.png" width="380" height="305" alt="The same menu shown by right-clicking a row in the elements list" />
 
 ## Export length
 

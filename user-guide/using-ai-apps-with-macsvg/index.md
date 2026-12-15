@@ -53,6 +53,8 @@ The “Instructions for AI apps” box in the settings holds the guidance macSVG
 
 Turn on “Show what AI apps preview in a floating window” in the settings (it is available while AI access is on) to watch what the AI app sees. Each preview it makes appears in a small window titled “Claude's view”, with a caption (document, time in the animation, size) and a strip of the last 18 pictures to click through. The window never takes the keyboard focus or changes your documents. Turning the setting off closes it.
 
+<img src="/wordpress/wp-content/uploads/2016/12/claudes_view_panel.png" width="540" height="444" alt="The Claude's view window showing five previews of an animation" />
+
 ## Pictures
 
 An AI app cannot add links to the web, and it cannot practically type out a picture's data. To add a sample picture it sets `xlink:href="macsvg:sample-image"` on an \<image\> or \<feImage\> element, and macSVG replaces that with embedded Mona Lisa data (JPEG, or PNG if you chose it).

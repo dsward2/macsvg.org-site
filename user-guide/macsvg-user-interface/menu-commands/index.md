@@ -36,7 +36,7 @@ The Edit menu contains the usual commands for Undo/Redo, Cut/Copy/Paste, Select 
 
 ### **SVG menu**
 
-<img src="/wordpress/wp-content/uploads/2016/11/svg_menu.png" width="269" height="335" alt="svg_menu" />
+<img src="/wordpress/wp-content/uploads/2016/11/svg_menu.png" width="301" height="475" alt="svg_menu" />
 
 The Zoom In/Zoom Out commands apply a CSS style attribute to the \<svg\> element, setting the “zoom” value to double or half of the current zoom value.
 
@@ -53,6 +53,8 @@ The SVG menu also exports images and HTML5 video, and generates Core Graphics co
 - **Replace every id with a new one.** References in `url(#…)`, `href="#…"` and animation `begin` and `end` timing are updated to the new ids.
 
 The new ids are made from the element name and a number, such as `rect1`, or from a name prefix that you type. A line in the sheet counts the elements in scope and how many ids will change, and each action is one step of Undo.
+
+<img src="/wordpress/wp-content/uploads/2016/12/element_id_tools.png" width="498" height="253" alt="The Element ID Tools sheet" />
 
 ------------------------------------------------------------------------
 
