@@ -45,7 +45,7 @@ For further path conversions, see the [\<path\> Element Editor](/user-guide/macs
 
 <img src="/assets/images/plugins/transform-elements.jpg" width="327" height="315" alt="Transform Elements Base Coordinates dialog">
 
-This command changes the coordinate attributes of the selected elements, such as `x`, `cx`, `points` or `d`. It does not add a `transform` attribute. To add or edit transforms instead, use the [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-element-editor/).
+This command changes the coordinate attributes of the selected elements, such as `x`, `cx`, `points` or `d`. It does not add a `transform` attribute. To add or edit transforms instead, use the [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-attribute-editor/).
 
 1. Select the elements. To include the contents of a group, expand the group in the document outline before selecting it.
 2. Choose the operation: Translate, Scale or Rotate.

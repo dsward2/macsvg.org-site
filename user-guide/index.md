@@ -32,7 +32,7 @@ permalink: /user-guide/
     - [\<svg\> Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/svg-element-editor/)
     - [Text Content Editor](/user-guide/macsvg-user-interface/plug-in-editors/text-content-editor/)
     - [\<text\> Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/text-element-editor/)
-    - [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-element-editor/)
+    - [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-attribute-editor/)
     - [Valid Attributes List](/user-guide/macsvg-user-interface/plug-in-editors/valid-attributes-list/)
   - [Animation Timeline View](/user-guide/macsvg-user-interface/animation-timeline/)
 - [Importing Resources into the SVG Document](/user-guide/importing-graphics-elements/)

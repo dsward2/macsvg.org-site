@@ -73,7 +73,7 @@ The path tool is used to draw path segments in the web view.  See the [SVG Path
 - **Magnifier:** click the drawing to zoom in 2x at the pointer. Option-click to zoom out.
 - **Hand:** drag to move the view around a drawing that is larger than the window. The magnifier and hand tools change the view only; they never select or edit elements.
 - **Freehand:** drag to draw, and release to create a smooth \<path\> element made of cubic Bezier curves. It uses the current stroke color and width, with no fill. A click without dragging draws nothing.
-- **Transform:** select an element, then click this tool to edit its `transform` attribute with the mouse in the [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-element-editor/). Click the active tool again to cycle through translate, scale, rotate, skewX and skewY; the icon shows the current one.
+- **Transform:** select an element, then click this tool to edit its `transform` attribute with the mouse in the [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-attribute-editor/). Click the active tool again to cycle through translate, scale, rotate, skewX and skewY; the icon shows the current one.
 
 ### The SVG Elements List
 

@@ -1,14 +1,20 @@
 ---
 layout: default
 title: "transform Attribute Editor"
-permalink: /user-guide/macsvg-user-interface/plug-in-editors/transform-element-editor/
+permalink: /user-guide/macsvg-user-interface/plug-in-editors/transform-attribute-editor/
 ---
 
 The transform Attribute Editor is used to edit the “transform” attribute of an element like \<rect\> or \<text\>.  The transform attribute adds basic operations to an element like translation, scaling and rotation.  (For animating the transform values, the \<animateTransform\> element is used separately.  See the [animateTransform Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/animatetransform-element-editor/) for more information.)
 
-Five icons are displayed in the transform Attribute Editor are used to create new transform operations: translate, scale, rotate, skewX and skewY.  The editor also contains a table of transform operations, where the transform operations can be added, deleted, and reordered.
+Five icons in the transform Attribute Editor create new transform operations: translate, rotate, skewX, skewY and scale.  The editor also contains a table of transform operations, where the transform operations can be added, deleted, and reordered.
 
-Click one of transform icons to add a new transform operation to the the table.  The highlighted row in the table indicates the current selection.
+This animation, made in macSVG, shows a shape being transformed one operation at a time, as each operation is added to the list and to the element’s `transform` attribute:
+
+<img src="/wordpress/wp-content/uploads/2026/12/transform-attribute-editor.svg" width="480" height="360" alt="Animation of translate, rotate, skewX and scale operations being added to a shape’s transform attribute" style="max-width:100%;height:auto" />
+
+The order of the operations matters. macSVG 1.3 adds a new operation next to the selected one and shows the icons in the order translate, scale, rotate, skewX, skewY. Later builds place new operations in the order translate, rotate, skew, scale, and show the icons in that order.
+
+Click one of the transform icons to add a new transform operation to the table.  The highlighted row in the table indicates the current selection.
 
 <img src="/wordpress/wp-content/uploads/2016/12/transform_attribute_editor.png" width="342" height="585" alt="transform_attribute_editor" />
 
