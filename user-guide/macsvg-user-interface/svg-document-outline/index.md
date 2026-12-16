@@ -59,6 +59,18 @@ Right-click that element and choose “Go to #mona” or “Go to #sepia”. The
 - the [drawing](/user-guide/macsvg-user-interface/macsvg-webview/#right-click-menu): the references of the clicked element and of the groups around it;
 - the [attributes table](/user-guide/macsvg-user-interface/svg-attributes-and-editors/): the reference in the clicked row.
 
+In the outline:
+
+<img src="/wordpress/wp-content/uploads/2016/12/outline_jump_menu.png" width="506" height="475" alt="The outline's right-click menu on a use element, with Go to #mona and Go to #sepia" />
+
+In the drawing:
+
+<img src="/wordpress/wp-content/uploads/2016/12/webview_jump_menu.png" width="527" height="484" alt="The drawing's right-click menu with Go to #mona and Go to #sepia" />
+
+In the attributes table, after right-clicking the “filter” row:
+
+<img src="/wordpress/wp-content/uploads/2016/12/attributes_jump_menu.png" width="282" height="203" alt="The attributes table's right-click menu with Go to #sepia" />
+
 References are found in `href` and `xlink:href` (written `#id`), in `url(#id)` values such as fill, stroke, filter, clip-path, mask, markers and `style`, and in animation timing such as `begin="fade.end"`. A command is listed only when an element with that id exists. `url(#id)` is not valid in `href`; macSVG still offers the jump, and the menu item gives the correct form.
 
 ### Managing SVG document structure in the outline view
