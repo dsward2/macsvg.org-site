@@ -8,7 +8,7 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
-**December 16, 2026 – [macSVG 1.3 is released](https://github.com/dsward2/macSVG/releases/latest).** [AI apps can view and edit your drawings](/user-guide/using-ai-apps-with-macsvg/), with new drawing tools, more path functions, a Polygon Generator, animated GIF export and much more. It requires macOS 14.6 or later; [macSVG 1.2](https://github.com/dsward2/macSVG/releases/tag/v1.2.0) remains available for older systems. See the [Release Notes](/macsvg-release-notes/).
+**December 16, 2026 – [macSVG 1.3 is released](https://github.com/dsward2/macSVG/releases/latest).** AI apps like Claude Code and OpenAI Codex can [view and edit your drawings](/user-guide/using-ai-apps-with-macsvg/) through the Model Context Protocol (MCP). This release also adds new drawing tools, more path functions, a Polygon Generator, animated GIF export and much more. It requires macOS 14.6 or later; [macSVG 1.2](https://github.com/dsward2/macSVG/releases/tag/v1.2.0) remains available for older systems. See the [Release Notes](/macsvg-release-notes/).
 
 ------------------------------------------------------------------------
 
