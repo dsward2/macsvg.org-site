@@ -12,7 +12,7 @@ This animation, made in macSVG, shows a shape being transformed one operation at
 
 <img src="/wordpress/wp-content/uploads/2026/12/transform-attribute-editor.svg" width="480" height="360" alt="Animation of translate, rotate, skewX and scale operations being added to a shape’s transform attribute" style="max-width:100%;height:auto" />
 
-The order of the operations matters. macSVG 1.3 adds a new operation next to the selected one and shows the icons in the order translate, scale, rotate, skewX, skewY. Later builds place new operations in the order translate, rotate, skew, scale, and show the icons in that order.
+The order of the operations matters. macSVG 1.3 adds a new operation next to the selected one and shows the icons in the order translate, scale, rotate, skewX, skewY. macSVG 1.3.1 and later place new operations in the order translate, rotate, skew, scale, and show the icons in that order.
 
 Click one of the transform icons to add a new transform operation to the table.  The highlighted row in the table indicates the current selection.
 

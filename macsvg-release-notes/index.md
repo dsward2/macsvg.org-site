@@ -4,6 +4,17 @@ title: "macSVG Release Notes"
 permalink: /macsvg-release-notes/
 ---
 
+### macSVG 1.3.1 – Released December 16, 2026
+
+[Download macSVG 1.3.1](https://github.com/dsward2/macSVG/releases/tag/v1.3.1). It requires macOS 14.6 or later.
+
+**Fixed**
+
+- Generate Core Graphics Code: paths with arcs, smooth curves and closed subpaths, paint set by style or inherited from a group, opacity, linear and radial gradients, stroke widths under transforms, and text are now generated correctly, and the contents of `defs` are no longer drawn.
+- Spaces in text, such as those around entities, are kept when opening SVG files.
+- The [transform Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/transform-attribute-editor/) places new operations in the order translate, rotate, skew, scale, and its buttons are in the same order.
+- The share button beside the preview server address opens the share menu.
+
 ### macSVG 1.3 – Released December 16, 2026
 
 [Download macSVG 1.3](https://github.com/dsward2/macSVG/releases/tag/v1.3.0). It requires macOS 14.6 or later; for older versions of macOS, use [macSVG 1.2](https://github.com/dsward2/macSVG/releases/tag/v1.2.0).
