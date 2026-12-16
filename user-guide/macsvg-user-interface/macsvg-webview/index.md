@@ -30,7 +30,7 @@ The Edit menu contains the useful Select All (⌘-A) and Select None (⌘-D) com
 
 ### Right-click menu
 
-*New after macSVG 1.2.* Right-click an element in the drawing for Cut, Copy, Paste and “Reveal in Outline”, which shows the selected items in the [document outline](/user-guide/macsvg-user-interface/svg-document-outline/).
+*New after macSVG 1.2.* Right-click an element in the drawing for Cut, Copy, Paste and “Reveal in Outline”, which shows the selected items in the [document outline](/user-guide/macsvg-user-interface/svg-document-outline/). When the element refers to others, the menu also has [“Go to #id” commands](/user-guide/macsvg-user-interface/svg-document-outline/#jumping-to-referenced-elements).
 
 ### Drawing new elements
 

@@ -21,6 +21,7 @@ These changes are in the [source code](https://github.com/dsward2/macSVG), not y
 - [Element ID Tools](/user-guide/macsvg-user-interface/menu-commands/#svg-menu) in the SVG menu: assign missing ids, rename duplicate ids, or replace every id.
 - AI apps: a new `set_export_duration` tool, animations that start playing by themselves, a new document that takes the size of the open one, and an optional “Claude's view” window that shows the pictures an AI app previews.
 - Right-click menu on the drawing, Reveal Selected Items in Outline, and Reveal in Finder.
+- [Jump to a referenced element](/user-guide/macsvg-user-interface/svg-document-outline/#jumping-to-referenced-elements): right-click in the outline, the drawing or the attributes table and choose “Go to #id”.
 - The SVG 2 `href` and `paint-order` attributes are recognized.
 - The HTTP server accepts other devices only when you allow it.
 
@@ -34,6 +35,7 @@ These changes are in the [source code](https://github.com/dsward2/macSVG), not y
 - A save failure caused by a repeated namespace declaration.
 - The Image Element Editor showing “Link to Image” for embedded pictures.
 - Placement of new pie charts, and the layout of the web color table.
+- Negative positions in the Coordinates Attribute Editor, and units being lost from negative values such as `-4px`.
 
 For earlier versions, see the [full release notes on GitHub](https://github.com/dsward2/macSVG/blob/master/RELEASE-NOTES.md).
 

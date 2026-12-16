@@ -41,7 +41,27 @@ Some of the drag-and-drop operations supported by the outline view to import dat
 - Paste SVG XML document fragment text from the clipboard into the document.
 - Drag-and-drop SVG text from a text editor into the document.
 
-### Managing SVG document structure in the outline view
+### Right-click menu
+
+*New after macSVG 1.2.* Right-click a row for Cut, Copy, Paste, Duplicate, Group, Delete and Element Documentation.
+
+### Jumping to referenced elements
+
+*New after macSVG 1.2.* Many attributes refer to another element by its id, as in this example:
+
+```xml
+<use id="image1" xlink:href="#mona" filter="url(#sepia)" />
+```
+
+Right-click that element and choose “Go to #mona” or “Go to #sepia”. The outline opens to the referenced element and selects it. The commands are in the right-click menu of:
+
+- the outline view: all of the element’s references, or only one attribute’s on an attribute row;
+- the [drawing](/user-guide/macsvg-user-interface/macsvg-webview/#right-click-menu): the references of the clicked element and of the groups around it;
+- the [attributes table](/user-guide/macsvg-user-interface/svg-attributes-and-editors/): the reference in the clicked row.
+
+References are found in `href` and `xlink:href` (written `#id`), in `url(#id)` values such as fill, stroke, filter, clip-path, mask, markers and `style`, and in animation timing such as `begin="fade.end"`. A command is listed only when an element with that id exists. `url(#id)` is not valid in `href`; macSVG still offers the jump, and the menu item gives the correct form.
+
+### Managing SVG document structure in the outline view
 
 An important feature of the outline view is the ability to move elements to different locations within the document by using drag-and-drop operations with the mouse or trackpad.  This is especially important when the elements are overlapping, since the order of the elements will determine which elements get drawn over other elements.
 
