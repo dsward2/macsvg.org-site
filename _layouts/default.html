@@ -4,6 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }} – macSVG</title>
+{% comment %}Link previews in Messages, X, Facebook and the like.{% endcomment %}
+{% if page.url == "/" %}{% assign share_title = "macSVG – SVG drawing and animation editor for the Mac" %}{% else %}{% assign share_title = page.title | append: " – macSVG" %}{% endif %}
+{% assign share_text = page.description | default: site.description %}
+{% capture share_url %}{{ site.url }}{{ site.baseurl }}{{ page.url }}{% endcapture %}
+{% capture share_image %}{{ site.url }}{{ site.baseurl }}/assets/social-card.png{% endcapture %}
+<meta name="description" content="{{ share_text | escape }}">
+<link rel="canonical" href="{{ share_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="macSVG">
+<meta property="og:title" content="{{ share_title | escape }}">
+<meta property="og:description" content="{{ share_text | escape }}">
+<meta property="og:url" content="{{ share_url }}">
+<meta property="og:image" content="{{ share_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The macSVG icon beside the words: macSVG, draw and animate SVG graphics on your Mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ share_title | escape }}">
+<meta name="twitter:description" content="{{ share_text | escape }}">
+<meta name="twitter:image" content="{{ share_image }}">
+<link rel="icon" type="image/png" href="{{ site.baseurl }}/assets/favicon.png">
+<link rel="apple-touch-icon" href="{{ site.baseurl }}/assets/apple-touch-icon.png">
 {% if site.baseurl != "" %}<meta name="robots" content="noindex">{% endif %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
 </head>

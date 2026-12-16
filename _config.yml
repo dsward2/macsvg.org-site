@@ -1,4 +1,5 @@
 title: macSVG
+description: A free, open source SVG drawing and animation editor for the Mac, which AI apps can use through the Model Context Protocol (MCP).
 url: https://macsvg.org
 baseurl: ""
 markdown: kramdown

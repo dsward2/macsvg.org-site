@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Source of assets/social-card.png (1200x630). Render with headless Chrome:
+     --window-size=1200,630 --screenshot=assets/social-card.png _card/social-card.html -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1200px; height:630px; overflow:hidden; font-family:-apple-system, "Helvetica Neue", sans-serif;
+         background:linear-gradient(135deg,#0f1d3a 0%,#1d3f73 60%,#2b6aa8 100%); color:#fff; position:relative; }
+  svg.curve { position:absolute; inset:0; }
+  img { position:absolute; left:54px; top:108px; width:420px; height:420px; }
+  .text { position:absolute; left:520px; top:120px; width:630px; }
+  h1 { font-size:142px; letter-spacing:-4px; line-height:1; font-weight:800; }
+  p.tag { font-size:46px; line-height:1.22; margin-top:22px; font-weight:600; }
+  p.more { font-size:31px; line-height:1.35; margin-top:26px; color:#cfe4ff; }
+  p.url { position:absolute; left:520px; bottom:52px; font-size:34px; font-weight:700; color:#f4b451; }
+</style>
+<svg class="curve" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <path d="M-20 570 C 240 500, 420 640, 700 600 S 960 500, 1050 540 S 1180 600, 1230 580" stroke="#ffffff" stroke-opacity=".16" stroke-width="4"/>
+  <path d="M960 590 L 1140 490" stroke="#f4b451" stroke-opacity=".8" stroke-width="3"/>
+  <rect x="1042" y="532" width="16" height="16" fill="#f4b451"/>
+  <circle cx="960" cy="590" r="8" fill="#f4b451"/><circle cx="1140" cy="490" r="8" fill="#f4b451"/>
+</svg>
+<img src="icon.png" alt="">
+<div class="text">
+  <h1>macSVG</h1>
+  <p class="tag">Draw and animate SVG graphics on your Mac</p>
+  <p class="more">Free and open source. Works with AI apps through the Model Context Protocol.</p>
+</div>
+<p class="url">macsvg.org</p>
