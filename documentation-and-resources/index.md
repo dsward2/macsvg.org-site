@@ -14,11 +14,11 @@ Context-sensitive help for editing elements and attributes, based on the user’
 
 For help with SVG elements, select an element in table of all elements, or an element in the document outline view, then click the “Help” button above the table of all elements.
 
-\[Place graphic here\]
+<img src="/wordpress/wp-content/uploads/2016/12/help_for_element.png" width="192" height="256" alt="The Elements list with circle selected, and the Help button above it" />
 
 Context-sensitive help is also available for SVG element attributes by selecting an attribute, then clicking the “Help” button below the attributes table for the selected element.
 
-\[Place graphic here\]
+<img src="/wordpress/wp-content/uploads/2016/12/help_for_attribute.png" width="287" height="256" alt="The attributes table with the filter attribute selected, and the Help button below it" />
 
 ------------------------------------------------------------------------
 
