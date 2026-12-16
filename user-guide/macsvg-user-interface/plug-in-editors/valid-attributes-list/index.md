@@ -14,4 +14,4 @@ In this illustration, a \<rect\> element is selected, and the “stroke” attr
 
 <img src="/wordpress/wp-content/uploads/2016/12/valid_attributes_list.png" width="342" height="585" alt="valid_attributes_list" />
 
-*New after macSVG 1.2:* the SVG 2 attributes `href` (wherever `xlink:href` is allowed) and `paint-order` are included in the lists.
+*New in macSVG 1.3.* The SVG 2 attributes `href` (wherever `xlink:href` is allowed) and `paint-order` are included in the lists.

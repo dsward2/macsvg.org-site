@@ -49,7 +49,7 @@ Click the “Edit” or “Add” button to edit an existing path segment or ins
 
 The “Subdivide” button will divide a selected path segment into two separate segments of equal length (in most cases).
 
-The Segments tab includes an option to highlight the segment currently highlighted in the table.  Set the “Highlight selected segment” checkbox to enable this option (after version 1.2, it starts checked and remembers your choice).  The highlighted segment will be displayed with the specified color and stroke-width.  In this example, the third path segment – a cubic curve – is highlighted with a bold red line, and an arrow marker indicating the direction of the path:
+The Segments tab includes an option to highlight the segment currently highlighted in the table.  Set the “Highlight selected segment” checkbox to enable this option (in version 1.3 and later, it starts checked and remembers your choice).  The highlighted segment will be displayed with the specified color and stroke-width.  In this example, the third path segment – a cubic curve – is highlighted with a bold red line, and an arrow marker indicating the direction of the path:
 
 <img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_highlight.png" width="300" height="216" alt="path_element_editor_segments_highlight" />
 
@@ -64,7 +64,7 @@ Choose a function, set any options shown below the menu, then perform it.
 **Converting and rearranging**
 
 - Convert to Absolute Coordinates
-- Convert to Relative Coordinates (new after 1.2): every command after the opening move becomes relative
+- Convert to Relative Coordinates (new in 1.3): every command after the opening move becomes relative
 - Convert Curves to Absolute Cubic Bezier
 - Convert Path to Absolute Cubic Bezier (except elliptical arcs)
 - Scale Path Coordinates
@@ -78,9 +78,7 @@ Choose a function, set any options shown below the menu, then perform it.
 
 These functions operate on the base coordinate data in the path element’s “d” attribute.  No transform attributes are added to the path element.
 
-### Functions added after macSVG 1.2
-
-*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+### Functions added in macSVG 1.3
 
 | Function | What it does |
 |---|---|

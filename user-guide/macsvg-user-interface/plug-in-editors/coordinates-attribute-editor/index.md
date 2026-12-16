@@ -16,6 +16,6 @@ A pop-up menu for each attribute is available to set the unit of measurement.  
 
 Each attribute also has a stepper control for making incremental adjustments to the values with a mouse click.
 
-*New after macSVG 1.2.* Positions (“x”, “y”, “cx”, “cy”, “x1”, “y1”, “x2” and “y2”) can be negative. The steppers for sizes and radii (“width”, “height”, “r”, “rx” and “ry”) stop at zero.
+*New in macSVG 1.3.* Positions (“x”, “y”, “cx”, “cy”, “x1”, “y1”, “x2” and “y2”) can be negative. The steppers for sizes and radii (“width”, “height”, “r”, “rx” and “ry”) stop at zero.
 
  

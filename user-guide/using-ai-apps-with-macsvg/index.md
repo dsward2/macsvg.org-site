@@ -4,7 +4,7 @@ title: "Using AI Apps With macSVG (MCP)"
 permalink: /user-guide/using-ai-apps-with-macsvg/
 ---
 
-*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+*New in macSVG 1.3.*
 
 macSVG includes a [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server. An AI app that supports MCP can look at your open documents and, if you allow it, draw and change them while you watch. macSVG does not include an AI service of its own: you use your AI app and its account.
 

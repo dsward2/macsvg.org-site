@@ -10,7 +10,7 @@ permalink: /user-guide/macsvg-user-interface/menu-commands/
 
 The macSVG menu contains the usual application menu items.
 
-“Preferences…” has the settings for the [built-in HTTP server](/user-guide/rapid-testing-with-built-in-http-server/) and, after version 1.2, for [AI apps](/user-guide/using-ai-apps-with-macsvg/).
+“Preferences…” has the settings for the [built-in HTTP server](/user-guide/rapid-testing-with-built-in-http-server/) and, in version 1.3 and later, for [AI apps](/user-guide/using-ai-apps-with-macsvg/).
 
 ------------------------------------------------------------------------
 
@@ -20,7 +20,7 @@ The macSVG menu contains the usual application menu items.
 
 The File menu contains the standard macOS commands to create a new SVG document, open an existing document, and save documents.  Documents can also be opened and saved over a network connection.
 
-*New after macSVG 1.2:* “Reveal in Finder” selects the document's file in a Finder window.
+*New in macSVG 1.3.* “Reveal in Finder” selects the document's file in a Finder window.
 
 ------------------------------------------------------------------------
 
@@ -30,7 +30,7 @@ The File menu contains the standard macOS commands to create a new SVG document,
 
 The Edit menu contains the usual commands for Undo/Redo, Cut/Copy/Paste, Select All/Select None, etc.
 
-*New after macSVG 1.2:* “Reveal Selected Items in Outline” shows the current selection in the document outline.
+*New in macSVG 1.3.* “Reveal Selected Items in Outline” shows the current selection in the document outline.
 
 ------------------------------------------------------------------------
 
@@ -42,11 +42,11 @@ The Zoom In/Zoom Out commands apply a CSS style attribute to the \<svg\> element
 
 The SVG menu also exports images and HTML5 video, and generates Core Graphics code.
 
-*New after macSVG 1.2:* “Export Animated GIF…” records an animation as a looping GIF. It uses the same settings sheet as video export, with 25 frames per second by default (1 to 50), on a white background. Long or large animations can need a lot of memory; Cancel stops the export.
+*New in macSVG 1.3.* “Export Animated GIF…” records an animation as a looping GIF. It uses the same settings sheet as video export, with 25 frames per second by default (1 to 50), on a white background. Long or large animations can need a lot of memory; Cancel stops the export.
 
-*New after macSVG 1.2:* “Set Export Length…”, “Set Export Length to Estimated Loop” and “Clear Export Length” choose how many seconds of an animation the video, GIF and image exports include. See [Export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) in the timeline page. “Estimated Loop” is dimmed when nothing in the document animates, and “Clear” when no length is stored.
+*New in macSVG 1.3.* “Set Export Length…”, “Set Export Length to Estimated Loop” and “Clear Export Length” choose how many seconds of an animation the video, GIF and image exports include. See [Export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) in the timeline page. “Estimated Loop” is dimmed when nothing in the document animates, and “Clear” when no length is stored.
 
-*New after macSVG 1.2:* “Element ID Tools…” opens a sheet for the \<id\> attributes of elements. Choose what to change: the selected elements, the selected elements and everything inside them, or all elements in the document. Then choose an action:
+*New in macSVG 1.3.* “Element ID Tools…” opens a sheet for the \<id\> attributes of elements. Choose what to change: the selected elements, the selected elements and everything inside them, or all elements in the document. Then choose an action:
 
 - **Assign ids to elements that have none.**
 - **Rename duplicate ids.** The first element in the document keeps its id.

@@ -4,9 +4,9 @@ title: "macSVG Release Notes"
 permalink: /macsvg-release-notes/
 ---
 
-### macSVG 1.3 – in development
+### macSVG 1.3 – Released December 16, 2026
 
-These changes are in the [source code](https://github.com/dsward2/macSVG), not yet in a released download.
+[Download macSVG 1.3](https://github.com/dsward2/macSVG/releases/tag/v1.3.0). It requires macOS 14.6 or later; for older versions of macOS, use [macSVG 1.2](https://github.com/dsward2/macSVG/releases/tag/v1.2.0).
 
 **New**
 

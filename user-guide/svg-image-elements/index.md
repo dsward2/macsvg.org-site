@@ -19,7 +19,7 @@ You can also import pictures by dragging them from the Finder or a web browser i
 
 ## Settings for new image elements
 
-*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+*New in macSVG 1.3.*
 
 Two choices in the macSVG Settings window (“Settings…” in the macSVG menu, “Preferences…” on older versions of macOS) decide how new image elements are made. Both start on the earlier behavior.
 

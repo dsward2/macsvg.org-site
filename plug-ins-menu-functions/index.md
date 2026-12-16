@@ -13,7 +13,7 @@ The Plug-Ins menu contains tools that create new elements or change the coordina
 | [Transform Elements Base Coordinates](#transform-elements-base-coordinates) | Moves, scales or rotates elements by changing their coordinates |
 | [Bezier Circle Path Generator](#bezier-circle-path-generator) | Draws a circle as a path made of Bezier curves |
 | [Path Text Generator](#path-text-generator) | Converts text to path outlines |
-| [Polygon Generator](#polygon-generator) | Creates polygons, stars, gears and other shapes (after version 1.2) |
+| [Polygon Generator](#polygon-generator) | Creates polygons, stars, gears and other shapes (in version 1.3 and later) |
 
 ## Pie Chart Generator
 
@@ -88,7 +88,7 @@ The outlines look the same on every computer, without needing the font. They can
 
 ## Polygon Generator
 
-*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+*New in macSVG 1.3.*
 
 1. Choose a shape.
 2. Set its size fields, which change with the shape, then the center, rotation, fill, stroke and stroke width.

@@ -26,8 +26,8 @@ macSVG can produce dynamic, high-quality graphics and animation for HTML5 web vi
 - The built-in [HTTP server](https://github.com/robbiehanson/CocoaHTTPServer/wiki) provides instant live previews on other clients and devices, such as desktop web browsers, mobile devices, the iPhone/iPad Simulator, other PCs on the local network, etc.
 - Convert SVG graphics to native code for iOS and macOS with the [Core Graphics](https://developer.apple.com/reference/coregraphics) code generator.
 - Network support for [SFTP transfer](https://github.com/thebsdbox/DFSSHWrapper) of SVG document files.
-- Optional [access for AI apps](/user-guide/using-ai-apps-with-macsvg/) through the Model Context Protocol, to view, draw and edit documents (new after version 1.2).
-- Export SVG animation to animated GIF (new after version 1.2).
+- Optional [access for AI apps](/user-guide/using-ai-apps-with-macsvg/) through the Model Context Protocol, to view, draw and edit documents (new in version 1.3).
+- Export SVG animation to animated GIF (new in version 1.3).
 - Export SVG animation to MPEG-4 for [HTML5 web video](https://developer.apple.com/library/content/documentation/AudioVideo/Conceptual/Using_HTML5_Audio_Video/Introduction/Introduction.html).
 
 ## 

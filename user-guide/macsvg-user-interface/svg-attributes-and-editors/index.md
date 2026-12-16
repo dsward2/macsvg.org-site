@@ -12,6 +12,6 @@ An attribute name or value can be edited by double-clicking on the appropriate c
 
 Additionally, selecting a row in the attributes table will cause the plug-in editors panel to reload with a new set of available editors, including editors that are specialized to work on certain attributes.  For example, clicking on the row for the “fill” attribute will make the Color Attribute Editor available for use, along with some other valid plug-in editors for the “fill” attribute.  The plug-in system tries to make a reasonable guess about which plug-in is most likely to be useful when an attribute is selected, and shows that plug-in first, but multiple plug-in editors are available for nearly every SVG attribute and text value.  The list of valid plug-ins for the currently selected attribute are in the pop-up menu at the top of the plug-in editors panel. In the example above, the “Attribute Editor” plug-in editor is selected and displayed.
 
-*New after macSVG 1.2.* Right-click a row whose value refers to another element, such as `url(#sepia)`, to [jump to that element](/user-guide/macsvg-user-interface/svg-document-outline/#jumping-to-referenced-elements).
+*New in macSVG 1.3.* Right-click a row whose value refers to another element, such as `url(#sepia)`, to [jump to that element](/user-guide/macsvg-user-interface/svg-document-outline/#jumping-to-referenced-elements).
 
 Each of the plug-in editors are discussed in the next section.

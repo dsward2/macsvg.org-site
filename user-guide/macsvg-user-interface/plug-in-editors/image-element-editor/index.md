@@ -10,7 +10,7 @@ The image Element Editor contains controls for managing \<image\> elements.  I
 
 ### New image settings and \<use\> elements
 
-*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+*New in macSVG 1.3.*
 
 The [settings for new image elements](/user-guide/svg-image-elements/#settings-for-new-image-elements) choose whether new pictures are linked or embedded, and whether they are placed on the canvas or kept in \<defs\>. With an embed choice, the editor preselects “Embed JPEG” or “Embed PNG” when you load a picture.
 

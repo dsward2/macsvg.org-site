@@ -16,7 +16,7 @@ When a transform operation is selected in the table, the mouse can be used to in
 
 <img src="/wordpress/wp-content/uploads/2016/12/plugin_cursor.png" width="138" height="115" alt="plugin_cursor" />
 
-*New after macSVG 1.2:* the tool palette also has a Transform tool. With an element selected, it opens this editor and gives it the mouse in one step, adding a `transform` attribute if needed. It selects an existing operation of the chosen kind instead of adding another.
+*New in macSVG 1.3.* The tool palette also has a Transform tool. With an element selected, it opens this editor and gives it the mouse in one step, adding a `transform` attribute if needed. It selects an existing operation of the chosen kind instead of adding another.
 
 This video demonstrates adding three transform operations to an ellipse element – rotate, translate and scale.  In this example, the rotate and translate settings are made with the mouse, and the scale setting is made by entering values into text fields.
 

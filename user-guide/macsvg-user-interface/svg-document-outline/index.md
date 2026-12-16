@@ -43,11 +43,11 @@ Some of the drag-and-drop operations supported by the outline view to import dat
 
 ### Right-click menu
 
-*New after macSVG 1.2.* Right-click a row for Cut, Copy, Paste, Duplicate, Group, Delete and Element Documentation.
+*New in macSVG 1.3.* Right-click a row for Cut, Copy, Paste, Duplicate, Group, Delete and Element Documentation.
 
 ### Jumping to referenced elements
 
-*New after macSVG 1.2.* Many attributes refer to another element by its id, as in this example:
+*New in macSVG 1.3.* Many attributes refer to another element by its id, as in this example:
 
 ```xml
 <use id="image1" xlink:href="#mona" filter="url(#sepia)" />

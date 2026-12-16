@@ -30,7 +30,7 @@ The Edit menu contains the useful Select All (⌘-A) and Select None (⌘-D) com
 
 ### Right-click menu
 
-*New after macSVG 1.2.* Right-click an element in the drawing for Cut, Copy, Paste and “Reveal in Outline”, which shows the selected items in the [document outline](/user-guide/macsvg-user-interface/svg-document-outline/). When the element refers to others, the menu also has [“Go to #id” commands](/user-guide/macsvg-user-interface/svg-document-outline/#jumping-to-referenced-elements).
+*New in macSVG 1.3.* Right-click an element in the drawing for Cut, Copy, Paste and “Reveal in Outline”, which shows the selected items in the [document outline](/user-guide/macsvg-user-interface/svg-document-outline/). When the element refers to others, the menu also has [“Go to #id” commands](/user-guide/macsvg-user-interface/svg-document-outline/#jumping-to-referenced-elements).
 
 ### Drawing new elements
 
@@ -48,7 +48,7 @@ These SVG elements can be created by “drawing” directly in the web view:
 
 The SVG tool palette contains a button for creating each of those elements.  The details for creating each of those elements is described in the documentation for the SVG tool palette.
 
-Versions after 1.2 also have a [freehand tool](/user-guide/macsvg-user-interface/tools-and-elements/), and magnifier and hand tools for moving around the drawing.
+Version 1.3 and later also have a [freehand tool](/user-guide/macsvg-user-interface/tools-and-elements/), and magnifier and hand tools for moving around the drawing.
 
 ### Editing existing elements
 

@@ -14,7 +14,7 @@ The tools palette contains buttons for drawing new SVG elements into the web vi
 
 ### The SVG Tools Palette
 
-The SVG tool palette contains three buttons for cursor selection and nine for drawing SVG shapes in the web view. Versions after 1.2 add a fourth row with four more: magnifier, hand, freehand and transform.
+The SVG tool palette contains three buttons for cursor selection and nine for drawing SVG shapes in the web view. Version 1.3 and later add a fourth row with four more: magnifier, hand, freehand and transform.
 
 The palette also contains controls for setting the stroke width, and the stroke and fill colors, for drawing new elements in the web view.
 
@@ -68,7 +68,7 @@ The path tool is used to draw path segments in the web view.  See the [SVG Path
 
 #### The magnifier, hand, freehand and transform tools
 
-*New after macSVG 1.2: not in the 1.2 download. Build from the [source code](https://github.com/dsward2/macSVG) to use it.*
+*New in macSVG 1.3.*
 
 - **Magnifier:** click the drawing to zoom in 2x at the pointer. Option-click to zoom out.
 - **Hand:** drag to move the view around a drawing that is larger than the window. The magnifier and hand tools change the view only; they never select or edit elements.

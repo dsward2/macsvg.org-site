@@ -26,7 +26,7 @@ The “begin” attribute value can also based on another animation’s “begin
 
 ## Using the mouse
 
-*New after macSVG 1.2.*
+*New in macSVG 1.3.*
 
 - **Drag** anywhere in the timeline to scroll it, like the hand tool in a web view. The time scale and the list of elements scroll along.
 - **Click** a row to select its animation element in the elements outline.
@@ -40,7 +40,7 @@ Right-clicking a row in the list of animation elements, on the left, shows the s
 
 ## Export length
 
-*New after macSVG 1.2.*
+*New in macSVG 1.3.*
 
 The export length is the number of seconds of the animation that video, animated GIF and image exports include. It is stored in the document, as a `data-export-duration` attribute on the \<svg\> element, and the export sheets use it as the default End Time. A note beside the field says whether the number is the stored length or an estimate. If no length is stored, macSVG estimates one: the shortest time in which every repeating animation completes whole cycles, so that the exported loop is seamless. If the cycles do not line up within two minutes, macSVG uses the longest cycle and says that the loop cannot be seamless. With nothing to measure, the default is 5 seconds.
 
