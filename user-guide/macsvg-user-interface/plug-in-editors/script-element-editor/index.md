@@ -59,6 +59,10 @@ The list includes SVG.js, D3, GSAP, Anime.js and Snap.svg, each with two or thre
 
 macSVG itself downloads nothing when you link a library. The page that displays the file does, so a linked file works only while the viewer is online and the address still exists.
 
+### Library documentation
+
+The **Help** menu has a **JavaScript Library Documentation** submenu with links to the official documentation of the libraries macSVG can insert: SVG.js 3.2, GSAP 3, D3, Anime.js 3.2 (the version macSVG inserts, whose documentation is on GitHub because the Anime.js site now covers version 4), and Snap.svg. It also links to the MDN JavaScript and SVG references. The links open in your web browser.
+
 ### Embedding a copy for offline use
 
 Tick **Embed a copy in this file (works offline)** and press Apply to store the library inside the SVG file instead of linking it.
