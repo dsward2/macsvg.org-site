@@ -25,7 +25,8 @@ Inline code mode shows the code in a monospaced editor.
 - **Apply** writes the code into the document, as one step that Undo can reverse, and reloads the drawing so the script runs from the start. **Revert** discards unapplied edits.
 - **Run Again** reloads the drawing without changing the document, so the script starts again from the beginning. Unapplied edits are not run.
 - Keywords, strings, numbers and comments are colored.
-- **Syntax looks fine** appears under the buttons, or the first error with its line number, such as `SyntaxError: Unexpected identifier 'and' (line 7)`. This checks syntax only. It cannot tell whether the code does what you intend.
+- **Syntax looks fine** appears under the buttons, or the first error with its line number, such as `SyntaxError: Unexpected identifier 'and' (line 7)`. This checks the grammar only, while you type, and never runs the code.
+- After Apply, Run Again, or selecting a script, macSVG shows any error the script raised when it ran, in red, such as `Run-time error: TypeError: ball.rotat is not a function`. This finds misspelled methods and wrong ids, which are valid grammar. If there is none, the message says the script ran without errors. If more than one error occurred, the first is shown with a count. The message has no line number, and errors inside a linked library may appear only as `Script error.`, because the browser hides the details of code from another site.
 - **Insert Snippet** adds ready-made code at the cursor: starter scripts, and examples for libraries linked in the document, such as SVG.js.
 - **Insert Element ID** lists the `id` values in the document and inserts the one you pick. Typing the start of an id and pressing Esc also completes it.
 
@@ -44,6 +45,7 @@ The code view in the panel is small. **Open in Window** opens the same script in
 - Next to a bracket, `(`, `[` or `{`, the matching bracket is highlighted.
 - Return keeps the indentation of the line above, and adds one level after an opening bracket. Tab inserts two spaces, or indents every selected line; Shift-Tab removes one level. ⌘] and ⌘[ also indent and outdent, and ⌘/ turns `//` comments on or off for the selected lines.
 - ⌘F opens the find bar for searching and replacing.
+- **Debug in WebKit Inspector** opens macSVG's WebKit Inspector with its debugger on, and runs the applied script again. In the Inspector's Sources tab, turn on **All Exceptions** (or **Uncaught Exceptions**) to pause at the exact statement that fails, and read the call stack and variables. A `debugger;` statement in your code pauses there too. Use this when the run-time message is not enough, for example for errors inside a library. The Inspector counts lines of the whole document, not of the script. The same Inspector is in the SVG menu as Show WebKit Inspector.
 
 While the window is open, the panel shows a note in place of its small code view. Edits are shared, so closing the window leaves the code in the panel with any unapplied edits. Opening a link or embedded library closes the window, and so does closing the document.
 
