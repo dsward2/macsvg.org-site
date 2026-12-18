@@ -61,6 +61,15 @@ macSVG itself downloads nothing when you link a library. The page that displays 
 
 ### Library documentation
 
+**Look up a word in the code.** Right-click a word in the script, in the panel or the editor window, and choose **Look Up "word"**. The submenu offers:
+
+- a search of the documentation of each library macSVG can insert, with the libraries your drawing uses listed first and marked "(used here)". macSVG finds them from the script's addresses and from calls such as `SVG(`, `gsap.`, `d3.`, `anime(` and `Snap(`.
+- a search of the MDN JavaScript and Web API documentation, for plain JavaScript and the DOM.
+- the MDN page for the SVG element or attribute of the same name, when the word is one. For example, `animate` offers the SVG `<animate>` element, and `rotate` offers the SVG `rotate` attribute.
+
+The library searches open your web browser on a search of that library's documentation site for the word, so the word you looked up is sent to the search engine (DuckDuckGo). The Anime.js entry opens its version 3.2 documentation page, because the Anime.js site now covers version 4. Right-click the word itself, not the space beside it.
+
+
 The **Help** menu has a **JavaScript Library Documentation** submenu with links to the official documentation of the libraries macSVG can insert: SVG.js 3.2, GSAP 3, D3, Anime.js 3.2 (the version macSVG inserts, whose documentation is on GitHub because the Anime.js site now covers version 4), and Snap.svg. It also links to the MDN JavaScript and SVG references. The links open in your web browser.
 
 ### Embedding a copy for offline use
