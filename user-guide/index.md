@@ -27,6 +27,7 @@ permalink: /user-guide/
     - [\<path\> Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/path-element-editor/)
     - [\<path\> Element Shape Animation Editor](/user-guide/macsvg-user-interface/plug-in-editors/path-element-shape-animation-editor/)
     - [points Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/points-attribute-editor/)
+    - [\<script\> Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/)
     - [style Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/style-attribute-editor/)
     - [SVG Attribute Editor](/user-guide/macsvg-user-interface/plug-in-editors/svg-attribute-editor/)
     - [\<svg\> Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/svg-element-editor/)

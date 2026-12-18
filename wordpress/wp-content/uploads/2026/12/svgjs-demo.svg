@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="360" viewBox="0 0 480 360">
+  <title>SVG.js animation demo</title>
+  <rect id="background" width="480" height="360" fill="#14213d"/>
+  <line id="track" x1="60" y1="300" x2="420" y2="300" stroke="#fca311" stroke-width="3" stroke-linecap="round"/>
+  <circle id="ball" cx="60" cy="300" r="22" fill="#fca311"/>
+  <rect id="square" x="190" y="110" width="100" height="100" rx="14" fill="#e5e5e5"/>
+  <text id="label" x="240" y="60" text-anchor="middle" font-family="Helvetica" font-size="22" fill="#e5e5e5">Animated with SVG.js</text>
+  <script xlink:href="https://cdn.jsdelivr.net/npm/@svgdotjs/svg.js@3.2.4/dist/svg.min.js"/>
+  <script id="animation-script"><![CDATA[
+    // The shapes above are ordinary SVG elements; SVG.js animates them by id.
+    var ball = SVG('#ball');
+    var square = SVG('#square');
+
+    // Ball rolls right and left forever, changing colour.
+    ball.animate({duration: 2000, ease: '<>'})
+        .cx(420).fill('#e63946')
+        .animate({duration: 2000, ease: '<>'})
+        .cx(60).fill('#fca311')
+        .loop(Infinity);
+
+    // Square spins and breathes forever.
+    square.animate({duration: 3000, ease: '-'})
+          .rotate(360)
+          .scale(1.25)
+          .animate({duration: 3000, ease: '-'})
+          .rotate(720)
+          .scale(1)
+          .loop(Infinity);
+  ]]></script>
+</svg>
