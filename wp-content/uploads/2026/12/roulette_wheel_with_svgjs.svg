@@ -13,6 +13,17 @@ var VEND = 360 / WHEEL_SECONDS;   // wheel speed in degrees per second (the ball
 var V0 = -684;             // launch speed of the ball, degrees per second, against the wheel
 var T1 = 9;                // seconds until the ball has slowed to the wheel's speed
 
+// The number the ball always lands on ("22 black", as in Casablanca). Change it to any 0 to 36.
+var LAND_ON = 22;
+var POCKET_ORDER = [0, 32, 15, 19, 4, 21, 2, 25, 17, 34, 6, 27, 13, 36, 11, 30, 8, 23, 10, 5,
+                    24, 16, 33, 1, 20, 14, 31, 9, 22, 18, 29, 7, 28, 12, 35, 3, 26];
+
+// Where the ball starts, so that it arrives exactly over the chosen pocket when it has slowed to the
+// wheel's speed. The wheel turns VEND * t, a pocket sits at (its place in the order) * 360/37 clockwise
+// from the top, and the ball's angle is measured clockwise from the right, hence the 90 degrees.
+var START = POCKET_ORDER.indexOf(LAND_ON) * 360 / 37 - 90 - (V0 - VEND) * T1 / 3;
+START = ((START % 360) + 360) % 360;
+
 // The wheel group is drawn as translate(240,180) rotate(30) scale(1,0.66). The ball is placed with
 // the same maths, but it is not inside that group, so it is not squashed.
 var CX = 240, CY = 180;
@@ -33,7 +44,7 @@ function smooth(u) {
 function ballAngle(t) {
     if (t <= T1) {
         var s = t / T1;
-        return VEND * t + (V0 - VEND) * T1 * (1 - Math.pow(1 - s, 3)) / 3;
+        return START + VEND * t + (V0 - VEND) * T1 * (1 - Math.pow(1 - s, 3)) / 3;
     }
     return ballAngle(T1) + VEND * (t - T1);
 }
