@@ -63,6 +63,10 @@ The list includes SVG.js, D3, GSAP, Anime.js and Snap.svg, each with two or thre
 
 macSVG itself downloads nothing when you link a library. The page that displays the file does, so a linked file works only while the viewer is online and the address still exists.
 
+### Stopping scripts while you edit
+
+A running script can keep changing a shape's attributes while you try to edit it. Click **Disable JavaScript** in the panel or the editor window, or choose **WebKit > Disable JavaScript**, to stop the drawing's scripts. Selection handles and the other editing tools keep working. The button then reads **Enable JavaScript**. Click it to run the scripts again: macSVG reloads the drawing, as the reload button in the timeline does, so the animation starts from the beginning.
+
 ### Library documentation
 
 **Look up a word in the code.** Right-click a word in the script, in the panel or the editor window (or in the Edit XML Text sheet), and choose **Look Up "word"**. The submenu offers:
