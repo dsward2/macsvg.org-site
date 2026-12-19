@@ -28,7 +28,7 @@ Context-sensitive help is also available for SVG element attributes by selecting
 
 The Help menu contains a variety of useful commands to access SVG documentation popular resources.
 
-The **macSVG Help** command is currently unimplemented, but it will access a Mac Help Book in a future release.
+*New in the release after macSVG 1.3.1.* The **macSVG User Guide** command (called macSVG Help in earlier versions, where it showed only a placeholder page) opens the [macSVG User Guide](/user-guide/) in the Mac’s default web browser. Its keyboard shortcut is Command-?.
 
 The **macSVG Website** command will open [https://macsvg.org](/) in the Mac’s default web browser.
 
