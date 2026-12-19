@@ -6,8 +6,6 @@ permalink: /examples/
 
 Click on an example in the gallery to open a native view of the SVG document.
 
-The roulette wheel is animated with the [SVG.js](https://svgjs.dev/) library, which it loads from a CDN, so it needs a network connection. Its numbers are paths rather than text, because many rotating `<text>` elements make WebKit stall. See the [script element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
-
 <div class="gallery">
 <a href="/wp-content/uploads/2026/12/roulette_wheel_with_svgjs.svg"><object type="image/svg+xml" data="/wp-content/uploads/2026/12/roulette_wheel_with_svgjs.svg" class="svg" aria-label="roulette wheel animated with SVG.js" tabindex="-1"></object></a>
 <a href="/wp-content/uploads/2016/12/text_on_an_animated_path.svg"><img src="/wp-content/uploads/2016/12/text_on_an_animated_path.svg" alt="text on an animated path" loading="lazy"></a>
