@@ -18,7 +18,9 @@ The server is off until you turn it on.
 4. Click the button for your AI app and follow the steps. macSVG adds itself to that app's settings, keeping a backup of the old settings file. macOS asks you to choose the file or folder once.
 5. Click “OK”, and keep macSVG open while the AI app works.
 
-There are buttons for Claude Code, the Claude desktop app, Visual Studio Code, Codex (also used by the ChatGPT desktop app), Grok Build and Google Antigravity. macSVG has been used with Claude Code and Claude Desktop; setup for the other apps has not been confirmed with those apps. Quit Claude Desktop before setting it up. If macSVG cannot safely change a settings file, “Copy Instead” gives you the text to paste yourself.
+There are buttons for Claude Code, the Claude desktop app, Visual Studio Code, ChatGPT Codex (also used by the ChatGPT desktop app), Grok Build and Google Antigravity. macSVG has been used with Claude Code and Claude Desktop; setup for the other apps has not been confirmed with those apps. Quit Claude Desktop before setting it up. If macSVG cannot safely change a settings file, “Copy Instead” gives you the text to paste yourself.
+
+*Trademarks.* Claude, Claude Code and Claude Desktop are trademarks of Anthropic, PBC. ChatGPT and Codex are trademarks of OpenAI. Grok is a trademark of xAI. Google and Antigravity are trademarks of Google LLC. Visual Studio Code is a trademark of Microsoft Corporation. Other names belong to their owners. They are used here only to name the apps that macSVG can connect to. macSVG is not affiliated with or endorsed by these companies.
 
 While AI access is on, each document window's title bar shows “AI access: can edit”, “view only” or “not running”. Click it to open the settings.
 
