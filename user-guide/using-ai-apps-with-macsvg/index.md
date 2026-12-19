@@ -32,7 +32,7 @@ While AI access is on, each document window's title bar shows “AI access: can 
 | `set_animation_state` | Plays, pauses or turns off animation in the document window | No |
 | `set_export_duration` | Sets the [export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) for video and GIF export, or removes it. `list_documents` shows the stored length and macSVG's estimate | Yes |
 | `add_elements`, `set_attributes`, `replace_element`, `delete_elements` | Changes the drawing | Yes |
-| `new_document` | Opens a new, untitled SVG document | Yes |
+| `new_document` | Opens a new, untitled SVG document, optionally at a given size and with an animation library (SVG.js, GSAP, D3, Anime.js or Snap.svg) and a starter script that animates the sample text | Yes |
 | `save_document` | Asks you to save; macSVG shows a confirmation or the Save panel | Yes |
 
 Each change is one step of Undo. To watch a drawing take shape, ask the AI app to work in small steps, the background first. A new document is opened at the size of the document that is already open, unless you ask for another size.
