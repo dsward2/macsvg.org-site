@@ -61,7 +61,7 @@ macSVG itself downloads nothing when you link a library. The page that displays 
 
 ### Library documentation
 
-**Look up a word in the code.** Right-click a word in the script, in the panel or the editor window, and choose **Look Up "word"**. The submenu offers:
+**Look up a word in the code.** Right-click a word in the script, in the panel or the editor window (or in the Edit XML Text sheet), and choose **Look Up "word"**. The submenu offers:
 
 - a search of the documentation of each library macSVG can insert, with the libraries your drawing uses listed first and marked "(used here)". macSVG finds them from the script's addresses and from calls such as `SVG(`, `gsap.`, `d3.`, `anime(` and `Snap(`.
 - a search of the MDN JavaScript and Web API documentation, for plain JavaScript and the DOM.
