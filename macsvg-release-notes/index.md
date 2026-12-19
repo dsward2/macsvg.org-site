@@ -4,6 +4,35 @@ title: "macSVG Release Notes"
 permalink: /macsvg-release-notes/
 ---
 
+### macSVG 1.4 – Released December 19, 2026
+
+[Download macSVG 1.4](https://github.com/dsward2/macSVG/releases/tag/v1.4.0). It requires macOS 14.6 or later.
+
+**New**
+
+- Script Element Editor plug-in for `script` elements. Edit JavaScript with syntax colors and a syntax check, insert snippets and element ids, link a library (SVG.js, D3, GSAP, Anime.js, Snap.svg or another URL) by name and version, check that it loaded, and embed a verified copy of it in the file for offline use.
+- Script Element Editor window: open the code in its own resizable window with line numbers, wrap lines, text size, go to line, matching bracket highlight, auto-indent, indent and outdent, comment and uncomment, and find.
+- Script Element Editor shows run-time errors from the script, such as a misspelled library method, after Apply, Run Again or selecting the script.
+- Script Element Editor window: Debug in WebKit Inspector opens the Inspector with its debugger on and lists each inline script by name in Sources, with its own line numbers, to pause at errors and breakpoints.
+- The Create New MacSVG Document window has an Open Recent button (the same list as File > Open Recent, plus Open Other…), so you can reopen a document instead of creating one.
+- Script Element Editor: the message lines in the panel and the editor window wrap to fit their width instead of being cut off.
+- Help > JavaScript Library Documentation links to the official documentation of SVG.js, GSAP, D3, Anime.js and Snap.svg, and to the MDN JavaScript and SVG references.
+- Script Element Editor: right-click a word in the code for Look Up, which searches the documentation of SVG.js, GSAP, D3, Anime.js and Snap.svg (those used in the drawing first), the MDN JavaScript reference, and the MDN SVG element or attribute page when the word is one.
+- Edit XML Text: the same right-click Look Up menu is available in the Edit XML Text sheet.
+- JavaScript editor window: the "Line 1 of 21, column 1" position label no longer clips; the window's minimum width is a little larger.
+- The Create New MacSVG Document window has an Animation library choice (None, SVG.js, GSAP, D3, Anime.js or Snap.svg). A new SVG document then links the library from the jsDelivr CDN and includes a script that animates the sample text, as a starting point.
+- MCP: the new_document tool takes an optional animation_library (none, SVG.js, GSAP, D3, Anime.js or Snap.svg), which does what the Animation library menu of the New window does.
+- Help > macSVG User Guide (was macSVG Help) opens the User Guide on macsvg.org. The unfinished built-in Help Book, which only showed a placeholder page, has been removed from the app.
+- Help > Browse SVG Examples… includes a new example, a roulette wheel animated with the SVG.js library.
+- Help menu: removed the W3C SVG Specification PDF (it was disabled), O'Reilly Commons, W3Schools and Clker.com commands.
+- Settings: the AI app buttons are named Set Up Grok Build, Set Up ChatGPT Codex and Set Up Google Antigravity, and a note names the trademark owners.
+- Script Element Editor: a Disable JavaScript / Enable JavaScript button, in the panel and in the editor window, does what WebKit > Disable JavaScript does, so scripts stop changing shapes while you edit. Enabling JavaScript, by the button or the WebKit menu, now reloads the drawing as the timeline's reload button does, so the animation restarts without a manual reload.
+- The buttons below the Elements outline (add, delete, duplicate, edit XML text, info) are dimmed when no element is selected.
+
+**Fixed**
+
+- The Script Element Editor's menus no longer overlap when the editor panel is resized.
+
 ### macSVG 1.3.1 – Released December 16, 2026
 
 [Download macSVG 1.3.1](https://github.com/dsward2/macSVG/releases/tag/v1.3.1). It requires macOS 14.6 or later.

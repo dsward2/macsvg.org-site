@@ -20,7 +20,7 @@ The macSVG menu contains the usual application menu items.
 
 The File menu contains the standard macOS commands to create a new SVG document, open an existing document, and save documents.  Documents can also be opened and saved over a network connection.
 
-*New in the release after macSVG 1.3.1.* The Create New MacSVG Document window has an **Open Recent** menu, so you can reopen a document instead of creating one, and an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library and includes a script that animates the sample text. No library is needed for SMIL animation. See the [\<script\> element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
+*New in macSVG 1.4.* The Create New MacSVG Document window has an **Open Recent** menu, so you can reopen a document instead of creating one, and an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library and includes a script that animates the sample text. No library is needed for SMIL animation. See the [\<script\> element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
 
 *New in macSVG 1.3.* “Reveal in Finder” selects the document's file in a Finder window.
 
@@ -82,7 +82,7 @@ macSVG uses the standard macOS WebKit framework, which provides access to the [W
 
 macSVG includes menu commands to enable and disable JavaScript.  With JavaScript disabled, the scripts in the drawing stop running, which keeps them from changing shapes while you edit; selection handles and Element Info still work. If an editing tool misbehaves with JavaScript disabled, enable it again.
 
-*New in the release after macSVG 1.3.1.* Enabling JavaScript reloads the drawing, as the reload button in the timeline does, so scripts and animations start again without a manual reload. The [\<script\> element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/#stopping-scripts-while-you-edit) has a button for the same command.
+*New in macSVG 1.4.* Enabling JavaScript reloads the drawing, as the reload button in the timeline does, so scripts and animations start again without a manual reload. The [\<script\> element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/#stopping-scripts-while-you-edit) has a button for the same command.
 
 ------------------------------------------------------------------------
 

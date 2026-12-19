@@ -4,7 +4,7 @@ title: "<script> Element Editor"
 permalink: /user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/
 ---
 
-*New in the release after macSVG 1.3.1.* The \<script\> element editor edits the JavaScript in a `script` element: the code written in the file, or a link to a JavaScript library such as SVG.js. It appears in the plug-in editor panel when a `script` element is selected in the Elements outline.
+*New in macSVG 1.4.* The \<script\> element editor edits the JavaScript in a `script` element: the code written in the file, or a link to a JavaScript library such as SVG.js. It appears in the plug-in editor panel when a `script` element is selected in the Elements outline.
 
 This is the tool for scripted animation. SMIL animation, made with the [animate](/user-guide/macsvg-user-interface/plug-in-editors/animate-element-editor/) and [animateTransform](/user-guide/macsvg-user-interface/plug-in-editors/animatetransform-element-editor/) editors, works in every SVG viewer and appears in the animation timeline. Script-driven motion runs only where the viewer runs JavaScript, such as macSVG's own drawing view and web browsers, and the timeline does not show it.
 
