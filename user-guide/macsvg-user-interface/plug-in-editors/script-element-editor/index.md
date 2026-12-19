@@ -14,6 +14,10 @@ This example has two `script` elements. One links the SVG.js library, and the ot
 
 ### Adding a script element
 
+**Starting from a new document.** The Create New MacSVG Document window has an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library from the jsDelivr CDN and includes a `script` element, with the `id` `animation-script`, that animates the sample text: its colour and size change back and forth forever. Edit that code, or replace the sample text, to start your own animation. Choose **None** for a plain document. The library is linked, not embedded, so see [Embedding a copy for offline use](#embedding-a-copy-for-offline-use) if the drawing must work offline.
+
+To add a script to a drawing you already have:
+
 macSVG's drawing tools do not create `script` elements. Select the element that should contain it, usually the `svg` element, click the “+” button below the Elements outline, and choose `script` from the list, as described in [Tools and Elements](/user-guide/macsvg-user-interface/tools-and-elements/). Then select the new element to edit it. A `script` element is not drawn, so it has no selection handles.
 
 ### Inline code
