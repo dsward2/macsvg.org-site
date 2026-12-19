@@ -116,6 +116,12 @@ Alternatively, animate the shape of the path itself, and the text moves with it:
 
 [Open the text on an animated path example](/wp-content/uploads/2016/12/text_on_an_animated_path.svg)
 
+### Many rotating text elements
+
+*New in the release after macSVG 1.3.1.* A drawing with many `<text>` elements that rotate or move on every frame can play unevenly in the macSVG web view and in Safari. In one test, 37 numbers on a spinning roulette wheel made the animation stall for a fraction of a second every few seconds, and the stalls grew longer as it ran. The same drawing with the numbers turned into one path ran smoothly.
+
+If a drawing animates many pieces of text, convert them to paths with the [Path Text Generator](/plug-ins-menu-functions/#path-text-generator). Choose “Single Path” to make one path for a whole group of labels. Keep live `<text>` elements for labels that do not move, because text is easier to edit and is read by search and screen readers. The [roulette wheel example](/examples/) uses paths for its numbers.
+
 ### Panning and zooming
 
 Animating the `viewBox` attribute of the \<svg\> element pans and zooms the whole document. Each value lists the left edge, top edge, width and height of the visible area.

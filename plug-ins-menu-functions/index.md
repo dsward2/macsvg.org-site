@@ -82,6 +82,8 @@ The result is a \<path\> element made of cubic Bezier curves, with a black outli
 4. Choose “Single Path” or “One Path Per Character”.
 5. Click “Generate path”.
 
+Paths are also the way to animate many pieces of text at once. Rotating many `<text>` elements every frame can make the web view stall, and paths do not. See [Many rotating text elements](/user-guide/animation-and-special-effects/#many-rotating-text-elements).
+
 The text becomes path outlines inside a group (`<g id="textToPathGroup">`): either one \<path\> element for the whole text, or one for each character, which lets you style or animate the characters separately. The paths are filled black with no stroke.
 
 The outlines look the same on every computer, without needing the font. They can no longer be edited as text, so use a [\<text\> element](/user-guide/svg-text-and-font-elements/) when the words may change or should be searchable.
