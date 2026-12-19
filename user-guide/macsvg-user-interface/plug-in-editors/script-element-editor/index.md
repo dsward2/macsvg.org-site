@@ -34,7 +34,7 @@ The code is stored as `CDATA`, so characters like `<` and `&` stay readable in t
 
 ### Editor window
 
-The code view in the panel is small. **Open in Window** opens the same script in its own window, which you can resize and move to another display.
+The code view in the panel is small. **Open in JavaScript Editor Window** opens the same script in its own window, which you can resize and move to another display.
 
 <img src="/wordpress/wp-content/uploads/2026/12/script-element-editor-window.png" width="500" height="335" alt="The Script Element Editor window, showing line numbers, colored JavaScript and the toolbar" style="max-width:100%;height:auto" />
 
