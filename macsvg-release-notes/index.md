@@ -4,6 +4,14 @@ title: "macSVG Release Notes"
 permalink: /macsvg-release-notes/
 ---
 
+### macSVG 1.5.1 – Released December 20, 2026
+
+[Download macSVG 1.5.1](https://github.com/dsward2/macSVG/releases/tag/v1.5.1). It requires macOS 14.6 or later.
+
+**New**
+
+- Filter Generator: drag an effect up or down in the Effects list to change the order, in addition to the Up and Down buttons.
+
 ### macSVG 1.5 – Released December 20, 2026
 
 [Download macSVG 1.5](https://github.com/dsward2/macSVG/releases/tag/v1.5.0). It requires macOS 14.6 or later.
