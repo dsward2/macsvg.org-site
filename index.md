@@ -8,6 +8,8 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
+**December 20, 2026 – [macSVG 1.5 is released](https://github.com/dsward2/macSVG/releases/tag/v1.5.0).** It adds a Utilities menu with JavaScript utilities (Crop to Contents, Round Numbers, Align and Distribute and more), a Polygon Generator with live preview, a Filter Generator for building SVG filters, and animation timeline tools: frame stepping, pause and play for JavaScript animation, breakpoints and zoom. See the [Release Notes](/macsvg-release-notes/).
+
 **December 19, 2026 – [macSVG 1.4 is released](https://github.com/dsward2/macSVG/releases/tag/v1.4.0).** It adds a Script Element Editor and support for JavaScript animation libraries (SVG.js, GSAP, D3, Anime.js and Snap.svg), a roulette wheel example, and a new Help > macSVG User Guide command. See the [Release Notes](/macsvg-release-notes/).
 
 **December 16, 2026 – [macSVG 1.3 is released](https://github.com/dsward2/macSVG/releases/tag/v1.3.0).** AI apps like Claude Code and OpenAI Codex can [view and edit your drawings](/user-guide/using-ai-apps-with-macsvg/) through the Model Context Protocol (MCP). This release also adds new drawing tools, more path functions, a Polygon Generator, animated GIF export and much more. It requires macOS 14.6 or later; [macSVG 1.2](https://github.com/dsward2/macSVG/releases/tag/v1.2.0) remains available for older systems. See the [Release Notes](/macsvg-release-notes/).

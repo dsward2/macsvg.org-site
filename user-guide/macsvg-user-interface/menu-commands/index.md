@@ -58,14 +58,14 @@ The new ids are made from the element name and a number, such as `rect1`, or fro
 
 <img src="/wordpress/wp-content/uploads/2016/12/element_id_tools.png" width="498" height="253" alt="The Element ID Tools sheet" />
 
-*New in the release after macSVG 1.4.* “Crop to Contents…” resizes the document to its drawing. It sets the \<svg\> element’s `viewBox`, `width` and `height` to the bounds of the visible shapes, text and images, including half of each stroke width, so the drawing fits the document with no empty space around it. The elements keep their coordinates, and the `width` and `height` keep the document’s scale. A background rectangle that fills the document counts as part of the drawing, so delete it first if you want to crop to the other elements.
+*New in macSVG 1.5.* **Utilities > Utility Scripts…** (Crop to Contents) resizes the document to its drawing. It sets the \<svg\> element’s `viewBox`, `width` and `height` to the bounds of the visible shapes, text and images, including half of each stroke width, so the drawing fits the document with no empty space around it. The elements keep their coordinates, and the `width` and `height` keep the document’s scale. A background rectangle that fills the document counts as part of the drawing, so delete it first if you want to crop to the other elements.
 
 The sheet has two options:
 
 - **Margin.** Empty space to leave around the drawing, in user units. The default is 0.
 - **Use only the selected elements.** Crop to the selected elements and their children instead of the whole drawing. It is available when elements are selected.
 
-Crop to Contents is one step of Undo.
+Crop to Contents is one step of Undo. It is one of the [JavaScript utilities](/user-guide/javascript-utilities/) in the Utilities > Utility Scripts… window, which also has Round Numbers and Remove Unused IDs, and is where you write your own.
 
 ------------------------------------------------------------------------
 

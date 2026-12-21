@@ -24,6 +24,38 @@ The “begin” attribute value can be like “0s” – zero seconds -the sta
 
 The “begin” attribute value can also based on another animation’s “begin” or “end” event.  This allows animation elements to be chained, so that when one animation element begins or ends, that event can trigger other animation elements to begin.
 
+## Timeline options
+
+*New in macSVG 1.5.* The button at the right end of the transport buttons (the one with sliders) opens a popover with settings that are used less often, which keeps the left side of the timeline narrow:
+
+- **Frame rate**, for the frame buttons and the export dialogs (see below).
+- **Export length**: shows the stored length, and sets it by typing seconds, by *Use Loop Length*, or by *Clear*. These are the same commands as in the SVG menu.
+- **Breakpoints**: *Remove All Breakpoints*, with the number of breakpoints in the document.
+- **Timeline zoom**: a slider and minus and plus buttons scale the timeline horizontally, from 10 to 400 pixels per second, and *Fit to Export Length* fits the export length (or the estimated loop) to the width of the view. The numbered ticks on the scale change with the zoom.
+
+The text in the list of animation elements is cut off when the pane is narrow; hold the pointer over a row to see all of it.
+
+## Stepping through frames
+
+*New in macSVG 1.5.* Three buttons next to the time, and the frame rate setting, step through the animation one frame at a time:
+
+- **Go to start** moves the animation to time 0.
+- **Previous frame** and **Next frame** pause the animation, if it is playing, and move it back or forward by one frame. The time and the playhead update, so you can check an animation picture by picture.
+
+An SVG animation has no frame rate of its own, so the frame rate is a setting of macSVG: one frame is 1/*fps* seconds, counted from time zero. The default is 30 and the field accepts 1 to 50. The same rate is the starting value in the Export Images, Generate HTML5 Video and Export Animated GIF dialogs, so the frames you step through are the frames you export. macSVG remembers the rate for the next document.
+
+The buttons also work on animation that is not SMIL. **Pause**, **Play** and the frame buttons hold and advance CSS animations and Web Animations, and, in a drawing that has scripts, the script clocks: `requestAnimationFrame`, `setTimeout`, `setInterval`, `Date` and `performance.now()`. This is done in macSVG's view of the drawing only; the saved file is not changed. Two limits: scripts can step forward but not back, and animation that keeps its own clock (some animation libraries, video, audio) cannot be paused. **Restart** reloads the view, so scripts run again from the beginning.
+
+## Breakpoints
+
+*New in macSVG 1.5.* A breakpoint is a time at which the animation pauses by itself, so you can look at an exact moment while it plays. Breakpoints are marked on the timeline with a red dot and line.
+
+- **Add** one by right-clicking the timeline, or the ruler where the seconds are shown, which has the same breakpoint commands: *Add Breakpoint Here* uses the time you clicked, and *Add Breakpoint at Current Time* uses the time shown beside the Animate checkbox.
+- **Move** one by dragging its marker.
+- **Remove** one by right-clicking its marker and choosing *Remove Breakpoint*, or choose *Remove All Breakpoints*.
+
+When the animation reaches a breakpoint it pauses exactly there, and the play button changes to Play. Press Play to continue; it runs past that breakpoint. Times are the document's running time, which keeps counting as a repeating animation loops, so a breakpoint is reached once per run. Restart, and playing again from the beginning, reach it again. Breakpoints are not saved in the document: they last until the document is closed.
+
 ## Using the mouse
 
 *New in macSVG 1.3.*

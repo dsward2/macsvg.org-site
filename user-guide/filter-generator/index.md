@@ -1,0 +1,53 @@
+---
+layout: default
+title: "Filter Generator"
+permalink: /user-guide/filter-generator/
+---
+
+# Filter Generator
+
+*New in macSVG 1.5.* **Utilities > Filter Generator…** builds an SVG `<filter>` from a pipeline of effects, with sliders for each setting and a live preview, and then adds it to your drawing and applies it to the selected elements. You do not need to know the filter primitives to use it, but the code it writes is ordinary SVG that you can read and edit afterwards.
+
+## Building a filter
+
+1. Pick a **preset** under *Start from* to begin with a working pipeline (Drop Shadow, Soft Glow, Blur, Grayscale, Sepia, Invert Colors, Wavy Warp, Rough Edges, Bevel, Paper Texture, Gooey, Outline), or add effects yourself with **Add Effect**.
+2. The list shows the effects in the order they run. Select one to see its settings. Drag an effect up or down in the list, or use **Up** and **Down**, to change the order and **Remove** deletes the selected effect.
+3. Each effect that takes a picture in has an **input** menu. By default it uses the effect before it, but it can also use the original graphic, the graphic's shape only (its alpha), or the result of any earlier effect. This is how the multi-step filters work: for example the Bevel preset blurs the shape, lights the blurred shape, cuts the light to the shape, and then adds it to the graphic.
+4. The preview redraws as you move a slider.
+
+## The effects
+
+| Effect | What it does |
+| --- | --- |
+| Gaussian Blur | Blurs by a horizontal and a vertical amount. |
+| Offset | Moves the picture. |
+| Drop Shadow | A blurred, offset, colored shadow in one step. |
+| Flood | Fills the filter area with a solid color. |
+| Color Adjust | Saturation, hue rotation, brightness, contrast, sepia, invert, or luminance to alpha. |
+| Levels / Alpha Curve | Linear slope and offset for the colors and for the alpha. A steep alpha slope after a blur gives a gooey effect. |
+| Blend | Combines two pictures with a blend mode such as multiply or screen. |
+| Composite | Combines two pictures with over, in, out, atop, xor or an arithmetic formula. |
+| Merge Layers | Stacks two pictures. |
+| Grow / Shrink | Thickens (dilate) or thins (erode) shapes. |
+| Turbulence | Generates noise, as fractal noise or turbulence, with its frequency, octaves and seed. |
+| Displacement | Warps a picture using a second picture, such as turbulence, as the map. |
+| Diffuse Lighting and Specular Lighting | Light a height map made from the alpha channel, for bevels, embossing and textures. |
+
+## Preview
+
+The preview shows **Sample artwork** by default. Choose **Selected elements** to see the filter on the elements you have selected in the drawing, using the drawing's own gradients and styles. The preview does not include transforms from groups around the selected elements, so it can differ slightly from the final result.
+
+## Using it
+
+- **Filter id** names the filter. If the name is taken, macSVG picks the next free one, such as `filter2`.
+- **Margin** is how far outside the element the filter draws, as a percentage. Blurs, shadows and glows need room, and 20% is enough for most.
+- **sRGB colors** adds `color-interpolation-filters="sRGB"`, which makes blurs and color changes look the way they do in most editors. SVG's own default is linearRGB.
+- **Apply to Selection** adds the filter to the drawing's `<defs>` (creating `<defs>` if there is none) and sets `filter="url(#id)"` on each selected element, replacing any filter they had. It is one step of Undo.
+- **Add to Defs Only** adds the filter without applying it, so you can use it by hand or in an animation.
+- **Copy Filter Code** copies the `<filter>` element to the clipboard.
+
+The window stays open while you work, so you can adjust the settings and apply again. Each application adds a new filter with a new id.
+
+## Limits in this version
+
+The Filter Generator creates new filters. It does not yet open a filter that is already in a drawing for editing. It also leaves out the image, tile and convolve-matrix primitives, and point and spot lights.

@@ -40,4 +40,6 @@ permalink: /user-guide/
 - [Animation and Special Effects](/user-guide/animation-and-special-effects/)
 - [Rapid Testing With Built-in HTTP Server](/user-guide/rapid-testing-with-built-in-http-server/)
 - [Using AI Apps With macSVG (MCP)](/user-guide/using-ai-apps-with-macsvg/)
+- [JavaScript Utilities](/user-guide/javascript-utilities/)
+- [Filter Generator](/user-guide/filter-generator/)
 - [Using macSVG with other software](/user-guide/using-macsvg-with-wordpress/)
