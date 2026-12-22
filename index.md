@@ -8,10 +8,11 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
-**December 21, 2026 – [macSVG 1.6 is released](https://github.com/dsward2/macSVG/releases/tag/v1.6.0).** It adds a SMIL Animation Helper, animated SVG filters, timeline controls and typed times in the previews, and loop playback in the timeline. See the [Release Notes](/macsvg-release-notes/).
+**December 22, 2026 – [macSVG 1.7 is released](https://github.com/dsward2/macSVG/releases/tag/v1.7.0).** AI apps can propose scripts that you review and approve, with limited network access. The Filter Generator animates colors and has a scrub slider, and image, GIF and video exports show CSS and JavaScript animation correctly. See the [Release Notes](/macsvg-release-notes/).
 
-**Other recent changes in macSVG** (versions 1.3 to 1.5.1):
+**Other recent changes in macSVG** (versions 1.3 to 1.6):
 
+- A [SMIL Animation Helper](/user-guide/animation-helper/) adds ready-made animations to the selected elements, and SVG filters can be animated.
 - [AI apps](/user-guide/using-ai-apps-with-macsvg/) like Claude Code and OpenAI Codex can view and edit your drawings through the Model Context Protocol (MCP).
 - A Filter Generator builds SVG filters, with drag-and-drop reordering of effects.
 - A Utilities menu runs JavaScript utilities such as Crop to Contents, Round Numbers, and Align and Distribute.

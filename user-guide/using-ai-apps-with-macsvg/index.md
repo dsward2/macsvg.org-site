@@ -15,8 +15,9 @@ The server is off until you turn it on.
 1. Choose “Settings…” in the macSVG menu (“Preferences…” on older versions of macOS).
 2. Turn on “Allow AI apps to view documents (MCP)”.
 3. If the AI app may edit your drawings, also turn on “Allow AI apps to change documents”.
-4. Click the button for your AI app and follow the steps. macSVG adds itself to that app's settings, keeping a backup of the old settings file. macOS asks you to choose the file or folder once.
-5. Click “OK”, and keep macSVG open while the AI app works.
+4. If the AI app may suggest JavaScript, also turn on “Allow AI apps to propose scripts, which you approve” *(new in macSVG 1.7)*. See [Scripts from AI apps](#scripts-from-ai-apps).
+5. Click the button for your AI app and follow the steps. macSVG adds itself to that app's settings, keeping a backup of the old settings file. macOS asks you to choose the file or folder once.
+6. Click “OK”, and keep macSVG open while the AI app works.
 
 There are buttons for Claude Code, the Claude desktop app, Visual Studio Code, ChatGPT Codex (also used by the ChatGPT desktop app), Grok Build and Google Antigravity. macSVG has been used with Claude Code and Claude Desktop; setup for the other apps has not been confirmed with those apps. Quit Claude Desktop before setting it up. If macSVG cannot safely change a settings file, “Copy Instead” gives you the text to paste yourself.
 
@@ -30,10 +31,12 @@ While AI access is on, each document window's title bar shows “AI access: can 
 |---|---|---|
 | `list_documents` | Lists the open documents and their canvas sizes | No |
 | `get_outline`, `get_elements`, `get_selection` | Reads the element tree, the SVG source and your selection | No |
-| `render_preview` | Makes a picture of the document or one element, also at chosen times in an animation | No |
+| `render_preview` | Makes a picture of the document or one element, also at chosen times in an animation. With `run_scripts` it plays the drawing's scripts first, for up to 20 seconds, while JavaScript is on in the document window | No |
 | `set_animation_state` | Plays, pauses or turns off animation in the document window | No |
 | `set_export_duration` | Sets the [export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) for video and GIF export, or removes it. `list_documents` shows the stored length and macSVG's estimate | Yes |
 | `add_elements`, `set_attributes`, `replace_element`, `delete_elements` | Changes the drawing | Yes |
+| `propose_script` | Shows you a script to approve. Also needs “propose scripts” | Yes |
+| `get_script_status` | Reports your answer, and any run-time errors and blocked requests | No |
 | `new_document` | Opens a new, untitled SVG document, optionally at a given size and with an animation library (SVG.js, GSAP, D3, Anime.js or Snap.svg) and a starter script that animates the sample text | Yes |
 | `save_document` | Asks you to save; macSVG shows a confirmation or the Save panel | Yes |
 
@@ -44,6 +47,31 @@ For example:
 - “Draw a lighthouse on a cliff in the open macSVG document, one part at a time.”
 - “Look at my selection and make its colors warmer.”
 - “Animate the sun rising.” The AI app starts the animation playing as soon as it has checked it.
+
+## Scripts from AI apps
+
+*New in macSVG 1.7.* An AI app cannot put JavaScript into a drawing by itself. It can propose a script, and you decide. Turn on “Allow AI apps to propose scripts, which you approve” in the settings, then ask for something like “Propose a GSAP script that makes the ball bounce.”
+
+A sheet shows the complete code with line numbers, any library link it would add, the web addresses it asks to use, and the AI app's own description. Read the code, then choose:
+
+- **Decline**: nothing changes.
+- **Insert with JavaScript Off**: the script is added, and JavaScript is turned off in that window so you can look first. This is a setting of the window, not of the file: the script runs when the file is opened again, exported or shown in a browser.
+- **Insert and Run**: the script is added and runs.
+
+Exactly the code you saw is inserted, as one step of Undo. macSVG points out some things to look for, such as network use or a loop that may never end, but this is a reading aid and not a guarantee. An endless loop can freeze macSVG, so save your work first.
+
+### Network limits
+
+In macSVG, a drawing that contains a script from an AI app can load only:
+
+- the addresses the drawing itself links to, such as a library or a picture, and
+- the addresses you approved with the script. Up to five can be proposed, `https` only. An address that ends in `/` includes everything below it.
+
+The limits cover the whole drawing, including scripts you wrote yourself. An approval belongs to exactly that code, so any change to the code ends it. Blocked requests are listed with the run-time errors in the [Script Element Editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
+
+**Approved Scripts…** in the settings lists the scripts that may use the network. **Withdraw** removes a script's addresses at once.
+
+Two things to know: a site you approve can receive data in the address of a request, so approve only sites you trust, and **the limits apply only in macSVG**. In a web browser the script can use the network like any other.
 
 ## Prompts, resources and instructions
 
@@ -67,4 +95,4 @@ Your [settings for new image elements](/user-guide/svg-image-elements/#settings-
 
 - The server accepts connections only from your Mac, and only with a private token that the setup buttons copy for you. “Reset Token…” disconnects every app until you set it up again.
 - **Whatever the AI app reads from a document, including hidden text, is sent to its AI service.** Turn the settings off when working on documents that must stay private.
-- SVG sent by the AI app is checked: scripts, event handlers and links to anything outside the document are refused. Content already in a file you open is not filtered.
+- SVG sent by the AI app is checked: scripts, event handlers and links to anything outside the document are refused. Scripts can only be proposed, and go in when you approve them. Content already in a file you open is not filtered.

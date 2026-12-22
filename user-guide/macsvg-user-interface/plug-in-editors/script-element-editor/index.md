@@ -63,6 +63,10 @@ The list includes SVG.js, D3, GSAP, Anime.js and Snap.svg, each with two or thre
 
 macSVG itself downloads nothing when you link a library. The page that displays the file does, so a linked file works only while the viewer is online and the address still exists.
 
+### Scripts from AI apps
+
+*New in macSVG 1.7.* An AI app can [propose a script](/user-guide/using-ai-apps-with-macsvg/#scripts-from-ai-apps), which goes in only when you approve it. You can edit it here like any other script, but changing the code ends the network access you approved. Requests that macSVG blocked are shown with the run-time errors.
+
 ### Stopping scripts while you edit
 
 A running script can keep changing a shape's attributes while you try to edit it. Click **Disable JavaScript** in the panel or the editor window, or choose **WebKit > Disable JavaScript**, to stop the drawing's scripts. Selection handles and the other editing tools keep working. The button then reads **Enable JavaScript**. Click it to run the scripts again: macSVG reloads the drawing, as the reload button in the timeline does, so the animation starts from the beginning.
@@ -92,6 +96,6 @@ Selecting an embedded script shows the library and version rather than 80 KB of 
 
 ### Limits
 
-- Script-driven animation does not appear in the animation timeline, and macSVG's video and GIF export may not capture it. Use SMIL when you need either.
+- Script-driven animation does not appear in the animation timeline, so use SMIL when you need it there. Image, video and GIF exports show scripted animation correctly from macSVG 1.7; earlier versions may not capture it.
 - Many viewers and services do not run scripts in SVG files, or run them only when the file is opened directly in a browser. A file used as an `<img>` runs no scripts.
 - Only add scripts and libraries you trust, and open files from other people with care: a script in an SVG file runs when the file is opened.
