@@ -29,7 +29,7 @@ SVG is an open-source format for computer graphics documents based on the author
 
 macSVG can produce dynamic, high-quality graphics and animation for HTML5 web views that can be displayed on most major desktop and mobile platforms, including iOS, Android, macOS, Microsoft Windows and Linux.  This video shows an example of SVG animation in macSVG:
 
-<iframe class="svg" style="aspect-ratio:1234/776" src="/wordpress/wp-content/uploads/2016/12/hello-macsvg-animated-screenshot.svg" title="macSVG animation"></iframe>
+<iframe class="svg" style="aspect-ratio:1234/800" src="/wordpress/wp-content/uploads/2016/12/hello-macsvg-animated-screenshot.svg" title="macSVG animation"></iframe>
 
 For many web pages, SVG documents are a good alternative to other image formats like JPEG, PNG, GIF, Animated GIF, Adobe Flash, and videos.  SVG documents are mostly based on vector graphics, and the file sizes can be much smaller with no loss of quality or detail at any scale or resolution.  An SVG document can also contain contain JPEG and PNG images, so it can blend vector graphics with raster images.
 

@@ -8,7 +8,7 @@ macSVG is a [MIT-licensed](https://en.wikipedia.org/wiki/MIT_License) open-sourc
 
 macSVG can produce dynamic, high-quality graphics and animation for HTML5 web views that work on most major desktop and mobile platforms, including iOS, Android, macOS, Microsoft Windows and Linux.
 
-<iframe class="svg" style="aspect-ratio:1234/776" src="/wordpress/wp-content/uploads/2016/12/hello-macsvg-animated-screenshot.svg" title="macSVG animation"></iframe>
+<iframe class="svg" style="aspect-ratio:1234/800" src="/wordpress/wp-content/uploads/2016/12/hello-macsvg-animated-screenshot.svg" title="macSVG animation"></iframe>
 
  
 
