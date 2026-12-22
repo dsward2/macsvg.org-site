@@ -42,4 +42,5 @@ permalink: /user-guide/
 - [Using AI Apps With macSVG (MCP)](/user-guide/using-ai-apps-with-macsvg/)
 - [JavaScript Utilities](/user-guide/javascript-utilities/)
 - [Filter Generator](/user-guide/filter-generator/)
+- [SMIL Animation Helper](/user-guide/animation-helper/)
 - [Using macSVG with other software](/user-guide/using-macsvg-with-wordpress/)

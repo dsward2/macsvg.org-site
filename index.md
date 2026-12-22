@@ -8,6 +8,8 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
+**December 21, 2026 – [macSVG 1.6 is released](https://github.com/dsward2/macSVG/releases/tag/v1.6.0).** It adds a SMIL Animation Helper, animated SVG filters, timeline controls and typed times in the previews, and loop playback in the timeline. See the [Release Notes](/macsvg-release-notes/).
+
 **December 20, 2026 – [macSVG 1.5.1 is released](https://github.com/dsward2/macSVG/releases/tag/v1.5.1).** It adds drag-and-drop reordering of effects in the Filter Generator. See the [Release Notes](/macsvg-release-notes/).
 
 **December 20, 2026 – [macSVG 1.5 is released](https://github.com/dsward2/macSVG/releases/tag/v1.5.0).** It adds a Utilities menu with JavaScript utilities (Crop to Contents, Round Numbers, Align and Distribute and more), a Polygon Generator with live preview, a Filter Generator for building SVG filters, and animation timeline tools: frame stepping, pause and play for JavaScript animation, breakpoints and zoom. See the [Release Notes](/macsvg-release-notes/).

@@ -48,6 +48,14 @@ The preview shows **Sample artwork** by default. Choose **Selected elements** to
 
 The window stays open while you work, so you can adjust the settings and apply again. Each application adds a new filter with a new id.
 
+## Animating a filter
+
+Under the settings of each effect is an **Animation** section. Tick any slider setting (a blur amount, an offset, a hue rotation, a light direction, a noise frequency) and it moves from the value you set above to the value shown beside its tick box. Set the **Duration**, a **Delay**, whether it repeats **Forever** or runs **Once, then stay**, the easing, and whether it goes back and forth. Several settings of one effect can be ticked, and they share the same timing.
+
+The preview plays the animation as soon as you tick a setting. The buttons above the preview go to the start, step back a frame, pause or resume, and step forward a frame, with the current time in seconds beside them. To go to a particular moment, click the time, type the number of seconds and press Return. When you apply the filter, the animation elements are written inside the filter's effects in `<defs>`, so every element that uses the filter animates, and the animations show in macSVG's timeline.
+
+Color settings and the lists of numbers in a custom matrix cannot be animated yet.
+
 ## Limits in this version
 
 The Filter Generator creates new filters. It does not yet open a filter that is already in a drawing for editing. It also leaves out the image, tile and convolve-matrix primitives, and point and spot lights.

@@ -4,6 +4,23 @@ title: "macSVG Release Notes"
 permalink: /macsvg-release-notes/
 ---
 
+### macSVG 1.6 – Released December 21, 2026
+
+[Download macSVG 1.6](https://github.com/dsward2/macSVG/releases/tag/v1.6.0). It requires macOS 14.6 or later.
+
+**New**
+
+- Utilities > SMIL Animation Helper… helps you get started with animation. Choose a preset (fade, pulse, blink, grow and shrink, spin, wiggle, bounce, slide in, move along a path, color change) or build your own list of animations, watch them in a live preview, and add them to the selected elements as one Undo step. Spin and scale can be about each element's own center, a point you choose, or the center of a selected element.
+- The helper works on an outline of a working copy of your selection: group and ungroup rows, drag rows into groups, and attach animations to any highlighted rows, so nested groups can move like a jointed arm. Hover a row to see its element as XML. Pivots can be dragged in the preview (Rest pose shows the artwork without its animations), and test sliders preview rotation, movement, scale and opacity values and copy them into an animation. Two jointed-arm examples can be loaded, one of them already animated.
+- The Filter Generator can animate filters. Tick any slider setting to make it move to a second value, and set the duration, delay, repeat, easing and back-and-forth. Every element using the filter animates.
+- The previews in both windows have the timeline's controls: go to start, previous frame, pause or resume, next frame, and the current time in seconds.
+- Type a time: click the current time in the main window, the SMIL Animation Helper or the Filter Generator, enter a number of seconds and press Return. The animation goes there and pauses.
+- Loop playback: in the timeline options, tick "Loop playback at the export length" to start again from zero at the export length (or the estimated loop length).
+
+**Fixed**
+
+- When the drawing is zoomed in and the web view reloads, for example when the Animate checkbox is turned on or off, or the timeline Restart button is pressed, the drawing stays scrolled to the same place instead of jumping back to the top left corner.
+
 ### macSVG 1.5.1 – Released December 20, 2026
 
 [Download macSVG 1.5.1](https://github.com/dsward2/macSVG/releases/tag/v1.5.1). It requires macOS 14.6 or later.
