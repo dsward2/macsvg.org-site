@@ -21,6 +21,19 @@ The server is off until you turn it on.
 
 There are buttons for Claude Code, the Claude desktop app, Visual Studio Code, ChatGPT Codex (also used by the ChatGPT desktop app), Grok Build and Google Antigravity. macSVG has been used with Claude Code and Claude Desktop; setup for the other apps has not been confirmed with those apps. Quit Claude Desktop before setting it up. If macSVG cannot safely change a settings file, “Copy Instead” gives you the text to paste yourself.
 
+### AI apps without a button
+
+*New in macSVG 1.7.1.* For any other AI app that supports MCP and runs on your Mac, or if an app asks for macSVG's token, click “Show Token…” in the settings. It shows the token, command and arguments, and has two buttons:
+
+- **Copy Token** copies only the token.
+- **Copy Setup** copies the complete setup as JSON, to paste into the app's MCP settings, or into its chat if the app offers to set up macSVG for you.
+
+If the app has no place for environment values, use `/usr/bin/env` as the command, and these arguments, with your token in place of `your-token`:
+
+    MACSVG_MCP_TOKEN=your-token /Applications/macSVG.app/Contents/MacOS/macSVG --mcp-stdio
+
+The token is private. Anything you paste into an AI app's chat is sent to its AI service, so share the token only with apps you want to use macSVG. If an app reports that macSVG refused the token, copy the current one again.
+
 *Trademarks.* Claude, Claude Code and Claude Desktop are trademarks of Anthropic, PBC. ChatGPT and Codex are trademarks of OpenAI. Grok is a trademark of xAI. Google and Antigravity are trademarks of Google LLC. Visual Studio Code is a trademark of Microsoft Corporation. Other names belong to their owners. They are used here only to name the apps that macSVG can connect to. macSVG is not affiliated with or endorsed by these companies.
 
 While AI access is on, each document window's title bar shows “AI access: can edit”, “view only” or “not running”. Click it to open the settings.
@@ -93,6 +106,6 @@ Your [settings for new image elements](/user-guide/svg-image-elements/#settings-
 
 ## Privacy and safety
 
-- The server accepts connections only from your Mac, and only with a private token that the setup buttons copy for you. “Reset Token…” disconnects every app until you set it up again.
+- The server accepts connections only from your Mac, and only with a private token that the setup buttons and “Show Token…” copy for you. “Reset Token…” disconnects every app until you set it up again.
 - **Whatever the AI app reads from a document, including hidden text, is sent to its AI service.** Turn the settings off when working on documents that must stay private.
 - SVG sent by the AI app is checked: scripts, event handlers and links to anything outside the document are refused. Scripts can only be proposed, and go in when you approve them. Content already in a file you open is not filtered.

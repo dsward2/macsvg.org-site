@@ -6,7 +6,7 @@ permalink: /download/
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
-The latest version is **macSVG 1.7**, for Apple Silicon and Intel Macs with macOS 14.6 or later. It is signed with a Developer ID and notarized by Apple:
+The latest version is **macSVG 1.7.1**, for Apple Silicon and Intel Macs with macOS 14.6 or later. It is signed with a Developer ID and notarized by Apple:
 
 <https://github.com/dsward2/macSVG/releases/latest>
 
