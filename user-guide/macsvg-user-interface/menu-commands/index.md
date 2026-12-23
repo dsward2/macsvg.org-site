@@ -20,7 +20,7 @@ The macSVG menu contains the usual application menu items.
 
 The File menu contains the standard macOS commands to create a new SVG document, open an existing document, and save documents.  Documents can also be opened and saved over a network connection.
 
-*New in macSVG 1.4.* The Create New MacSVG Document window has an **Open Recent** menu, so you can reopen a document instead of creating one, and an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library and includes a script that animates the sample text. No library is needed for SMIL animation. See the [\<script\> element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
+*New in macSVG 1.4.* The Create New MacSVG Document window has an **Open Recent** menu, so you can reopen a document instead of creating one, and an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library and includes a script that animates the sample text. No library is needed for SMIL animation. Tick **Embed a copy in the file (works offline)** *(new in macSVG 1.8)* to put the library inside the file instead of linking to it. See the [\<script\> element editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
 
 *New in macSVG 1.3.* “Reveal in Finder” selects the document's file in a Finder window.
 

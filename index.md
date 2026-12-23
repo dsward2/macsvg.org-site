@@ -8,6 +8,8 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
+**December 23, 2026 – [macSVG 1.8 is released](https://github.com/dsward2/macSVG/releases/tag/v1.8.0).** The [Filter Generator](/user-guide/filter-generator/) can edit filters that are already in a drawing, including their animations, and new documents can include a copy of their animation library, so they work offline. Look Up and script debugging are also improved. See the [Release Notes](/macsvg-release-notes/).
+
 **December 22, 2026 – [macSVG 1.7.1 is released](https://github.com/dsward2/macSVG/releases/tag/v1.7.1).** A new “Show Token…” button in the settings helps you connect any AI app that supports MCP, and AI apps can connect as soon as macSVG opens. See the [Release Notes](/macsvg-release-notes/).
 
 **December 22, 2026 – [macSVG 1.7 is released](https://github.com/dsward2/macSVG/releases/tag/v1.7.0).** AI apps can propose scripts that you review and approve, with limited network access. The Filter Generator animates colors and has a scrub slider, and image, GIF and video exports show CSS and JavaScript animation correctly. See the [Release Notes](/macsvg-release-notes/).

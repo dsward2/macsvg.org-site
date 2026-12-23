@@ -48,6 +48,17 @@ The preview shows **Sample artwork** by default. Choose **Selected elements** to
 
 The window stays open while you work, so you can adjust the settings and apply again. Each application adds a new filter with a new id.
 
+## Editing a filter in the drawing
+
+*New in macSVG 1.8.* The **Edit** menu lists the filters already in the drawing, and marks the one that the selected element uses. Choose one to load its effects, settings and animations. You can also select the `<filter>` element in the outline before you open the window.
+
+- **Update Filter** replaces the filter in the drawing under the same id, so every element that uses it changes. It is one step of Undo.
+- **Save as New Filter** adds your version as another filter and leaves the original alone.
+
+The drawing does not change until you click one of these. macSVG asks before it discards changes you have not saved, and tells you if the filter was changed in the drawing in the meantime.
+
+Some filters have effects this window has no controls for. They are marked “kept as it is”, and are written back unchanged. You can still move or remove them and choose their inputs. Animations that the window cannot edit, such as those with several steps, are listed under **Other animations** and are kept unless you remove them.
+
 ## Animating a filter
 
 Under the settings of each effect is an **Animation** section. Tick any slider or color setting (a blur amount, a shadow color, an offset, a hue rotation, a light direction, a noise frequency) and it moves from the value you set above to the value shown beside its tick box. Set the **Duration**, a **Delay**, whether it repeats **Forever** or runs **Once, then stay**, the easing, and whether it goes back and forth. Several settings of one effect can be ticked, and they share the same timing.
@@ -60,4 +71,8 @@ The lists of numbers in a custom matrix cannot be animated yet. Animating colors
 
 ## Limits in this version
 
-The Filter Generator creates new filters. It does not yet open a filter that is already in a drawing for editing. It also leaves out the image, tile and convolve-matrix primitives, and point and spot lights.
+The Filter Generator has no controls for the image, tile and convolve-matrix primitives, or for point and spot lights. In a filter you edit, it keeps them as they are.
+
+The settings of one effect share the same timing. If a filter animates two settings of one effect at different speeds, you can edit the first, and the other is kept as it is.
+
+Before macSVG 1.8, the Filter Generator could only create new filters.

@@ -14,7 +14,9 @@ This example has two `script` elements. One links the SVG.js library, and the ot
 
 ### Adding a script element
 
-**Starting from a new document.** The Create New MacSVG Document window has an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library from the jsDelivr CDN and includes a `script` element, with the `id` `animation-script`, that animates the sample text: its colour and size change back and forth forever. Edit that code, or replace the sample text, to start your own animation. Choose **None** for a plain document. The library is linked, not embedded, so see [Embedding a copy for offline use](#embedding-a-copy-for-offline-use) if the drawing must work offline.
+**Starting from a new document.** The Create New MacSVG Document window has an **Animation library** menu. Choose SVG.js, GSAP, D3, Anime.js or Snap.svg, and the new SVG document links that library from the jsDelivr CDN and includes a `script` element, with the `id` `animation-script`, that animates the sample text: its colour and size change back and forth forever. Edit that code, or replace the sample text, to start your own animation. Choose **None** for a plain document.
+
+If the drawing must work offline, tick **Embed a copy in the file (works offline)** *(new in macSVG 1.8)* under the menu. macSVG then puts the library inside the file instead of linking to it. It downloads a library the first time you embed it, checks that the file is the expected one, and keeps it for later documents. To embed a library in a drawing you already have, see [Embedding a copy for offline use](#embedding-a-copy-for-offline-use).
 
 To add a script to a drawing you already have:
 
@@ -30,7 +32,7 @@ Inline code mode shows the code in a monospaced editor.
 - **Run Again** reloads the drawing without changing the document, so the script starts again from the beginning. Unapplied edits are not run.
 - Keywords, strings, numbers and comments are colored.
 - **Syntax looks fine** appears under the buttons, or the first error with its line number, such as `SyntaxError: Unexpected identifier 'and' (line 7)`. This checks the grammar only, while you type, and never runs the code.
-- After Apply, Run Again, or selecting a script, macSVG shows any error the script raised when it ran, in red, such as `Run-time error: TypeError: ball.rotat is not a function`. This finds misspelled methods and wrong ids, which are valid grammar. If there is none, the message says the script ran without errors. If more than one error occurred, the first is shown with a count. The message has no line number, and errors inside a linked library may appear only as `Script error.`, because the browser hides the details of code from another site.
+- After Apply, Run Again, or selecting a script, macSVG shows any error the script raised when it ran, in red, such as `Run-time error: TypeError: ball.rotat is not a function`. This finds misspelled methods and wrong ids, which are valid grammar. If there is none, the message says the script ran without errors. While the drawing waits for a linked library, it says that the drawing is still loading. If more than one error occurred, the first is shown with a count. The message has no line number, and errors inside a linked library may appear only as `Script error.`, because the browser hides the details of code from another site.
 - **Insert Snippet** adds ready-made code at the cursor: starter scripts, and examples for libraries linked in the document, such as SVG.js.
 - **Insert Element ID** lists the `id` values in the document and inserts the one you pick. Typing the start of an id and pressing Esc also completes it.
 
@@ -49,7 +51,7 @@ The code view in the panel is small. **Open in JavaScript Editor Window** opens 
 - Next to a bracket, `(`, `[` or `{`, the matching bracket is highlighted.
 - Return keeps the indentation of the line above, and adds one level after an opening bracket. Tab inserts two spaces, or indents every selected line; Shift-Tab removes one level. ⌘] and ⌘[ also indent and outdent, and ⌘/ turns `//` comments on or off for the selected lines.
 - ⌘F opens the find bar for searching and replacing.
-- **Debug in WebKit Inspector** opens macSVG's WebKit Inspector with its debugger on, and runs the applied script again. Each inline script is listed in the Inspector's **Sources** tab by name, as `macsvg-` plus its element id and `.js`, such as `macsvg-animation-script.js`. Choose **By Path** to find it. Its lines are numbered from 1, so they match the line numbers in the editor. Click a line number to set a breakpoint, then press **Run Again**. Turn on **All Exceptions** (or **Uncaught Exceptions**) to pause at the statement that fails, with the call stack and variables. A `debugger;` statement in your code pauses there too. Errors show as a red mark on the failing line. The names are given only to the copy shown in the web view, never to your saved file. The same Inspector is in the SVG menu as Show WebKit Inspector.
+- **Debug in WebKit Inspector** opens macSVG's WebKit Inspector with its debugger on, and runs the applied script again. Each inline script is listed in the Inspector's **Sources** tab by name, as `macsvg-` plus its element id and `.js`, such as `macsvg-animation-script.js`. Choose **By Path** to find it. Its lines are numbered from 1, so they match the line numbers in the editor. Click a line number to set a breakpoint, then press **Run Again**. If a short script is missing from the list, it had already finished when the Inspector opened; press **Run Again** and it appears. Turn on **All Exceptions** (or **Uncaught Exceptions**) to pause at the statement that fails, with the call stack and variables. A `debugger;` statement in your code pauses there too. Errors show as a red mark on the failing line. The names are given only to the copy shown in the web view, never to your saved file. The same Inspector is in the SVG menu as Show WebKit Inspector.
 
 While the window is open, the panel shows a note in place of its small code view. Edits are shared, so closing the window leaves the code in the panel with any unapplied edits. Opening a link or embedded library closes the window, and so does closing the document.
 
@@ -77,7 +79,7 @@ A running script can keep changing a shape's attributes while you try to edit it
 
 - a search of the documentation of each library macSVG can insert, with the libraries your drawing uses listed first and marked "(used here)". macSVG finds them from the script's addresses and from calls such as `SVG(`, `gsap.`, `d3.`, `anime(` and `Snap(`.
 - a search of the MDN JavaScript and Web API documentation, for plain JavaScript and the DOM.
-- the MDN page for the SVG element or attribute of the same name, when the word is one. For example, `animate` offers the SVG `<animate>` element, and `rotate` offers the SVG `rotate` attribute.
+- the MDN page for the SVG element or attribute of the same name, when there is one. Names with hyphens, such as `stroke-width`, are looked up whole. For example, `animate` offers the SVG `<animate>` element, and `rotate` offers the SVG `rotate` attribute.
 
 The library searches open your web browser on a search of that library's documentation site for the word, so the word you looked up is sent to the search engine (DuckDuckGo). The Anime.js entry opens its version 3.2 documentation page, because the Anime.js site now covers version 4. Right-click the word itself, not the space beside it.
 
