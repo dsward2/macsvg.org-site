@@ -151,6 +151,58 @@ macsvgUtility({
 | `macsvg.targetOf(element)` | The `target` string for the change list. |
 | `macsvg.formatNumber(value)` | A number as text with at most 3 decimals and no trailing zeros. |
 | `macsvg.parseLength(text)` | `{value, unit}` for text like `120px`, or `null`. |
+| `macsvg.topLevelTargets(ids)` | The elements to move, scale or copy: the selected ones that are not inside another selected element, or, if `ids` is empty, the drawn children of the \<svg\> element. |
+| `macsvg.prependTransform(element, text)` | A `transform` value with `text` in front of the element's own transform, so `text` is applied last. |
+| `macsvg.offsetInParent(element, dx, dy)` | A distance in the root element's user units as `{x, y}` in the coordinates of the element's parent, for a `translate`. |
+| `macsvg.pointInParent(element, x, y)` | A point in the root element's user units as `{x, y}` in the coordinates of the element's parent, for example the center of a `rotate`. |
+
+### Working with paths
+
+*New in macSVG 1.9.* These functions use path data as a list of segments, such as `[['M', 10, 10], ['L', 50, 10], ['Z']]`.
+
+| Function | Result |
+|---|---|
+| `macsvg.parsePath(d)` | The segments of a `d` attribute, with absolute coordinates and only the commands M, L, C, Q, A and Z. |
+| `macsvg.transformPath(segments, matrix)` | The segments with a matrix applied, such as one from `getScreenCTM()`. |
+| `macsvg.shapePathData(element, String)` | The path data of a rect, circle, ellipse, line, polyline or polygon, or `null` if it has no size. The second argument is a function that turns a number into text. |
+| `macsvg.combinePaths(operation, shapes)` | Combines filled areas. `operation` is `'unite'`, `'subtract'` (the others from the first), `'intersect'` or `'exclude'`. `shapes` is an array of `{segments, evenOdd}`; set `evenOdd` to `true` for shapes with that fill rule. Returns segments, an empty array if nothing is left, or `null` if it did not work. |
+| `macsvg.referencedIds()` | An object with a `true` entry for each `id` that something in the drawing refers to. |
+
+This utility draws one outline around the selected shapes:
+
+```javascript
+macsvgUtility({
+    name: 'Add Combined Outline',
+    description: 'Adds one outline around the selected shapes.',
+    usesSelection: true,
+    run: function (context) {
+        if (context.selectedIds.length === 0) {
+            return {message: 'Select some shapes first.'};
+        }
+        var root = document.documentElement.getScreenCTM().inverse();
+        var shapes = [];
+        macsvg.elementsInScope(context.selectedIds).forEach(function (element) {
+            var d = (element.localName === 'path') ? element.getAttribute('d') : macsvg.shapePathData(element, String);
+            if (d) {
+                var matrix = root.multiply(element.getScreenCTM());
+                shapes.push({
+                    segments: macsvg.transformPath(macsvg.parsePath(d), matrix),
+                    evenOdd: window.getComputedStyle(element).fillRule === 'evenodd'
+                });
+            }
+        });
+        var result = macsvg.combinePaths('unite', shapes);
+        if (!result || result.length === 0) {
+            return {message: 'Select shapes with an area first.'};
+        }
+        var d = result.map(function (segment) {
+            return segment[0] + segment.slice(1).map(macsvg.formatNumber).join(' ');
+        }).join('');
+        return {add: [{parent: 'root', svg: '<path id="outline" d="' + d + '" fill="none" stroke="black"/>'}],
+            message: 'Added an outline around ' + shapes.length + ' shapes.'};
+    }
+});
+```
 
 The starter utilities are inside the app bundle, in `macSVG.app/Contents/Resources`, with names ending in `.macsvgutility.js`. They are good examples to copy from.
 
