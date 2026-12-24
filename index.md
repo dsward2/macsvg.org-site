@@ -4,9 +4,11 @@ title: "Introducing macSVG."
 permalink: /
 ---
 
-# Introducing macSVG
+# Introducing macSVG
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
+
+**December 23, 2026 – [macSVG 1.9 is released](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).** There are five new [JavaScript utilities](/user-guide/javascript-utilities/): Combine Shapes, Duplicate Around Circle, Scale Document, Clean Up Attributes and Merge Paths. Utilities can show a live preview with sliders, and [AI apps](/user-guide/using-ai-apps-with-macsvg/) can run them. See the [Release Notes](/macsvg-release-notes/).
 
 **December 23, 2026 – [macSVG 1.8 is released](https://github.com/dsward2/macSVG/releases/tag/v1.8.0).** The [Filter Generator](/user-guide/filter-generator/) can edit filters that are already in a drawing, including their animations, and new documents can include a copy of their animation library, so they work offline. Look Up and script debugging are also improved. See the [Release Notes](/macsvg-release-notes/).
 

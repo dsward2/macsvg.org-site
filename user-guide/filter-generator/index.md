@@ -35,7 +35,9 @@ permalink: /user-guide/filter-generator/
 
 ## Preview
 
-The preview shows **Sample artwork** by default. Choose **Selected elements** to see the filter on the elements you have selected in the drawing, using the drawing's own gradients and styles. The preview does not include transforms from groups around the selected elements, so it can differ slightly from the final result.
+The menu above the preview chooses what it shows: **Sample artwork**, or **Selected elements** to see the filter on the elements you have selected in the drawing, using the drawing's own gradients and styles. The preview does not include transforms from groups around the selected elements, so it can differ slightly from the final result.
+
+*New in macSVG 1.9.* When you open the window with elements selected, the preview starts with them, and it zooms in to show them. It leaves some room around them, but a shadow or glow that reaches far can be cut off at the edge of the preview. This does not cut it off in the drawing. Elements that move are shown at their place in the whole drawing.
 
 ## Using it
 
@@ -51,6 +53,8 @@ The window stays open while you work, so you can adjust the settings and apply a
 ## Editing a filter in the drawing
 
 *New in macSVG 1.8.* The **Edit** menu lists the filters already in the drawing, and marks the one that the selected element uses. Choose one to load its effects, settings and animations. You can also select the `<filter>` element in the outline before you open the window.
+
+*New in macSVG 1.9.* You can also start from the element that uses the filter: select it and choose **Utilities > Filter Generator…**, and its filter opens. With several elements selected, the first one that uses a filter in the drawing decides. If the window is already open, choose the command again to switch to the new selection's filter. Unsaved work is never replaced: it stays, and a message points to the Edit menu. If the filter is on a group around the element, select the group.
 
 - **Update Filter** replaces the filter in the drawing under the same id, so every element that uses it changes. It is one step of Undo.
 - **Save as New Filter** adds your version as another filter and leaves the original alone.

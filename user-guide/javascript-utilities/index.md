@@ -11,6 +11,7 @@ permalink: /user-guide/javascript-utilities/
 **Utilities > Utility Scripts…** opens a window for JavaScript utilities: small programs, written in JavaScript, that change the whole document or the selected elements. macSVG includes a starter set, and you can write your own in the window.
 
 - [The starter utilities](#the-starter-utilities)
+- [Preview and sliders](#preview-and-sliders)
 - [The Utilities window](#the-utilities-window)
 - [How a utility runs](#how-a-utility-runs)
 - [The utility file](#the-utility-file)
@@ -26,10 +27,28 @@ permalink: /user-guide/javascript-utilities/
 - **Transform Around Center.** Scales (percent), rotates (degrees) and optionally flips the selection, or the whole drawing, about the center of its bounds.
 - **Randomize Colors.** Gives each shape a random fill, stroke or both. Saturation and lightness keep the colors in range, and the same seed always gives the same colors.
 - **Duplicate in Grid.** Copies the selected elements into columns and rows with a horizontal and vertical gap. The copies get new unique ids.
+- **Duplicate Around Circle.** *New in macSVG 1.9.* Copies the selected elements around a circle, for petals, spokes or the marks of a clock. Options: the number, the radius, where on the circle the original is, how many degrees to fill, and whether the copies turn.
+- **Scale Document.** *New in macSVG 1.9.* Makes the whole drawing and its canvas larger or smaller, by percent or to a new width. It can change only the size the drawing is shown at, or the coordinates too.
+- **Clean Up Attributes.** *New in macSVG 1.9.* Deletes empty attributes and attributes that only repeat SVG's defaults, such as `fill-opacity="1"`. The drawing looks the same: an attribute stays if a group, a style rule, an animation or a \<use\> element could make it matter.
 - **Convert Shapes to Paths.** Replaces rect, circle, ellipse, line, polyline and polygon elements with paths that draw the same shape, in the same place in the document and with the same id, style and transform. Shapes whose size or position is animated are left alone.
+- **Merge Paths.** *New in macSVG 1.9.* Puts the selected paths into one path element without changing their outlines. The lowest path keeps its place, id and look, and the others are deleted. An option cuts holes where the paths overlap. To join the areas themselves, use Combine Shapes.
+- **Combine Shapes.** *New in macSVG 1.9.* Makes one path from the filled areas of the selected shapes. **Unite** joins them, **Subtract** cuts all the others out of the lowest one, **Intersect** keeps the area they all share, and **Exclude** the area without the overlaps. Curves stay curves. The width of strokes does not count, and text cannot be combined.
 - **Remove Unused IDs.** Deletes `id` attributes that nothing refers to through `url(#id)`, `href`, a style rule or animation timing. It stops with a message if the document has scripts, which might use the ids, unless you allow it.
 
 Choose a utility from the menu, set its options in the sheet, and click Run. Each utility is one step of Undo, and a utility that has nothing to change says so.
+
+## Preview and sliders
+
+*New in macSVG 1.9.* Spirograph, Randomize Colors, Duplicate in Grid, Duplicate Around Circle, Transform Around Center, Combine Shapes, Scale Document and Clean Up Attributes show a live preview beside their options, and most have sliders for their numbers. The preview follows a slider as you move it. Your drawing does not change until you click Run, and Cancel leaves it as it was.
+
+<img src="/wordpress/wp-content/uploads/2026/12/utility_preview.png" width="792" height="522" alt="The options of the Spirograph utility, with sliders on the left and a preview of the pattern on gray on the right" />
+
+- **Whole Drawing** shows your drawing with the changes in place.
+- **Changes Only** shows just the elements that the utility adds or changes, on light gray. macSVG remembers your choice.
+- You can type a value beyond the range of a slider.
+- Messages from the utility appear under the preview. Animations are paused at the time shown in the document window.
+
+To use these in your own utility, see [Adding a preview and sliders](#adding-a-preview-and-sliders).
 
 ## The Utilities window
 
@@ -50,7 +69,7 @@ Select a utility to see its description and code. The code editor has line numbe
 
 A utility does not edit your document directly. macSVG makes a copy of the document, removes its scripts and event handlers, and loads the copy into a hidden web view that is the same size as the document window. The utility runs there, where it can measure shapes with `getBBox()` and `getScreenCTM()` and read computed styles, and returns a list of changes. macSVG applies the changes to your document as one Undo step. Animations in the copy are paused at the time shown in the document window.
 
-Because the utility sees a copy, the selection handles and other editing overlays are not in the way, and a utility that fails cannot leave the document half changed. A utility that runs for more than 20 seconds is stopped.
+Because the utility sees a copy, the selection handles and other editing overlays are not in the way, and a utility that fails cannot leave the document half changed. macSVG cannot stop a utility that is running, so one with a loop that never ends freezes macSVG. Save your drawing before you try new code.
 
 ## The utility file
 
@@ -89,9 +108,38 @@ It returns an object with any of:
 - `changes`: an array of `{target, set, remove}`. `target` is `'root'` for the \<svg\> element or an element's `macsvgid` attribute, `set` is an object of attribute names and new values, and `remove` is an array of attribute names to delete.
 - `add`: an array of `{parent, svg}` that adds new elements. `parent` is `'root'` or a `macsvgid`, and `svg` is the text of one or more elements, such as `'<path d="M0,0 L10,10"/>'`. The elements are added at the end of the parent, and macSVG gives them ids and renames an id that is already used.
 - `replace`: an array of `{target, svg}` that replaces the element with that `macsvgid` by one new element. It keeps the old element's place in the document and, unless the new element has its own, its `id`.
+- `delete`: *New in macSVG 1.9.* An array of `macsvgid` values of elements to delete, with everything inside them. The \<svg\> element cannot be deleted.
 - `message`: text shown in an alert after the utility finishes.
 
 If `run` throws an error, the message is shown and nothing is changed. Every element in the copy has a `macsvgid` attribute that macSVG added, and `macsvg.targetOf(element)` returns the right `target` for an element.
+
+### Adding a preview and sliders
+
+*New in macSVG 1.9.* Both are optional, and `run` stays the same:
+
+```javascript
+macsvgUtility({
+    name: 'Set Corner Radius',
+    description: 'Rounds the corners of the selected rectangles, or of all rectangles.',
+    usesSelection: true,
+    preview: true,                        // shows the result beside the options
+    parameters: [
+        {name: 'radius', label: 'Radius', type: 'number', default: 8,
+            slider: [0, 50, 1]}           // from, to, step
+    ],
+    run: function (context) {
+        var changes = macsvg.elementsInScope(context.selectedIds)
+            .filter(function (element) { return element.localName === 'rect'; })
+            .map(function (element) {
+                return {target: macsvg.targetOf(element), set: {rx: context.parameters.radius}};
+            });
+        return {changes: changes, message: changes.length + ' rectangles changed.'};
+    }
+});
+```
+
+- `preview: true` runs the utility when the sheet opens and each time an option changes, on a copy of the drawing. Keep `run` quick, so that the preview can keep up. A loop that never ends freezes macSVG as soon as the sheet opens.
+- `slider: [from, to, step]` adds a slider to a number. Without `step`, the slider has 100 steps. It does not limit what can be typed, so `run` should still check its values. A slider also works without a preview.
 
 ## The macsvg helper functions
 

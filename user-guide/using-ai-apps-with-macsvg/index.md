@@ -48,6 +48,8 @@ While AI access is on, each document window's title bar shows “AI access: can 
 | `set_animation_state` | Plays, pauses or turns off animation in the document window | No |
 | `set_export_duration` | Sets the [export length](/user-guide/macsvg-user-interface/animation-timeline/#export-length) for video and GIF export, or removes it. `list_documents` shows the stored length and macSVG's estimate | Yes |
 | `add_elements`, `set_attributes`, `replace_element`, `delete_elements` | Changes the drawing | Yes |
+| `list_utilities` | Lists the [JavaScript utilities](/user-guide/javascript-utilities/), built-in and your own, with their options. *New in macSVG 1.9.* | No |
+| `run_utility` | Runs one of those utilities on the whole drawing or on chosen elements. See [Utilities](#utilities) | Yes |
 | `propose_script` | Shows you a script to approve. Also needs “propose scripts” | Yes |
 | `get_script_status` | Reports your answer, and any run-time errors and blocked requests | No |
 | `new_document` | Opens a new, untitled SVG document, optionally at a given size and with an animation library (SVG.js, GSAP, D3, Anime.js or Snap.svg) and a starter script that animates the sample text | Yes |
@@ -59,13 +61,26 @@ For example:
 
 - “Draw a lighthouse on a cliff in the open macSVG document, one part at a time.”
 - “Look at my selection and make its colors warmer.”
+- “Merge the letters of the logo into one path.”
 - “Animate the sun rising.” The AI app starts the animation playing as soon as it has checked it.
+
+## Utilities
+
+*New in macSVG 1.9.* An AI app can use the [JavaScript utilities](/user-guide/javascript-utilities/) in macSVG, such as Merge Paths, Align and Distribute or Round Numbers, instead of working out the same change by itself. It can also run the utilities you wrote.
+
+- No sheet appears. The AI app chooses the options, and macSVG refuses values that do not fit them.
+- Each run is one step of Undo, with a name such as “AI Merge Paths”.
+- With these tools the AI app cannot see, add or change the code of a utility.
+- During the run, the utility can load only addresses that the drawing itself links to. The results are checked like other changes from an AI app: scripts, event handlers and outside links are refused.
+- If you change the drawing while the utility runs, its result is not used.
+
+A utility of your own that never ends freezes macSVG, also when an AI app runs it.
 
 ## Scripts from AI apps
 
 *New in macSVG 1.7.* An AI app cannot put JavaScript into a drawing by itself. It can propose a script, and you decide. Turn on “Allow AI apps to propose scripts, which you approve” in the settings, then ask for something like “Propose a GSAP script that makes the ball bounce.”
 
-A sheet shows the complete code with line numbers, any library link it would add, the web addresses it asks to use, and the AI app's own description. Read the code, then choose:
+A sheet shows the complete code with line numbers, any library link it would add, the web addresses it asks to use, and the AI app's own description. Read the code first. If JavaScript is off in the window and the drawing has other scripts, the sheet says that Insert and Run will start them too *(new in macSVG 1.9)*. Then choose:
 
 - **Decline**: nothing changes.
 - **Insert with JavaScript Off**: the script is added, and JavaScript is turned off in that window so you can look first. This is a setting of the window, not of the file: the script runs when the file is opened again, exported or shown in a browser.
@@ -108,4 +123,5 @@ Your [settings for new image elements](/user-guide/svg-image-elements/#settings-
 
 - The server accepts connections only from your Mac, and only with a private token that the setup buttons and “Show Token…” copy for you. “Reset Token…” disconnects every app until you set it up again.
 - **Whatever the AI app reads from a document, including hidden text, is sent to its AI service.** Turn the settings off when working on documents that must stay private.
+- The names, descriptions and options of your own utilities are sent too when the AI app lists the utilities, but not their code. *New in macSVG 1.9.*
 - SVG sent by the AI app is checked: scripts, event handlers and links to anything outside the document are refused. Scripts can only be proposed, and go in when you approve them. Content already in a file you open is not filtered.
