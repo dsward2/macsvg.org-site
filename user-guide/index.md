@@ -39,6 +39,7 @@ permalink: /user-guide/
 - [Importing Resources into the SVG Document](/user-guide/importing-graphics-elements/)
 - [Animation and Special Effects](/user-guide/animation-and-special-effects/)
 - [Rapid Testing With Built-in HTTP Server](/user-guide/rapid-testing-with-built-in-http-server/)
+- [Sharing a Document Live](/user-guide/sharing-documents/)
 - [Using AI Apps With macSVG (MCP)](/user-guide/using-ai-apps-with-macsvg/)
 - [JavaScript Utilities](/user-guide/javascript-utilities/)
 - [Filter Generator](/user-guide/filter-generator/)
