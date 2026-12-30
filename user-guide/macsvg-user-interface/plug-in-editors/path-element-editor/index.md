@@ -47,6 +47,8 @@ Click the “Edit” or “Add” button to edit an existing path segment or ins
 
 <img src="/wordpress/wp-content/uploads/2016/12/path_element_editor_segments_edit.png" width="460" height="262" alt="path_element_editor_segments_edit" />
 
+In the 2.0 test version, “Edit”, “Delete” and “Subdivide” are dimmed until you select a segment. “Add” is always available. Without a selection, it adds the new segment at the end of the path.
+
 The “Subdivide” button will divide a selected path segment into two separate segments of equal length (in most cases).
 
 The Segments tab includes an option to highlight the segment currently highlighted in the table.  Set the “Highlight selected segment” checkbox to enable this option (in version 1.3 and later, it starts checked and remembers your choice).  The highlighted segment will be displayed with the specified color and stroke-width.  In this example, the third path segment – a cubic curve – is highlighted with a bold red line, and an arrow marker indicating the direction of the path:

@@ -4,9 +4,9 @@ title: "macSVG Pre-release Test"
 permalink: /prerelease/
 ---
 
-**macSVG 2.0 beta 3** is a test version for people who want to try working on a drawing together. Up to five people can join your drawing, on your local network or over the internet, and watch or edit it at the same time as you.
+**macSVG 2.0 beta 4** is a test version for people who want to try working on a drawing together. Up to five people can join your drawing, on your local network or over the internet, and watch or edit it at the same time as you.
 
-[Download macSVG 2.0 beta 3](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.3). It requires macOS 14.6 or later. Everyone who shares or joins a drawing needs this version. See [Sharing a Document Live](/user-guide/sharing-documents/) for the steps.
+[Download macSVG 2.0 beta 4](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.4). It requires macOS 14.6 or later. Everyone who shares or joins a drawing needs this version or 2.0 beta 3. See [Sharing a Document Live](/user-guide/sharing-documents/) for the steps.
 
 Before you try it:
 
@@ -19,5 +19,6 @@ What to test:
 - sharing over the internet, with your router or with a relay
 - going on without a connection, and coming back
 - [locked elements](/user-guide/macsvg-user-interface/svg-document-outline/#locking-elements), and your everyday drawing and editing
+- the path tool, and dragging the points of a path with the crosshair tool
 
 Please [report problems on GitHub](https://github.com/dsward2/macSVG/issues), with your version of macOS and the steps that lead to the problem.

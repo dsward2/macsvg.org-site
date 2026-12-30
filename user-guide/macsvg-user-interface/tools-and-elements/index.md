@@ -14,7 +14,7 @@ The tools palette contains buttons for drawing new SVG elements into the web vi
 
 ### The SVG Tools Palette
 
-The SVG tool palette contains three buttons for cursor selection and nine for drawing SVG shapes in the web view. Version 1.3 and later add a fourth row with four more: magnifier, hand, freehand and transform.
+The SVG tool palette contains three buttons for cursor selection and nine for drawing SVG shapes in the web view. Version 1.3 and later have four more: magnifier, hand, freehand and transform. In the 2.0 test version, the third row is text, image, freehand and path, and the fourth row is magnifier, hand, plugin and transform.
 
 The palette also contains controls for setting the stroke width, and the stroke and fill colors, for drawing new elements in the web view.
 

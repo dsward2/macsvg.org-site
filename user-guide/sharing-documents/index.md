@@ -11,7 +11,7 @@ You can share an open document with up to five people, on the same local network
 - **View Only:** this person can look at the document and copy from it, but not change it.
 - **Can Edit:** this person can change the document too, at the same time as you.
 
-Everyone needs a Mac with macSVG 2.0 beta 3. In 2.0 beta 1, others can only watch, and it cannot join a document shared from a later version. If the versions do not match, macSVG says which Mac needs an update.
+Everyone needs a Mac with macSVG 2.0 beta 3 or later. In 2.0 beta 1, others can only watch, and it cannot join a document shared from a later version. If the versions do not match, macSVG says which Mac needs an update.
 
 The connection is encrypted, and there is no account. The document goes directly from your Mac to theirs, unless you choose to use a [relay](#over-the-internet).
 
