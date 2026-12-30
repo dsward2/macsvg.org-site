@@ -45,6 +45,17 @@ Some of the drag-and-drop operations supported by the outline view to import dat
 
 *New in macSVG 1.3.* Right-click a row for Cut, Copy, Paste, Duplicate, Group, Delete and Element Documentation.
 
+### Locking elements
+
+*New in the [macSVG 2.0 test version](/prerelease/).* Click the padlock checkbox of a row to lock that element, with everything in it. This is useful for a background, for example:
+
+- You can select a locked element, on the canvas or in the outline. It then has a selection box, but no handles.
+- Dragging, attributes, plug-ins, Delete and AI apps cannot change it. macSVG says that it is locked.
+- The drawing tools draw over a locked element as usual.
+- Click the padlock checkbox again to unlock it.
+
+Lock and Unlock can be undone. The lock is saved in the file as `data-locked="true"`, which other apps ignore. macSVG also respects a lock made in Inkscape.
+
 ### Jumping to referenced elements
 
 *New in macSVG 1.3.* Many attributes refer to another element by its id, as in this example:

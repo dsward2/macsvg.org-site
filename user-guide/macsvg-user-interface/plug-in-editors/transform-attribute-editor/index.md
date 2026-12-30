@@ -37,3 +37,5 @@ The video also demonstrates the deletion of the transform operations, and the el
 When the Plug-in Tool is selected the cursor will be a pointing finger in the SVG tools palette.  Clicking on a transform icon will automatically switch the cursor to use the mouse in the web view.
 
 For the rotate operation, the rotation point is automatically set to the center coordinates for the object at the time the rotate operation is created.  The mouse can then be used to click-and-drag the red handles to set to rotation interactively.
+
+*New in the [macSVG 2.0 test version](/prerelease/).* For a `matrix(a b c d e f)` operation, the editor shows a small grid with its six numbers. Click a number to change it.
