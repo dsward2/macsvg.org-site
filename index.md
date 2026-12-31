@@ -8,23 +8,18 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
-**December 23, 2026 – [macSVG 1.9 is released](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).** There are five new [JavaScript utilities](/user-guide/javascript-utilities/): Combine Shapes, Duplicate Around Circle, Scale Document, Clean Up Attributes and Merge Paths. Utilities can show a live preview with sliders, and [AI apps](/user-guide/using-ai-apps-with-macsvg/) can run them. See the [Release Notes](/macsvg-release-notes/).
+**December 30, 2026 – [macSVG 2.0 beta 5](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.5) is ready to test.** Up to five people can join your drawing and edit it with you, on your local network or over the internet. See the [pre-release page](/prerelease/). The latest finished version is [macSVG 1.9](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).
 
-**December 23, 2026 – [macSVG 1.8 is released](https://github.com/dsward2/macSVG/releases/tag/v1.8.0).** The [Filter Generator](/user-guide/filter-generator/) can edit filters that are already in a drawing, including their animations, and new documents can include a copy of their animation library, so they work offline. Look Up and script debugging are also improved. See the [Release Notes](/macsvg-release-notes/).
+**Main features**
 
-**December 22, 2026 – [macSVG 1.7.1 is released](https://github.com/dsward2/macSVG/releases/tag/v1.7.1).** A new “Show Token…” button in the settings helps you connect any AI app that supports MCP, and AI apps can connect as soon as macSVG opens. See the [Release Notes](/macsvg-release-notes/).
-
-**December 22, 2026 – [macSVG 1.7 is released](https://github.com/dsward2/macSVG/releases/tag/v1.7.0).** AI apps can propose scripts that you review and approve, with limited network access. The Filter Generator animates colors and has a scrub slider, and image, GIF and video exports show CSS and JavaScript animation correctly. See the [Release Notes](/macsvg-release-notes/).
-
-**Other recent changes in macSVG** (versions 1.3 to 1.6):
-
-- A [SMIL Animation Helper](/user-guide/animation-helper/) adds ready-made animations to the selected elements, and SVG filters can be animated.
-- [AI apps](/user-guide/using-ai-apps-with-macsvg/) like Claude Code and OpenAI Codex can view and edit your drawings through the Model Context Protocol (MCP).
-- A Filter Generator builds SVG filters, with drag-and-drop reordering of effects.
-- A Utilities menu runs JavaScript utilities such as Crop to Contents, Round Numbers, and Align and Distribute.
-- A Script Element Editor supports JavaScript animation libraries (SVG.js, GSAP, D3, Anime.js and Snap.svg).
-- The animation timeline has frame stepping, breakpoints, zoom, and pause and play for JavaScript animation.
-- New drawing tools, more path functions, a Polygon Generator with live preview, and animated GIF export.
+- **Edit a drawing together**, live, with View Only or Can Edit for each person, and a chat. [Sharing a Document Live](/user-guide/sharing-documents/) *(2.0 beta)*
+- **Lock elements** with the padlock in the [outline](/user-guide/macsvg-user-interface/svg-document-outline/#locking-elements). *(2.0 beta)*
+- **AI apps** such as Claude Code and OpenAI Codex can view and edit your drawings, and propose scripts that you [review and approve](/user-guide/using-ai-apps-with-macsvg/).
+- **Animation tools:** a [SMIL Animation Helper](/user-guide/animation-helper/) with ready-made animations, and a [timeline](/user-guide/macsvg-user-interface/animation-timeline/) with frame stepping, breakpoints, zoom and loop playback.
+- **[Filter Generator](/user-guide/filter-generator/)** for SVG filters, including animated ones.
+- **[JavaScript utilities](/user-guide/javascript-utilities/)** with live previews, such as Combine Shapes and Crop to Contents.
+- **JavaScript animation libraries:** SVG.js, GSAP, D3, Anime.js and Snap.svg, with a [script editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
+- **Export** to images, HTML5 video and animated GIF.
 
 macSVG requires macOS 14.6 or later; [macSVG 1.2](https://github.com/dsward2/macSVG/releases/tag/v1.2.0) remains available for older systems. See the [Release Notes](/macsvg-release-notes/) for details.
 
