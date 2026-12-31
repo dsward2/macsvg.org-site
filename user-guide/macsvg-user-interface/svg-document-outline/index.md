@@ -111,4 +111,6 @@ The outline view will display an insertion point when items are dragged into the
 
 macSVG attempts to enforce some rules about moving and dropping elements, but sometimes it gets the rules wrong and a valid attempted drop will fail.  In that case, repeat the drag-and-drop operation while pressing the Option key on the keyboard.  That will override the rules checking.  Using the Option key during drag-and-drop operations can be especially useful when moving multiple elements.
 
- 
+To turn the rules checking off for the document window, uncheck “Validate Element Placement with SVG DTD Rules” on the Selection tab of the tool settings. The checkbox is not saved: the rules are on again in the next window that you open.
+
+The Option key does not override a lock. To drop an element into a locked group, click its padlock checkbox to unlock it first.
