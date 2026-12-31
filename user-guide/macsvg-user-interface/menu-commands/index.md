@@ -24,6 +24,8 @@ The File menu contains the standard macOS commands to create a new SVG document,
 
 *New in macSVG 1.3.* “Reveal in Finder” selects the document's file in a Finder window.
 
+*New in the [macSVG 2.0 test version](/prerelease/).* When you open a document from a server, select an SVG file in the file browser and click “Preview File” to see it first. The title of a document window shows the size of the SVG file, such as “drawing.svg (24 KB)”.
+
 ------------------------------------------------------------------------
 
 ### **Edit menu**
@@ -33,6 +35,8 @@ The File menu contains the standard macOS commands to create a new SVG document,
 The Edit menu contains the usual commands for Undo/Redo, Cut/Copy/Paste, Select All/Select None, etc.
 
 *New in macSVG 1.3.* “Reveal Selected Items in Outline” shows the current selection in the document outline.
+
+*New in the [macSVG 2.0 test version](/prerelease/).* “Find…” searches the elements of the document. See [Finding elements](/user-guide/macsvg-user-interface/svg-document-outline/#finding-elements).
 
 ------------------------------------------------------------------------
 

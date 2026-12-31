@@ -45,6 +45,13 @@ Some of the drag-and-drop operations supported by the outline view to import dat
 
 *New in macSVG 1.3.* Right-click a row for Cut, Copy, Paste, Duplicate, Group, Delete and Element Documentation.
 
+### Finding elements
+
+*New in the [macSVG 2.0 test version](/prerelease/).* Choose **Edit > Find > Find…** to show a search field above the outline. Type a part of the element's name or of its attributes, such as `rect` or an id. macSVG selects the first element that matches while you type.
+
+- **Edit > Find > Find Next** goes to the next match.
+- Escape closes the search field. The element that was found stays selected.
+
 ### Locking elements
 
 *New in the [macSVG 2.0 test version](/prerelease/).* Click the padlock checkbox of a row to lock that element, with everything in it. This is useful for a background, for example:
