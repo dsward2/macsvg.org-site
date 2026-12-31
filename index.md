@@ -8,7 +8,7 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
-**December 30, 2026 – [macSVG 2.0 beta 5](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.5) is ready to test.** Up to five people can join your drawing and edit it with you, on your local network or over the internet. See the [pre-release page](/prerelease/). The latest finished version is [macSVG 1.9](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).
+**December 31, 2026 – [macSVG 2.0 beta 6](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.6) is ready to test.** Up to five people can join your drawing and edit it with you, on your local network or over the internet. See the [pre-release page](/prerelease/). The latest finished version is [macSVG 1.9](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).
 
 **Main features**
 

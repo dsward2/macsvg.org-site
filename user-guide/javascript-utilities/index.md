@@ -39,7 +39,7 @@ Choose a utility from the menu, set its options in the sheet, and click Run. Eac
 
 ## Preview and sliders
 
-*New in macSVG 1.9.* Spirograph, Randomize Colors, Duplicate in Grid, Duplicate Around Circle, Transform Around Center, Combine Shapes, Scale Document and Clean Up Attributes show a live preview beside their options, and most have sliders for their numbers. The preview follows a slider as you move it. Your drawing does not change until you click Run, and Cancel leaves it as it was.
+*New in macSVG 1.9.* Spirograph, Randomize Colors, Duplicate in Grid, Duplicate Around Circle, Transform Around Center, Combine Shapes, Scale Document and Clean Up Attributes show a live preview beside their options, and most have sliders for their numbers. In macSVG 2.0 beta 6 and later, all the starter utilities have a preview. The preview follows a slider as you move it. Your drawing does not change until you click Run, and Cancel leaves it as it was.
 
 <img src="/wordpress/wp-content/uploads/2026/12/utility_preview.png" width="792" height="522" alt="The options of the Spirograph utility, with sliders on the left and a preview of the pattern on gray on the right" />
 
