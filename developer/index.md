@@ -10,7 +10,7 @@ The [MIT-licensed](https://en.wikipedia.org/wiki/MIT_License) open source code f
 
 <https://github.com/dsward2/macSVG>
 
-macSVG can be built from source code in that Github repository. Apple’s free [Xcode](https://developer.apple.com/xcode/) system is required to build the macOS application from the source code. Most of the application source code is written in Objective-C language, but a Swift language target has been added recently for a [plug-in editor bundle](https://github.com/dsward2/macSVG/tree/master/MacSVG%20Plugin%20Projects/macSVG%20Plugins/ConvertPathsDialog/ConvertPathsDialog).
+macSVG can be built from source code in that Github repository. Apple’s free [Xcode](https://developer.apple.com/xcode/) system is required to build the macOS application from the source code. Most of the application source code is written in the Objective-C language, and newer parts are written in Swift.
 
 After installing Xcode, and downloading the source code, open the “macSVG.xcworkspace” file in Xcode, set the build target to “macSVG Debug”, build and run.
 
