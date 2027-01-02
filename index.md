@@ -8,7 +8,7 @@ permalink: /
 
 <img src="/wordpress/wp-content/uploads/2016/12/macsvg-logo-animation.svg" alt="macSVG animation">
 
-**December 31, 2026 – [macSVG 2.0 beta 6](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.6) is ready to test.** Up to five people can join your drawing and edit it with you, on your local network or over the internet. See the [pre-release page](/prerelease/). The latest finished version is [macSVG 1.9](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).
+**January 1, 2027 – [macSVG 2.0 beta 7](https://github.com/dsward2/macSVG/releases/tag/v2.0.0-beta.7) is ready to test.** It has 18 new [utilities](/user-guide/javascript-utilities/#artwork-generators), most of them generators for charts, patterns, badges, animations and other artwork. Up to five people can join your drawing and edit it with you, on your local network or over the internet. See the [pre-release page](/prerelease/). The latest finished version is [macSVG 1.9](https://github.com/dsward2/macSVG/releases/tag/v1.9.0).
 
 **Main features**
 
@@ -17,7 +17,7 @@ permalink: /
 - **AI apps** such as Claude Code and OpenAI Codex can view and edit your drawings, and propose scripts that you [review and approve](/user-guide/using-ai-apps-with-macsvg/).
 - **Animation tools:** a [SMIL Animation Helper](/user-guide/animation-helper/) with ready-made animations, and a [timeline](/user-guide/macsvg-user-interface/animation-timeline/) with frame stepping, breakpoints, zoom and loop playback.
 - **[Filter Generator](/user-guide/filter-generator/)** for SVG filters, including animated ones.
-- **[JavaScript utilities](/user-guide/javascript-utilities/)** with live previews, such as Combine Shapes and Crop to Contents.
+- **[JavaScript utilities](/user-guide/javascript-utilities/)** with live previews, such as Combine Shapes and Crop to Contents, and [generators](/user-guide/javascript-utilities/#artwork-generators) for charts, QR codes, patterns, badges and more *(2.0 beta)*.
 - **JavaScript animation libraries:** SVG.js, GSAP, D3, Anime.js and Snap.svg, with a [script editor](/user-guide/macsvg-user-interface/plug-in-editors/script-element-editor/).
 - **Export** to images, HTML5 video and animated GIF.
 

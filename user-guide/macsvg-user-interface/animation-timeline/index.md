@@ -8,7 +8,7 @@ The Animation Timeline view is located in the lower area of the macSVG document 
 
 [![](/wordpress/wp-content/uploads/2016/12/timeline-window.png)](/wordpress/wp-content/uploads/2016/12/timeline-window.png)
 
-Controls are provided to enable and disable animation, pause and resume play of animation, and to rewind the animation to the beginning.  The current value of “currentTime()” is displayed next to the controls. When the document has an [export length](#export-length), it is shown after a slash, as in “15.37/20.4”.
+Controls are provided to enable and disable animation, pause and resume play of animation, and to rewind the animation to the beginning.  The current value of “currentTime()” is displayed beside the “Animate” checkbox. The playback buttons are at the bottom of the window, below the list of animation elements. (Until macSVG 2.0 beta 6 they were above the list, to the right of the time.) When the document has an [export length](#export-length), it is shown after a slash, as in “15.37/20.4”.
 
 <img src="/wordpress/wp-content/uploads/2017/01/animation_timeline_controls.png" width="190" height="33" alt="animation_timeline_controls" />
 

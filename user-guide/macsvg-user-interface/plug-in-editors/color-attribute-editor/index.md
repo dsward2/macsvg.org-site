@@ -27,3 +27,14 @@ When a gradient element is selected in the Gradients table, click the “Apply�
 The “Color Stops” section of the window is used to manage the \<stop\> elements contained within the linearGradient and radialGradient elements.  The series of stop elements define the color ramp for the gradient.  A simple gradient typically contains two stops, but a gradient could also contain several stops to define something like a rainbow gradient.
 
 The Color Stops “offset” attribute is the relative position of the stop element in the gradient, ranging from “0%” to “100%”.  The “color” attribute can be set in the combo box by choosing a color from the menu, or typing the color into the text field.  A color well is also available for setting the color with Apple’s color palettes.
+
+## Color sets
+
+*New in macSVG 2.0 beta 7.* The **Color Sets** menu replaces the color stops of the selected gradient.
+
+- **Sky to Ground:** Clear Sky, Sunrise, Sunset, Night Sky, Sky and Grass, Sky and Sand, and Sky and Sea. These also make a linear gradient go from top to bottom.
+- **Rainbow:** Rainbow and Pastel Rainbow.
+- **Metallic:** Gold, Silver, Copper and Chrome.
+- **From the Selected Stop:** sets that start from the color of the selected stop: Light to Dark, Neighboring Colors, Opposite Color, Three Colors Apart and Full Color Circle. All but Light to Dark need a color other than gray.
+
+**Space Evenly** puts the stops at equal distances from 0% to 100%, and **Reverse** turns their order around. Each of these is one step of Undo.

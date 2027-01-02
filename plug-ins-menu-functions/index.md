@@ -6,16 +6,20 @@ permalink: /plug-ins-menu-functions/
 
 The Plug-Ins menu contains tools that create new elements or change the coordinates of existing ones. Choose a command, set its options in the dialog, then click the button that applies it, or click Cancel.
 
+**In macSVG 2.0 beta 7,** the [JavaScript utilities](/user-guide/javascript-utilities/) Pie Chart and Bezier Circle replace the Pie Chart Generator and the Bezier Circle Path Generator, and Edit Multiple Elements does what Convert Selected Paths did. The three plug-ins are described here for macSVG 1.9 and earlier.
+
 | Command | What it does |
 |---|---|
-| [Pie Chart Generator](#pie-chart-generator) | Draws a pie chart from a list of numbers |
-| [Convert Selected Paths](#convert-selected-paths) | Rewrites path data in absolute coordinates |
+| [Pie Chart Generator](#pie-chart-generator) | Draws a pie chart from a list of numbers (until version 1.9) |
+| [Convert Selected Paths](#convert-selected-paths) | Rewrites path data in absolute coordinates (until version 1.9) |
 | [Transform Elements Base Coordinates](#transform-elements-base-coordinates) | Moves, scales or rotates elements by changing their coordinates |
-| [Bezier Circle Path Generator](#bezier-circle-path-generator) | Draws a circle as a path made of Bezier curves |
+| [Bezier Circle Path Generator](#bezier-circle-path-generator) | Draws a circle as a path made of Bezier curves (until version 1.9) |
 | [Path Text Generator](#path-text-generator) | Converts text to path outlines |
 | [Polygon Generator](#polygon-generator) | Creates polygons, stars, gears and other shapes (in version 1.3 and later) |
 
 ## Pie Chart Generator
+
+*Until macSVG 1.9. Later: the [Pie Chart utility](/user-guide/javascript-utilities/#information).*
 
 <img src="/assets/images/plugins/pie-chart-generator.jpg" width="452" height="256" alt="Pie Chart Generator dialog">
 
@@ -27,9 +31,10 @@ The chart is a group (`<g id="pieChart">`) containing one \<path\> element for e
 
 - Values that are zero, negative or not numbers are ignored.
 - Slices are colored red, green and blue in turn, so with four values the first and last slices are both red. Each has a thin black outline. Change the `fill` and `stroke` attributes to restyle them.
-- Each slice's angle is rounded up to a whole degree, so with some values the last slice slightly overlaps the first.
 
 ## Convert Selected Paths
+
+*Until macSVG 1.9. Later: the [Edit Multiple Elements utility](/user-guide/javascript-utilities/#editing-utilities).*
 
 <img src="/assets/images/plugins/convert-selected-paths.jpg" width="327" height="167" alt="Convert Selected Paths dialog">
 
@@ -63,6 +68,8 @@ This command changes the coordinate attributes of the selected elements, such as
 **In macSVG 1.2:** Translate can distort paths that contain elliptical arcs or relative (lower case) commands. This is fixed in the macSVG source code for later versions. In 1.2, choose Undo if a shape changes unexpectedly, and move such paths with the arrow tool or a `transform` attribute instead.
 
 ## Bezier Circle Path Generator
+
+*Until macSVG 1.9. Later: the [Bezier Circle utility](/user-guide/javascript-utilities/#mathematical-shapes).*
 
 <img src="/assets/images/plugins/bezier-circle-path-generator.jpg" width="391" height="223" alt="Bezier Circle Path Generator dialog">
 
@@ -106,6 +113,8 @@ The outlines look the same on every computer, without needing the font. They can
 | Arrow, Double Arrow | Length, head length, shaft width, head width | `<polygon>` |
 | Cross | Radius, arm width | `<polygon>` |
 | Heart | Width, height | `<path>` |
+
+*New in macSVG 2.0 beta 7.* Below the preview, macSVG shows how many path commands or points the shape has.
 
 ## Where new elements are placed
 

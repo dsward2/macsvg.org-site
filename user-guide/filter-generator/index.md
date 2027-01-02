@@ -10,7 +10,7 @@ permalink: /user-guide/filter-generator/
 
 ## Building a filter
 
-1. Pick a **preset** under *Start from* to begin with a working pipeline (Drop Shadow, Soft Glow, Blur, Grayscale, Sepia, Invert Colors, Wavy Warp, Rough Edges, Bevel, Paper Texture, Gooey, Outline), or add effects yourself with **Add Effect**.
+1. Pick a **preset** under *Start from* to begin with a working pipeline (Drop Shadow, Soft Glow, Blur, Grayscale, Sepia, Invert Colors, Wavy Warp, Rough Edges, Bevel, Gooey, Outline, and [textures](#textures)), or add effects yourself with **Add Effect**.
 2. The list shows the effects in the order they run. Select one to see its settings. Drag an effect up or down in the list, or use **Up** and **Down**, to change the order and **Remove** deletes the selected effect.
 3. Each effect that takes a picture in has an **input** menu. By default it uses the effect before it, but it can also use the original graphic, the graphic's shape only (its alpha), or the result of any earlier effect. This is how the multi-step filters work: for example the Bevel preset blurs the shape, lights the blurred shape, cuts the light to the shape, and then adds it to the graphic.
 4. The preview redraws as you move a slider.
@@ -27,11 +27,22 @@ permalink: /user-guide/filter-generator/
 | Levels / Alpha Curve | Linear slope and offset for the colors and for the alpha. A steep alpha slope after a blur gives a gooey effect. |
 | Blend | Combines two pictures with a blend mode such as multiply or screen. |
 | Composite | Combines two pictures with over, in, out, atop, xor or an arithmetic formula. |
+| Fade Out | *New in macSVG 2.0 beta 7.* Makes the picture transparent toward the bottom, top, left or right. Set where the fade starts and where nothing is left, in percent. |
 | Merge Layers | Stacks two pictures. |
 | Grow / Shrink | Thickens (dilate) or thins (erode) shapes. |
 | Turbulence | Generates noise, as fractal noise or turbulence, with its frequency, octaves and seed. |
 | Displacement | Warps a picture using a second picture, such as turbulence, as the map. |
 | Diffuse Lighting and Specular Lighting | Light a height map made from the alpha channel, for bevels, embossing and textures. |
+
+## Textures
+
+Paper Texture has been there from the start. The others are *new in macSVG 2.0 beta 7.*
+
+- **Paper Texture, Fabric** and **Leather** keep the colors of the element.
+- **Wood, Marble, Stone, Brushed Metal** and **Clouds** have colors of their own and use only the shape of the element.
+- **Clouds over a Sky** adds only clouds, with no blue of its own. Use it for a shape in front of a sky, such as one made with the [Sky Background](/user-guide/javascript-utilities/#backgrounds-and-patterns) utility.
+
+The clouds get fainter toward the bottom, as they do in the distance. To change that, select the Fade Out effect in the list, or remove it. For a different grain or different clouds, change the **Seed** of the Turbulence effect.
 
 ## Preview
 
